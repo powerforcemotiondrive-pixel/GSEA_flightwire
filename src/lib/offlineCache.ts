@@ -44,23 +44,33 @@ export async function saveArticlesToOfflineCache(
   articles: AviationArticle[],
   lastUpdated: string
 ): Promise<OfflineCacheStats> {
-  const db = await openDatabase();
-  await new Promise<void>((resolve, reject) => {
-    const tx = db.transaction([STORE_ARTICLES, STORE_META], 'readwrite');
-    const store = tx.objectStore(STORE_ARTICLES);
-    store.clear();
-    for (const article of articles) {
-      store.put(article);
-    }
-    tx.objectStore(STORE_META).put({
-      key: 'lastSyncAt',
-      value: lastUpdated,
+  try {
+    const db = await openDatabase();
+    await new Promise<void>((resolve, reject) => {
+      const tx = db.transaction([STORE_ARTICLES, STORE_META], 'readwrite');
+      const store = tx.objectStore(STORE_ARTICLES);
+      store.clear();
+      for (const article of articles) {
+        store.put(article);
+      }
+      tx.objectStore(STORE_META).put({
+        key: 'lastSyncAt',
+        value: lastUpdated,
+      });
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
     });
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-  });
-  db.close();
-  return getOfflineCacheStats();
+    db.close();
+    return getOfflineCacheStats();
+  } catch {
+    return {
+      cachedArticleCount: articles.length,
+      bookmarkedCount: 0,
+      lastSyncAt: lastUpdated,
+      estimatedKb: Math.round(JSON.stringify(articles).length / 1024),
+      imagesCached: false,
+    };
+  }
 }
 
 export async function loadArticlesFromOfflineCache(): Promise<{

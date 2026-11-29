@@ -271,6 +271,21 @@ ${itemsXml}
       server: {middlewareMode: true},
       appType: 'spa',
     });
+    app.use(async (req, res, next) => {
+      if (req.method === 'GET' && (req.path === '/' || req.path === '/index.html')) {
+        try {
+          const template = fs.readFileSync(path.resolve(__dirname, 'app.html'), 'utf8');
+          const html = await vite.transformIndexHtml(req.originalUrl, template);
+          res.status(200).set({'Content-Type': 'text/html'}).end(html);
+          return;
+        } catch (err) {
+          vite.ssrFixStacktrace(err as Error);
+          next(err);
+          return;
+        }
+      }
+      next();
+    });
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(__dirname, 'dist');

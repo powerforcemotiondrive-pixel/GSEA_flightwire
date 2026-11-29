@@ -41,6 +41,21 @@ import {
   type NewsCategory,
 } from './types/aviation';
 
+declare global {
+  interface Window {
+    __FLIGHTWIRE_DATA__?: FeedResponse;
+  }
+}
+
+function getPreloadedFallbackFeed(): FeedResponse | null {
+  if (typeof window === 'undefined') return null;
+  const preloaded = window.__FLIGHTWIRE_DATA__;
+  if (preloaded && Array.isArray(preloaded.articles) && preloaded.articles.length > 0) {
+    return preloaded;
+  }
+  return null;
+}
+
 const THEME_STORAGE_KEY = 'flightwire_theme_v1';
 
 function getInitialUrlConfig() {
@@ -154,14 +169,30 @@ export default function App() {
     }
   }, [theme, urlConfig.forcedTheme]);
 
-  // Load live feed with seamless IndexedDB fallback
+  // Load live feed with seamless IndexedDB and preloaded offline bundle fallback
   const fetchLiveFeed = useCallback(
     async (forceRefresh = false) => {
+      const fallbackFeed = getPreloadedFallbackFeed();
+
+      if (typeof window !== 'undefined' && window.location.protocol === 'file:' && fallbackFeed) {
+        setArticles(fallbackFeed.articles);
+        setLastUpdated(fallbackFeed.lastUpdated);
+        setLiveSourceCount(fallbackFeed.liveSourceCount);
+        setFetchError(null);
+        setIsLoading(false);
+        setIsRefreshing(false);
+        return;
+      }
+
       if (isOfflineEffective) {
         const cached = await loadArticlesFromOfflineCache();
         if (cached.articles.length > 0) {
           setArticles(cached.articles);
           setLastUpdated(cached.lastSyncAt);
+        } else if (fallbackFeed) {
+          setArticles(fallbackFeed.articles);
+          setLastUpdated(fallbackFeed.lastUpdated);
+          setLiveSourceCount(fallbackFeed.liveSourceCount);
         }
         setIsLoading(false);
         return;
@@ -188,6 +219,11 @@ export default function App() {
           setArticles(cached.articles);
           setLastUpdated(cached.lastSyncAt);
           setFetchError('Live wire temporarily unavailable. Showing cached in-flight briefings.');
+        } else if (fallbackFeed) {
+          setArticles(fallbackFeed.articles);
+          setLastUpdated(fallbackFeed.lastUpdated);
+          setLiveSourceCount(fallbackFeed.liveSourceCount);
+          setFetchError(null);
         } else {
           setFetchError('Unable to reach aviation feeds. Check your connection and retry.');
         }

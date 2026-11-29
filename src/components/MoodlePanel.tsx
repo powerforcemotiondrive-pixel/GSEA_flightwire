@@ -23,7 +23,8 @@ export const MoodlePanel: React.FC<MoodlePanelProps> = ({articles, onSelectArtic
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   const baseUrl =
-    typeof window !== 'undefined'
+    typeof window !== 'undefined' &&
+    (window.location.protocol === 'http:' || window.location.protocol === 'https:')
       ? `${window.location.origin}${window.location.pathname.replace(/\/[^/]*$/, '/')}`
       : 'https://powerforcemotiondrive-pixel.github.io/GSEA_flightwire/';
 

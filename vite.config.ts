@@ -8,9 +8,51 @@ import {VitePWA} from 'vite-plugin-pwa';
 export default defineConfig(() => {
   return {
     base: './',
+    build: {
+      rollupOptions: {
+        input: path.resolve(__dirname, 'app.html'),
+        output: {
+          format: 'iife',
+          inlineDynamicImports: true,
+          entryFileNames: 'assets/flightwire.js',
+          assetFileNames: (assetInfo) => {
+            const name = assetInfo.names?.[0] || assetInfo.name || '';
+            if (name.endsWith('.css')) return 'assets/flightwire.css';
+            return 'assets/[name][extname]';
+          },
+        },
+      },
+    },
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'offline-classic-html',
+        apply: 'build',
+        enforce: 'post',
+        transformIndexHtml: {
+          order: 'post',
+          handler(html: string) {
+            return html
+              .replace(
+                /<script\s+type="module"\s+(?:crossorigin\s+)?src="([^"]+)"><\/script>/g,
+                '<script defer src="$1"></script>'
+              )
+              .replace(
+                /<link\s+rel="stylesheet"\s+crossorigin\s+href="([^"]+)">/g,
+                '<link rel="stylesheet" href="$1">'
+              );
+          },
+        },
+        writeBundle() {
+          const distDir = path.resolve(__dirname, 'dist');
+          const appHtml = path.join(distDir, 'app.html');
+          const indexHtml = path.join(distDir, 'index.html');
+          if (fs.existsSync(appHtml)) {
+            fs.renameSync(appHtml, indexHtml);
+          }
+        },
+      },
       VitePWA({
         registerType: 'autoUpdate',
         includeAssets: [
@@ -119,16 +161,14 @@ export default defineConfig(() => {
           type: 'module',
         },
       }),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // Copies src/assets into dist/ before VitePWA scans dist/, then syncs the
+      // compiled static bundle to repo root so GitHub Pages (main root) and local
+      // file:// opening both work directly.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
-        closeBundle(error?: Error): void {
-          if (error) {
-            return;
-          }
+        enforce: 'post',
+        writeBundle(): void {
           const distDir = path.resolve(__dirname, 'dist');
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
@@ -137,6 +177,48 @@ export default defineConfig(() => {
           }
           if (fs.existsSync(distDir)) {
             fs.writeFileSync(path.join(distDir, '.nojekyll'), '');
+          }
+        },
+        closeBundle(error?: Error): void {
+          if (error) {
+            return;
+          }
+          const distDir = path.resolve(__dirname, 'dist');
+          if (fs.existsSync(distDir)) {
+            // Clean stale generated assets/workbox files in repository root
+            const rootAssetsDir = path.resolve(__dirname, 'assets');
+            if (fs.existsSync(rootAssetsDir)) {
+              fs.rmSync(rootAssetsDir, {recursive: true, force: true});
+            }
+            for (const entry of fs.readdirSync(__dirname)) {
+              if (/^workbox-.*\.js$/.test(entry)) {
+                fs.rmSync(path.join(__dirname, entry), {force: true});
+              }
+            }
+
+            // Copy compiled static site files from dist/ to repo root (never overwrite src/)
+            const rootSyncTargets = [
+              'index.html',
+              'assets',
+              'data',
+              'manifest.webmanifest',
+              'sw.js',
+              'apple-touch-icon.png',
+              'icon.svg',
+              'pwa-192x192.png',
+              'pwa-512x512.png',
+              'pwa-maskable-512x512.png',
+              '.nojekyll',
+              ...fs.readdirSync(distDir).filter((entry) => /^workbox-.*\.js$/.test(entry)),
+            ];
+
+            for (const item of rootSyncTargets) {
+              const fromPath = path.join(distDir, item);
+              const toPath = path.join(__dirname, item);
+              if (fs.existsSync(fromPath)) {
+                fs.cpSync(fromPath, toPath, {recursive: true, force: true});
+              }
+            }
           }
         },
       },

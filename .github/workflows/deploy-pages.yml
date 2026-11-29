@@ -1,28 +1,20 @@
-name: Build and Deploy FlightWire to GitHub Pages
+name: Refresh FlightWire Feed & Build Static Bundle
 
 on:
-  push:
-    branches:
-      - main
   schedule:
     # Auto-refresh aviation headlines every 12 hours (Option 1 provisional static feed)
     - cron: '0 */12 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: pages
+  group: flightwire-feed-refresh
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  refresh-and-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -44,14 +36,14 @@ jobs:
       - name: Build static production bundle
         run: npm run build
 
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Commit and push updated feed & bundle
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore(feed): automated 12h aviation news refresh"
+            git push
+          else
+            echo "No feed changes to commit."
+          fi
