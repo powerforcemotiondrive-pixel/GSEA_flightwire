@@ -93,7 +93,7 @@ export async function showAviationPushNotification(article: AviationArticle): Pr
 
   const severityLabel = SEVERITY_META[article.severity].label;
   const aircraft = article.aircraftModels[0] || 'Aviation';
-  const title = `FlightWire · ${severityLabel} (${aircraft})`;
+  const title = `GSEAFLIGHTWire · ${severityLabel} (${aircraft})`;
   const options: NotificationOptions = {
     body: article.title,
     icon: './pwa-192x192.png',

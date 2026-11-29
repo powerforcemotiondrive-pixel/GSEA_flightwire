@@ -49,7 +49,7 @@ export const MoodleEmbedView: React.FC<MoodleEmbedViewProps> = ({
     <div className="min-h-screen bg-white text-slate-900 dark:bg-[#0B0F14] dark:text-slate-100">
       <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800 dark:bg-[#111720]">
         <div className="flex items-center gap-2 text-sm">
-          <span className="font-display font-bold">FlightWire</span>
+          <span className="font-display font-bold">GSEAFLIGHTWire</span>
           <span className="text-slate-400">·</span>
           <span className="text-xs text-slate-600 dark:text-slate-400">
             {aircraft === 'All' ? 'All Aircraft' : aircraft} / {CATEGORY_LABELS[category]}

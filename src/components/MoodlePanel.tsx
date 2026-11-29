@@ -53,7 +53,7 @@ export const MoodlePanel: React.FC<MoodlePanelProps> = ({articles, onSelectArtic
 
   const iframeSnippet = `<iframe
   src="${embedUrl}"
-  title="FlightWire Aviation News Aggregator"
+  title="GSEAFLIGHTWire Aviation News Aggregator"
   width="100%"
   height="540"
   style="border:1px solid #1e293b;border-radius:10px;overflow:hidden;"
@@ -85,7 +85,7 @@ export const MoodlePanel: React.FC<MoodlePanelProps> = ({articles, onSelectArtic
           Moodle Platform Integration Studio
         </h1>
         <p className="mt-1.5 max-w-3xl text-sm text-slate-600 dark:text-slate-400">
-          Wire FlightWire directly into your Moodle aviation course or institutional news aggregator
+          Wire GSEAFLIGHTWire directly into your Moodle aviation course or institutional news aggregator
           using a responsive HTML Block embed, Moodle’s native Remote RSS Feeds block, or JSON Feed
           v1.1.
         </p>
@@ -311,7 +311,7 @@ export const MoodlePanel: React.FC<MoodlePanelProps> = ({articles, onSelectArtic
                 }`}
               >
                 <span className="font-display text-sm font-semibold">
-                  FlightWire · {aircraft === 'All' ? 'All Aircraft' : aircraft}
+                  GSEAFLIGHTWire · {aircraft === 'All' ? 'All Aircraft' : aircraft}
                 </span>
                 <span className="font-mono text-[11px] opacity-70">
                   {CATEGORY_LABELS[category]}

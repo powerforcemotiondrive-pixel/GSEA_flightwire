@@ -25,16 +25,21 @@ export const TopBar: React.FC<TopBarProps> = ({
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm dark:border-slate-800/90 dark:bg-[#0B0F14]/95">
       <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
-        {/* Zone 1: Single-element brand wordmark */}
+        {/* Zone 1: Stacked brand wordmark + ENAC LH / LAN subheading */}
         <a
           href="#briefings"
           onClick={(e) => {
             e.preventDefault();
             onSelectTab('briefings');
           }}
-          className="font-display text-xl font-bold tracking-tight text-slate-950 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500 dark:text-slate-50"
+          className="flex flex-col leading-tight whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500"
         >
-          FlightWire
+          <span className="font-display text-lg font-bold tracking-tight text-slate-950 sm:text-xl dark:text-slate-50">
+            <span className="text-sky-600 dark:text-sky-400">GSEA</span>FLIGHT<span className="font-semibold">Wire</span>
+          </span>
+          <span className="text-[10px] font-medium tracking-wide text-slate-500 dark:text-slate-400">
+            LH / LAN Phil PARRIS C215
+          </span>
         </a>
 
         {/* Zone 2: 4 concise single-line text nav links */}

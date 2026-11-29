@@ -64,8 +64,8 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: './',
-          name: 'FlightWire Aviation Intelligence',
-          short_name: 'FlightWire',
+          name: 'GSEAFLIGHTWire Aviation Intelligence',
+          short_name: 'GSEAFLIGHTWire',
           description:
             'Real-time aviation news aggregator with aircraft model filters, incident tracking, Moodle embedding, and offline in-flight caching.',
           theme_color: '#0B0F14',

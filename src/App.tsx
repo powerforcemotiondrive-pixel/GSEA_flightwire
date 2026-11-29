@@ -550,8 +550,10 @@ export default function App() {
         <div className="mx-auto flex max-w-[1400px] flex-col gap-4 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8 dark:text-slate-400">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <span className="font-display font-semibold text-slate-900 dark:text-slate-200">
-              FlightWire
+              GSEAFLIGHTWire
             </span>
+            <span aria-hidden="true">·</span>
+            <span>LH / LAN Phil PARRIS C215</span>
             <span aria-hidden="true">·</span>
             <span>
               {lastUpdated

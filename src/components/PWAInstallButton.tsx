@@ -50,7 +50,7 @@ export const PWAInstallButton: React.FC = () => {
                   id="ios-install-title"
                   className="font-display text-lg font-semibold text-slate-950 dark:text-white"
                 >
-                  Install FlightWire for In-Flight Use
+                  Install GSEAFLIGHTWire for In-Flight Use
                 </h3>
                 <button
                   type="button"
@@ -64,7 +64,7 @@ export const PWAInstallButton: React.FC = () => {
               <ol className="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                 <li>1. Tap the Share button in Safari’s toolbar.</li>
                 <li>2. Scroll down and select Add to Home Screen.</li>
-                <li>3. Launch FlightWire offline during flights with your synced briefings.</li>
+                <li>3. Launch GSEAFLIGHTWire offline during flights with your synced briefings.</li>
               </ol>
               <button
                 type="button"
