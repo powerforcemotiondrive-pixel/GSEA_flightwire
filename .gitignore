@@ -1,0 +1,10 @@
+node_modules/
+dist/
+server.js
+.env
+.env.local
+*.local
+*.zip
+*.iso
+*.dmg
+.DS_Store

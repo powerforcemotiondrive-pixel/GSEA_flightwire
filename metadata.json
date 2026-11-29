@@ -1,0 +1,6 @@
+{
+  "name": "FlightWire",
+  "description": "Real-time aviation news aggregator with aircraft model filtering, global incident tracking, breaking tickers, Moodle embedding, push alerts, and offline in-flight caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
