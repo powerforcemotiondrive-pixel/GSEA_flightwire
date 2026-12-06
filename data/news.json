@@ -1,20 +1,20 @@
 {
   "articles": [
     {
-      "id": "d002e9de72998f",
-      "title": "How Much Does It Cost To Fly Delta One?",
-      "summary": "Breaking down the cost and benefits of Delta's revamped business class.",
-      "fullBrief": "How Much Does It Cost To Fly Delta One?. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/business-class-ticket-london-heathrow-cost-united-american-delta/",
+      "id": "f9cf94becc7fc1",
+      "title": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+      "summary": "Crew struggle with a jammed thrust lever reveals a hidden assembly fault and prompts rapid safety actions industrywide.",
+      "fullBrief": "Crew struggle with a jammed thrust lever reveals a hidden assembly fault and prompts rapid safety actions industrywide.",
+      "url": "https://simpleflying.com/mid-flight-throttle-jam-faa-second-airbus-a220-safety-order/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-05T19:00:18.000Z",
-      "category": "industry",
+      "publishedAt": "2026-12-06T04:09:59.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Airbus A220"
       ],
-      "airline": "Delta Air Lines",
-      "region": "Global",
+      "airline": null,
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -23,19 +23,20 @@
       "imageSlot": "hero"
     },
     {
-      "id": "5bfbba718d184b",
-      "title": "Already 7 Years Old: Boeing Readies 1st 737 MAX 7 Delivery To Southwest Airlines",
-      "summary": "A seven-year-old MAX 7 built in 2019 moves toward Southwest delivery as crews prepare training and inspections.",
-      "fullBrief": "A seven-year-old MAX 7 built in 2019 moves toward Southwest delivery as crews prepare training and inspections.",
-      "url": "https://simpleflying.com/boeing-readies-1st-737-max-7-delivery-southwest-airlines/",
+      "id": "55337d084654ab",
+      "title": "Here’s How Much Range The Airbus A350-1000 Has Compared To The Boeing 777-300ER",
+      "summary": "The Airbus A350-1000 and Boeing 777-300ER are long-haul aviation titans, but the A350's slight edge in range may not be as decisive as it seems.",
+      "fullBrief": "The Airbus A350-1000 and Boeing 777-300ER are long-haul aviation titans, but the A350's slight edge in range may not be as decisive as it seems.",
+      "url": "https://simpleflying.com/how-much-more-range-a350-1000-has-vs-boeing-777-300er/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-05T18:56:40.000Z",
-      "category": "fleet",
+      "publishedAt": "2026-12-06T02:45:17.000Z",
+      "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Boeing 737 MAX"
+        "Boeing 777X",
+        "Airbus A350"
       ],
-      "airline": "Southwest Airlines",
+      "airline": null,
       "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
@@ -45,20 +46,20 @@
       "imageSlot": "cockpit"
     },
     {
-      "id": "7f8360cbd08612",
-      "title": "Here’s How Much More Efficient New Engines Are Compared To Older Generations",
-      "summary": "A closer look at how engine design has evolved to boost fuel efficiency, and where it's going from here.",
-      "fullBrief": "A closer look at how engine design has evolved to boost fuel efficiency, and where it's going from here.",
-      "url": "https://simpleflying.com/how-much-more-efficient-new-engines-are-compared-to-older-generations/",
+      "id": "df8856d350fd35",
+      "title": "These Are The Oldest Boeing 737s Southwest Airlines Flies In 2026",
+      "summary": "Southwest is still relying on 737s that are over 20 years old for daily rotations across the US.",
+      "fullBrief": "Southwest is still relying on 737s that are over 20 years old for daily rotations across the US.",
+      "url": "https://simpleflying.com/oldest-boeing-737s-southwest-airlines-flies-2026/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-05T18:30:18.000Z",
+      "publishedAt": "2026-12-06T02:00:17.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": null,
-      "region": "Global",
+      "airline": "Southwest Airlines",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -67,19 +68,19 @@
       "imageSlot": "hangar"
     },
     {
-      "id": "306913390d70a3",
-      "title": "How A Merger Handed Delta Air Lines Its Most Valuable Widebody",
-      "summary": "The A330 remains a key workhorse at Delta today.",
-      "fullBrief": "How A Merger Handed Delta Air Lines Its Most Valuable Widebody. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/bankrupt-carrier-handed-delta-air-lines-its-most-valuable-widebody/",
+      "id": "84e162e9ce2588",
+      "title": "The 5 Heaviest Cargo Aircraft Ranked By Maximum Payload Now That The An-225 Is Gone",
+      "summary": "The five super heavyweight freighters vying for Mriya's vacant crown as the world's largest airlifter.",
+      "fullBrief": "The five super heavyweight freighters vying for Mriya's vacant crown as the world's largest airlifter.",
+      "url": "https://simpleflying.com/5-heaviest-cargo-aircraft-ranked-maximum-payload-an-225-gone/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-05T18:24:04.000Z",
-      "category": "fleet",
+      "publishedAt": "2026-12-06T01:00:18.000Z",
+      "category": "industry",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": "Delta Air Lines",
+      "airline": null,
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
@@ -89,13 +90,101 @@
       "imageSlot": "runway"
     },
     {
-      "id": "01b8167f62b7d0",
-      "title": "5 Allegiant Air Routes From Orlando Sanford That Fly Almost Every Day In 2026",
-      "summary": "Allegiant flies to 65 cities from Orlando Sanford, but only a few routes run daily.",
-      "fullBrief": "Allegiant flies to 65 cities from Orlando Sanford, but only a few routes run daily.",
-      "url": "https://simpleflying.com/5-allegiant-air-routes-orlando-sanford-fly-amost-everyday-2026/",
+      "id": "91ba214532ffa9",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran - Air & Space Forces Magazine",
+      "summary": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran &nbsp;&nbsp; Air & Space Forces Magazine",
+      "fullBrief": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran &nbsp;&nbsp; Air & Space Forces Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzE1RTMxUGNyWnJtRU1VZzlOR0l6SlJBY3pIbEgxSWZPV2pKRnFYaHc5WjVIZGJCWGdQTWpJWTVId3Fld2h6cHFyNHljVUxRckI0OWw4LTFLem0xZzBFZ2QzanJGUjg1NmlZM0tqM2ZaRWtqMm5LNjF0RnpETEFGWG1LNHFrWE9mSEFrRlUxVGNBT1ZfTTJibVln?oc=5",
+      "source": "Air & Space Forces Magazine",
+      "publishedAt": "2026-12-06T00:05:59.000Z",
+      "category": "incidents",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "03d547ef88547a",
+      "title": "Edelweiss To Operate Flights On SWISS-Branded Airbus A220s From Zurich Next Summer",
+      "summary": "Edelweiss is turning to its sister airline's smaller Airbus A220s to supplement its short-haul fleet during next summer's peak.",
+      "fullBrief": "Edelweiss is turning to its sister airline's smaller Airbus A220s to supplement its short-haul fleet during next summer's peak.",
+      "url": "https://simpleflying.com/edelweiss-operte-flights-swiss-branded-airbus-a220s-zurich-next-summer/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-05T18:00:19.000Z",
+      "publishedAt": "2026-12-05T23:05:18.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "7d09152004d645",
+      "title": "Why Engine Manufacturers Actually Detonate Engines During Rigorous Testing Phases",
+      "summary": "The explosive demands of jet engine certification trials.",
+      "fullBrief": "Why Engine Manufacturers Actually Detonate Engines During Rigorous Testing Phases. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/engine-manufacturers-detonate-engines-rigorous-testing-phases/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-05T23:00:18.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "1f4ddbc2d91da9",
+      "title": "KLM Cancels Over 90 Intercontinental Flights For December Due To Aircraft Availability Woes",
+      "summary": "KLM prioritizes flights on multi daily routes and offers rebooking as maintenance backlogs stretch into the holidays.",
+      "fullBrief": "KLM prioritizes flights on multi daily routes and offers rebooking as maintenance backlogs stretch into the holidays.",
+      "url": "https://simpleflying.com/klm-cancels-over-90-intercontinental-flights-december-aircraft-availability/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-05T21:17:57.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Air France-KLM",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "fe4c2f50c2027a",
+      "title": "We Tracked The World's Longest Commercial Flights: Here's How Long They Really Took",
+      "summary": "The world's longest flights by distance aren't necessarily the longest in the air. Our Flight Tracker data reveals a surprising ranking.",
+      "fullBrief": "The world's longest flights by distance aren't necessarily the longest in the air. Our Flight Tracker data reveals a surprising ranking.",
+      "url": "https://simpleflying.com/we-tracked-worlds-longest-commercial-flights/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-05T21:00:18.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -103,6 +192,72 @@
       ],
       "airline": null,
       "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "feffab2b051814",
+      "title": "Man Arrested After Breaching Security & Running Across Runway At Phoenix Sky Harbor",
+      "summary": "Thunderstorms and a runway intruder stalled operations at PHX, delaying dozens of services at the American Airlines hub.",
+      "fullBrief": "Thunderstorms and a runway intruder stalled operations at PHX, delaying dozens of services at the American Airlines hub.",
+      "url": "https://simpleflying.com/man-arrested-breaching-security-running-across-runway-phoenix-sky-harbor/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-05T20:11:39.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "American Airlines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "e0ec36dc9c395a",
+      "title": "Allegiant Air Cancels 28 Nonstop Routes: See Full List Now",
+      "summary": "Five of these are from its largest base.",
+      "fullBrief": "Allegiant Air Cancels 28 Nonstop Routes: See Full List Now. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/allegiant-air-cancels-28-nonstop-routes-see-full-list-now/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-05T20:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "182eff45c17874",
+      "title": "Already 7 Years Old: Boeing Readies 1st 737 MAX 7 Delivery To Southwest Airlines - Simple Flying",
+      "summary": "Already 7 Years Old: Boeing Readies 1st 737 MAX 7 Delivery To Southwest Airlines &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "Already 7 Years Old: Boeing Readies 1st 737 MAX 7 Delivery To Southwest Airlines &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWXktUENLMFNTVmVidXhEZUJUbUlPQWNLaTdad25yNEh1V2IwajlENnNjZVV4VVlnOGFBYnFrZWRCUWYxb2dlbHlad0k2MExhWFFTbnZTRDVJb183cHVjdFJvcFpnd3AyYlFPRm5NeGlMX1hCbFduM2ZHLWdzanJiSmJPSXo2VXQ4eEE?oc=5",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-05T18:56:40.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": "Southwest Airlines",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -133,101 +288,13 @@
       "imageSlot": null
     },
     {
-      "id": "75bb438b809e94",
-      "title": "The Hubs & Airlines Flying The US' Rarest Widebody In 2026",
-      "summary": "Investigating where the most unique variant of the Boeing 767 can be found flying today.",
-      "fullBrief": "Investigating where the most unique variant of the Boeing 767 can be found flying today.",
-      "url": "https://simpleflying.com/hubs-airlines-flying-us-rarest-widebody-2026/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-05T17:01:20.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "88b90daf340f6e",
-      "title": "Why The Boeing 747 Classic's 971 Lights, Gauges, & Switches Became 365 On The 747-400",
-      "summary": "The Boeing 747-400 brought about a drastic cockpit redesign.",
-      "fullBrief": "Why The Boeing 747 Classic's 971 Lights, Gauges, & Switches Became 365 On The 747-400. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/boeing-747-classic-971-lights-gauges-switches-became-365-747-400/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-05T16:00:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "ac08ae3c9f4a03",
-      "title": "Alaska Airlines' Year-Round Burbank Network Is Now Just 4 Cities After Dropping Eugene & Redmond For Good",
-      "summary": "Alaska won’t bring back its Burbank flights to Eugene and Redmond. With Pasco also gone, its year-round Burbank network is down to four cities.",
-      "fullBrief": "Alaska won’t bring back its Burbank flights to Eugene and Redmond. With Pasco also gone, its year-round Burbank network is down to four cities.",
-      "url": "https://simpleflying.com/alaska-airlines-year-round-burbank-network-4-cities-dropping-eugene-redmond/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-05T15:00:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Alaska Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "aa85c7552816d8",
-      "title": "easyJet Cancels 11 Routes From Europe's 4th-Busiest Airport: See Full List Now",
-      "summary": "Most of these routes have already been discontinued, with Lanzarote the only exception.",
-      "fullBrief": "Most of these routes have already been discontinued, with Lanzarote the only exception.",
-      "url": "https://simpleflying.com/easyjet-cancels-11-routes-from-europes-4th-busiest-airport/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-05T14:16:35.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "b2376ffdec346f",
       "title": "Cuban Plane Incident: Could Havana Lawfully Shoot Down the Leaflet Flight? - Diplomacy and Law",
       "summary": "Cuban Plane Incident: Could Havana Lawfully Shoot Down the Leaflet Flight? &nbsp;&nbsp; Diplomacy and Law",
       "fullBrief": "Cuban Plane Incident: Could Havana Lawfully Shoot Down the Leaflet Flight? &nbsp;&nbsp; Diplomacy and Law",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84cGtmU2pFTHk0eGxhZmVpSlE1ZzJvNE5iOG55MWl6U2VnZjh5eUl2YUVKU1VVWm9Uc2pVRTNaUl83aGFUekkzcTJLdUFvRmtxdkdMbXpydklEcVJHRDdRT3hwN1JpLWFw?oc=5",
       "source": "Diplomacy and Law",
-      "publishedAt": "2026-12-05T14:10:26.000Z",
+      "publishedAt": "2026-12-05T16:10:57.000Z",
       "category": "incidents",
       "severity": "incident",
       "aircraftModels": [
@@ -265,20 +332,20 @@
       "imageSlot": null
     },
     {
-      "id": "e537d17b0934b3",
-      "title": "8 Small US Airports Getting Bombardier CRJ700 Hub Flights In 2026, With American Eagle Testing Naples On Weather & Runways",
-      "summary": "The regional jet renaissance offering more options to fly all over the US.",
-      "fullBrief": "8 Small US Airports Getting Bombardier CRJ700 Hub Flights In 2026, With American Eagle Testing Naples On Weather & Runways. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/8-small-us-airports-bonbardier-crj700-hub-flights-2026-american-eagle-naples-weather-runways/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-05T14:01:18.000Z",
+      "id": "fd97037b1da0c0",
+      "title": "Boeing 787 vs A330neo: How Much Each Costs and Why Airlines Choose Them - The Aviation Hub",
+      "summary": "Boeing 787 vs A330neo: How Much Each Costs and Why Airlines Choose Them &nbsp;&nbsp; The Aviation Hub",
+      "fullBrief": "Boeing 787 vs A330neo: How Much Each Costs and Why Airlines Choose Them &nbsp;&nbsp; The Aviation Hub",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2pYWEk2V21IeU1xOWlrTkVQazFTeEk2V3VIeWd6TGdXUVd0dHlyZjExbzFZZG1sUEhLanlwOEpYLUUyYklaR3d6UGZmZWxVdXVGd1h0TUh3dlhyamZlczhpVnBiekJkeVZJX2ZqaHRvVm16MHlLWmFGZUNNTnUyOUVTbXRRRDEzZkF2WGZIUDNIcVdSSlBGTGs3dHMtOTFXT3c?oc=5",
+      "source": "The Aviation Hub",
+      "publishedAt": "2026-12-05T14:00:00.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Boeing 787"
       ],
       "airline": null,
-      "region": "Global",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -331,45 +398,23 @@
       "imageSlot": null
     },
     {
-      "id": "07586dcbb70de9",
-      "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured - ABC News - Breaking News, Latest News and Videos",
-      "summary": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-05T10:37:24.000Z",
-      "category": "incidents",
-      "severity": "accident",
+      "id": "d2cb5b6432f31c",
+      "title": "Door Plug Explained: Why the 737 MAX 9 Has One - The Aviation Hub",
+      "summary": "Door Plug Explained: Why the 737 MAX 9 Has One &nbsp;&nbsp; The Aviation Hub",
+      "fullBrief": "Door Plug Explained: Why the 737 MAX 9 Has One - The Aviation Hub. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWUwdXAwYWcySl9jclF4Ui1WUGMwWG85VVc1ckVHeml1WkhFNFk0U1BwVUhfa191TWVJZjZXZndjZWE5TGhTN3hVM0hGY0NFU1ZzcWJ4NW1uQ0lkQzBIdU8xcXQ5SGFDck1nNjhkR2ZVeHFGWkNLdmdrQVNhY2I4SE9qbUtNTGNWWEZXdG9iMWhCRU15RWJCbmp3?oc=5",
+      "source": "The Aviation Hub",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "category": "industry",
+      "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Boeing 737 MAX"
       ],
       "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
+      "region": "Global",
+      "icaoCode": null,
       "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "29722cd4be75ed",
-      "title": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB - ABC News - Breaking News, Latest News and Videos",
-      "summary": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3hjNDZDRVZpT05lTHdHTDhvVnZNU1BCNV9WQmtabENuZVhmSlRMU18wVnhuMlNTVFZKcmNZMlJXdy1ONVg5Y2RGX0VXM0d1X3FDT01IOUpoMXBOWjM5UzJTUzFEM09Mb2toTDljYjRjVWs5VXhNYnNERjlEYmcyWHFSQU5SQzVSc3luSHNHdjFnSmZMNF91OXEyNklKSm8?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-05T09:46:44.000Z",
-      "category": "incidents",
-      "severity": "accident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
+      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -381,7 +426,7 @@
       "fullBrief": "Bland times for India's SpiceJet: Airline halts flights over cash woes &nbsp;&nbsp; DW.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUE1aTFdldjd2YUZZdS1IZXBwVmNvN3ZNRW8tbU1sRkdJbkFWNVlUZ3JNNWxYbUxFanBUYXBuVWNOc2dDV2x4bHdZUmNRUHNvNlI4M295dEpLWXJIX3F1ZHE3c0FhbFdLYXZ1TUx3NFMzcnp4czlGLVhjSDlXNFFMc3NsUXR0UDZWc3VqaFVEWEozb3NrNUlZWU5vTUx4M3FoU2d0MUQzOA?oc=5",
       "source": "DW.com",
-      "publishedAt": "2026-12-05T07:20:07.000Z",
+      "publishedAt": "2026-12-05T09:43:17.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
@@ -441,23 +486,67 @@
       "imageSlot": null
     },
     {
-      "id": "6fa4514f264290",
-      "title": "8,000 Miles: Delta Air Lines' 11 New Ultra-Long Nonstop Routes - Simple Flying",
-      "summary": "8,000 Miles: Delta Air Lines' 11 New Ultra-Long Nonstop Routes &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "8,000 Miles: Delta Air Lines' 11 New Ultra-Long Nonstop Routes &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFUV3EtSFUyeU04dVR4N0lGdGVDbXJtNDl3NWJpRUwwdXZHdm1MMjFXWEpUMXNKSXd3M1Y2ZmR4VGp1YXNkZDlXYnpOWEFHdlVnd0Z4MVBrTnB2TVdqWE8zUGRlNjNqZUVaeWkxVi02QjMyQlYzM05ScTh6LS1mVF9R?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-04T20:35:18.000Z",
+      "id": "8040c44e39c326",
+      "title": "Employees injured after Lufthansa Boeing 787 nose gear collapses at Frankfurt Airport - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Employees injured after Lufthansa Boeing 787 nose gear collapses at Frankfurt Airport &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Employees injured after Lufthansa Boeing 787 nose gear collapses at Frankfurt Airport &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWJ5SUQtY29BZ09jZnYyeFFLRk04ZTBqWTlqZnBxR1ludGl1cFpoeUFlR3A5b2sxdEVNZEU3b0NvRGJ5NHpyVkRZZFltVGZXcHF5d0RGOTZWU19KNnp6YmRERnJzY2dVSjZmRU85VEpwOWxWeERkVHNDX2xCcm5tVFNxeW1XOVFYOE9UUnIta0lpdzRqeHJ5WTVTakRRZm9xZ2V6TDcxVWQtLTDSAbABQVVfeXFMTTcwY2lWVVJUbVdvQUZLNkhhaHdLN3VEYWx1SGVUYkNnN2ZYYWxERkpFSXM3SkJuV0VPT3NNOWdRQTY2T2FPSzEzV2ZIaUwzTGQ0b3VIR1Y4TVZiU05OOW5Jc2FabGJSY284cnJMRHl3UXhqako5N3VPaWJsX203ZUhSekU3alJ3U251RTNrdXRxMGJiTDVQMTBLS3NCM09pZHU1a2xEd2NySUcxVEZhaEQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-04T21:38:45.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Boeing 787"
       ],
-      "airline": "Delta Air Lines",
-      "region": "Global",
+      "airline": "Lufthansa",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "d8924cac484107",
+      "title": "Suspect in FlyDubai incident was previously identified as security risk: Officials - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1N5TlRFVUo5b3RqUm1BZGJfRU5wdHUzaGRNZkRDc0xLZ2tfNnhfeTZjZ01lZXFQVVVXSGFSYVB4OFFzZGV0MWU2U2dJUFpOTl8zc3FKTEVlaXNEYUNLV19NcHFROHh6S1NmVkJQV1QwZzdYTmdrQlR4bkowMm1sMU1uOE1ZNUtvd09lMmpGY2VZaF90dlVvaS1QMXpBMUlWbUhMR3dqQ29ZUi1GQU5QckprRdIBuAFBVV95cUxOSWNIMGs5NjZWNVFfbWdmVVZOQ2lrRHg5dzlLcVFxOHRST3NDY2FkNFAzZ19VVFEtbHhTLTROTHkwNjBUajZlbnpWSjcyZUJPR2x6NmpIUFRpeXhxMnI0VVdnS2Fvd1BHb1lqdndkb2w4cnBrQjdINnhTSy1UWXRLN1R3ejRCdXlfTjRjVGZNaExMdE9MZG95dVBIY2pKbnByVVFBclhnUGpzZEoyaXVwT1NkZEhtRUJy?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-04T21:11:42.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "50ec12c50de3d1",
+      "title": "Parents and 2 young children among victims of Learjet crash in Florida, family says - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTdycGxLUWR0ZlBWeV9meFZLdnFxbk1pc1FjOW1VS2VNQmtvdFF5bjZtdEZ0X2ZEdXhSQ1d2RlB4amo2OUtDbzdvTXJMc2llZDNfanZLdWh4UGF3TWZINmlheWZxUWplQ2JudUNqS2ZBWTd0N1E4SUpIeURzLXlBaDVod3d5Z9IBiwFBVV95cUxPd0xPa3N0TzV0S1BaM0k5OWV4WndqT18xemxZd1NSak03YUI3ZUxrLUpzWU9lQk1JZlFXaXIwUGloeEpsWWJqNEY4VXVnVHhyRDlyUUttN0JHeFlIRXFlZHZZbFI1YU9nQW13MkpEbElKaFZIN1lacU9VbTJzNHJMVG1JWFdYd0RUdWM4?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-04T20:39:41.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -727,28 +816,6 @@
       "imageSlot": null
     },
     {
-      "id": "c9ec3a9962d86c",
-      "title": "Austrian Airlines Looks To Long-Haul Growth Despite 787 Reallocation - Aviation Week",
-      "summary": "Austrian Airlines Looks To Long-Haul Growth Despite 787 Reallocation &nbsp;&nbsp; Aviation Week",
-      "fullBrief": "Austrian Airlines Looks To Long-Haul Growth Despite 787 Reallocation &nbsp;&nbsp; Aviation Week",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkNOQzdjcG02c3dpYm1IMi1ocXM2dEtFTDhNUTRmT0ZHMFJIWmVSbndJN0JULWZ4cHFhV281bWZFOHRMeVhNN0FDSHJDakNWYlI4UmJsN0drMS1tLTRfSFFpVWZoQVh1MU1GcU91X1JDTnFIMkpBaVgyX3VCelFpVWptQjlxQzJWS1ZLRVpRdTQ0cFhGeFVTZzd6YWQ2NE9DY2RTQzVUWEpHcGcwSGFCY3NiVVM4dmtBR1dhOVJR?oc=5",
-      "source": "Aviation Week",
-      "publishedAt": "2026-12-03T22:11:16.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "c8de2d80138236",
       "title": "FAA orders Airbus A220 throttle replacements after thrust lever jams in flight",
       "summary": "The US Federal Aviation Administration (FAA) has ordered operators to replace certain Airbus A220 throttle assemblies, in the… The post FAA orders Airbus A220 throttle replacements after thrust lever jams in flight appeared first on AeroTime .",
@@ -881,28 +948,6 @@
       "imageSlot": null
     },
     {
-      "id": "7ba56834efd51a",
-      "title": "Canada's Flair Airlines Highlights Training Efficiencies of MPS Boeing 737 MAX Flight Training Device - afm.aero",
-      "summary": "Canada's Flair Airlines Highlights Training Efficiencies of MPS Boeing 737 MAX Flight Training Device &nbsp;&nbsp; afm.aero",
-      "fullBrief": "Canada's Flair Airlines Highlights Training Efficiencies of MPS Boeing 737 MAX Flight Training Device &nbsp;&nbsp; afm.aero",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTNRcDkxOVhpWENyNm81bENDUXFMeHJDY3lZSDlHSTNfT0RjOTB6dHpXakVUTy1BN0kxM2VzN09SZVBZb2RvZGdBSGlLV0F5YnRlRE9JQTV4alJPcEd1NmxkTnRMZmIyRE1hVTBoZUk5QWNBZ2NpRFVhSi12ZURyQlFSUGFKNGM4UFpWclI3eTgya2RrQ3ZkQXNUdkZaY2RmUzhFZGZFcE5DVzNCaHY2QmVuT3VNZWJ5?oc=5",
-      "source": "afm.aero",
-      "publishedAt": "2026-12-03T09:10:24.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "96bd90e6ea8159",
       "title": "Woman headed to Florida causes chaos on flight after bathroom request denied - Cleveland.com",
       "summary": "Woman headed to Florida causes chaos on flight after bathroom request denied &nbsp;&nbsp; Cleveland.com",
@@ -925,43 +970,20 @@
       "imageSlot": null
     },
     {
-      "id": "def272c714ac9d",
-      "title": "Why The Boeing 737 MAX Has Actual Door Plugs When The Airbus A321neo Doesn't To Hold More Passengers - Simple Flying",
-      "summary": "Why The Boeing 737 MAX Has Actual Door Plugs When The Airbus A321neo Doesn't To Hold More Passengers &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Why The Boeing 737 MAX Has Actual Door Plugs When The Airbus A321neo Doesn't To Hold More Passengers &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVAzQWtpR2NhaWJqZXhTZzByaWt2d09WQzZ5cnlaRkdRYnUycUJaWW9ZclU1ZTFFTXJyaUF0UE90b1pSV3pRd1BNam1oRjc3amUwS0E0eU10NFJwNWQxUWZoVnlyQXVLYjVDSmdrQVpDTW9NeWxYNkpPRk4tWFYweVNvaFZyMDdpTVpFMDdoYkhubTZFRUJoWDJocDdFbXVzR0RVNDNqbWc?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-02T20:00:18.000Z",
+      "id": "66b1c2f198091d",
+      "title": "Flight Review: Delta One, Airbus A350, Los Angeles to Melbourne - Business Traveller",
+      "summary": "Flight Review: Delta One, Airbus A350, Los Angeles to Melbourne &nbsp;&nbsp; Business Traveller",
+      "fullBrief": "Flight Review: Delta One, Airbus A350, Los Angeles to Melbourne &nbsp;&nbsp; Business Traveller",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpMbnVZR0ppaGtvd1hEbmxVaEZwcmdoRmtuSEg4cEx0OTUzTS1wcHVONUY5UThCb3Rjd1hNVVR3NnlucmpkNXhWWVVwUVFzNUU0NV8xdmN6VUJneTcwbzZsWkdnZ0ZnTjJfb0FDU2hva2FKUHVxSHEwbV9KOUlWLWg0bUU4M2VmU1ZPakh6b0V2T1lweVVoOEZ3alFETmZfVDdSdzZzZjZTaVZF?oc=5",
+      "source": "Business Traveller",
+      "publishedAt": "2026-12-02T15:26:58.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Boeing 737 MAX",
-        "Airbus A320neo"
+        "Airbus A350"
       ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "1a2004edecdbe5",
-      "title": "Gearbox Damage Found: British Airways Boeing 787-10 Needs A New Engine After Boston Emergency - Simple Flying",
-      "summary": "Gearbox Damage Found: British Airways Boeing 787-10 Needs A New Engine After Boston Emergency &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Gearbox Damage Found: British Airways Boeing 787-10 Needs A New Engine After Boston Emergency &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeEdEaU5fUGsyMXVlT1dvNER5SVR0MnFQakppTURlenF2ckJlbkpwd1lRRF9KQXlYdlhpdXZZanpQLWRPa21RdjZteHg1UUdnRkxpMFYyMEY4Vi1OTDh4QWttVWNybzY3c1VrSFpSb3NhejBRMzhqVDFRR2JpZ2h0UjhSUW55Wnd5dUxESDlNa1Q3SjBET2VMMV9GdHdxMzVFbVdYY01lNC1jQlZuSzJBZVctakxwcUFmRXc?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-02T18:22:44.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": "British Airways",
-      "region": "North America",
+      "airline": "Delta Air Lines",
+      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -1014,28 +1036,6 @@
       "imageSlot": null
     },
     {
-      "id": "def6037df63445",
-      "title": "48 Hours in Tokyo With an Airline Pilot - The New York Times",
-      "summary": "48 Hours in Tokyo With an Airline Pilot &nbsp;&nbsp; The New York Times",
-      "fullBrief": "48 Hours in Tokyo With an Airline Pilot - The New York Times. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LZVZOamdKQ3lGN0lzMXJqMVdla3NDMTB6Y281UjVSNjNHUnZnMkYzMjlkU1JXckFTbFI0RUFyeHAwcDlzeXZqYm9FcEY1bnBlcERFMGtKcFFTUG5idTVnUnpLaWVMLUZiU19wUXA1LWE4MHZZOXEtVw?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "0042ae9534b9a5",
       "title": "American Airlines flight diverted after mid-air incident; video shows man being restrained - ABC7 Los Angeles",
       "summary": "American Airlines flight diverted after mid-air incident; video shows man being restrained &nbsp;&nbsp; ABC7 Los Angeles",
@@ -1058,7 +1058,7 @@
       "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-05T19:37:58.338Z",
+  "lastUpdated": "2026-12-06T04:34:18.333Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1089,20 +1089,21 @@
   ],
   "stats": {
     "total": 48,
-    "incidents": 12,
+    "incidents": 13,
     "breaking": 10,
     "byAircraft": {
-      "Regional & Cargo": 35,
-      "Boeing 737 MAX": 4,
-      "Airbus A350": 2,
+      "Airbus A220": 2,
+      "Boeing 777X": 1,
+      "Airbus A350": 4,
+      "Regional & Cargo": 33,
+      "Boeing 737 MAX": 3,
       "Boeing 787": 5,
-      "Airbus A320neo": 2,
-      "Airbus A220": 1
+      "Airbus A320neo": 1
     },
     "byCategory": {
-      "industry": 8,
-      "fleet": 28,
-      "incidents": 11,
+      "fleet": 25,
+      "industry": 10,
+      "incidents": 12,
       "regulatory": 1
     }
   }
