@@ -1,13 +1,13 @@
 {
   "articles": [
     {
-      "id": "7e2fdb0e673acf",
-      "title": "The Top 5 Can't-Miss Aviation Museums Across The USA",
-      "summary": "Two of these museums are notable for floating on water.",
-      "fullBrief": "The Top 5 Can't-Miss Aviation Museums Across The USA. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/top-cant-miss-aviation-museums-across-the-usa/",
+      "id": "2edab785c01471",
+      "title": "Why JetBlue Keeps Struggling Despite Doing So Much Right",
+      "summary": "JetBlue's financial struggles have persisted despite its reputation for providing a high-quality passenger experience.",
+      "fullBrief": "JetBlue's financial struggles have persisted despite its reputation for providing a high-quality passenger experience.",
+      "url": "https://simpleflying.com/why-jetblue-keeps-struggling-despite-doing-so-much-right/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-12T02:45:17.000Z",
+      "publishedAt": "2026-12-13T02:45:17.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -23,14 +23,234 @@
       "imageSlot": "hero"
     },
     {
-      "id": "3001fe8e9ea9f0",
-      "title": "Why American Airlines Actually Couldn’t Revert Back To A Bare Metal On Its Latest Retro Livery",
-      "summary": "The technical difficulties that stripped away AA's classic metallic color scheme.",
-      "fullBrief": "The technical difficulties that stripped away AA's classic metallic color scheme.",
-      "url": "https://simpleflying.com/why-american-airlines-couldnt-revert-back-bare-metal-latest-retro-livery/",
+      "id": "5063abdd56b682",
+      "title": "Why Boeing Got Pushback From Its 2-Crew Cockpit Introduction On The 767",
+      "summary": "The 767 brought plenty of scrutiny when it was first introduced, opting for a two-pilot cockpit instead of the widely accepted three person-cockpit",
+      "fullBrief": "The 767 brought plenty of scrutiny when it was first introduced, opting for a two-pilot cockpit instead of the widely accepted three person-cockpit",
+      "url": "https://simpleflying.com/why-boeing-got-pushback-from-its-2-crew-cockpit-introduction-on-the-767/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-12T02:01:17.000Z",
+      "publishedAt": "2026-12-13T02:00:17.000Z",
       "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "cockpit"
+    },
+    {
+      "id": "29af8d30dc4fad",
+      "title": "How Boeing Got The 747 Certified In 1969 After Around 10 Months Of Development When Its Latest Jet Has Been Testing For 7 Years",
+      "summary": "The development, testing, and certification process in aviation's bygone era was incomparably quicker than it is today.",
+      "fullBrief": "The development, testing, and certification process in aviation's bygone era was incomparably quicker than it is today.",
+      "url": "https://simpleflying.com/how-boeing-747-certified-1969-4-months-development-latest-jet-7-years/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-13T01:01:17.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "hangar"
+    },
+    {
+      "id": "e8cba45424446f",
+      "title": "United Airlines Won't Rule Out Bringing Back International First Class: Here's Why",
+      "summary": "United leaves the door open to international first class as it expands its premium Polaris offerings.",
+      "fullBrief": "United leaves the door open to international first class as it expands its premium Polaris offerings.",
+      "url": "https://simpleflying.com/united-airlines-wont-rule-out-international-first-class/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-13T00:43:52.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "United Airlines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "runway"
+    },
+    {
+      "id": "dffaf1f76dcc5d",
+      "title": "The B-52 Will Likely Cross 100 Years Of Flying After Its Rolls-Royce Engine Upgrade",
+      "summary": "Why the B-52 has been in service for so long and will keep flying until the 2050s.",
+      "fullBrief": "Why the B-52 has been in service for so long and will keep flying until the 2050s.",
+      "url": "https://simpleflying.com/b-52-likely-cross-100-years-flying-rolls-royce-engine-upgrade/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-12T23:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "5d4a6edf2ddc80",
+      "title": "Skydive Sebastian's Cessna makes emergency landing on golf course - WPBF",
+      "summary": "Skydive Sebastian's Cessna makes emergency landing on golf course &nbsp;&nbsp; WPBF",
+      "fullBrief": "Skydive Sebastian's Cessna makes emergency landing on golf course &nbsp;&nbsp; WPBF",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORU9lc21MOFNGY0IwWlNmVHJkVHNxN3g0X1VlNmZQUUJZQ0lIMWN2dFNDV0FUUnhfSTVJdVlpZnpnQzFJaFlETU9fYldXTmFnRmFzY253SFRIV1Q4N0h0TlplZFRVZ3dFZkRUaVBnbUl0QWhIdkJXU05UZXFGZzZvT3Z5ZmdVV2pqalpLbTJlU29NNVotZjZR?oc=5",
+      "source": "WPBF",
+      "publishedAt": "2026-12-12T22:40:00.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": "WPBF",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "5a6518dfd0c888",
+      "title": "Why Doesn't The Boeing 737 Have Landing Gear Doors?",
+      "summary": "What is behind this design feature, and is it really all that unusual at all?",
+      "fullBrief": "Why Doesn't The Boeing 737 Have Landing Gear Doors?. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/boeing-737-has-no-landing-gear-doors-why/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-12T22:30:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "b2f65f6b47b84c",
+      "title": "How Much Air New Zealand Business Premier Costs From Auckland To New York On The Boeing 787-9",
+      "summary": "Discover Air New Zealand Business Premier prices from Auckland to New York, 787-9 fares, and the exclusive Luxe seat upgrade.",
+      "fullBrief": "Discover Air New Zealand Business Premier prices from Auckland to New York, 787-9 fares, and the exclusive Luxe seat upgrade.",
+      "url": "https://simpleflying.com/air-new-zealand-business-premier-cost-auckland-new-york-787-9/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-12T21:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "5fcc26af64d6b2",
+      "title": "Real Life ‘Home Alone’: Family Realized They Boarded A United Airlines Flight Without Son",
+      "summary": "A gate agent and pilot coordinated to bring the missing passenger aboard, and the flight left nine minutes late.",
+      "fullBrief": "A gate agent and pilot coordinated to bring the missing passenger aboard, and the flight left nine minutes late.",
+      "url": "https://simpleflying.com/family-realizes-boarded-united-airlines-flight-without-son/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-12T19:26:37.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "United Airlines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "fd4fa5d48f4a9d",
+      "title": "How Long Does An Airbus A350 Maintenance Program Update Take?",
+      "summary": "A new EASA directive tightens Airbus A350 maintenance limits. The FAA's 90-hour estimate raises a bigger question for airlines.",
+      "fullBrief": "A new EASA directive tightens Airbus A350 maintenance limits. The FAA's 90-hour estimate raises a bigger question for airlines.",
+      "url": "https://simpleflying.com/how-long-airbus-a350-maintenance-program-update/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-12T19:00:18.000Z",
+      "category": "regulatory",
+      "severity": "advisory",
+      "aircraftModels": [
+        "Airbus A350"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "72ae5ee050c09d",
+      "title": "The End Of An Era: Fort Myers Loses Sole Transatlantic Flight After 33 Years",
+      "summary": "The airline cites network reviews as its A330s shift toward more lucrative routes across its wider schedule.",
+      "fullBrief": "The airline cites network reviews as its A330s shift toward more lucrative routes across its wider schedule.",
+      "url": "https://simpleflying.com/the-end-of-an-era-fort-myers-loses-sole-transatlantic-flight-after-33-years/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-12T18:53:41.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "6f7fb2e8865439",
+      "title": "American Airlines pilots faced an unusual engine emergency. Here’s what happened - Cleveland.com",
+      "summary": "American Airlines pilots faced an unusual engine emergency. Here’s what happened &nbsp;&nbsp; Cleveland.com",
+      "fullBrief": "American Airlines pilots faced an unusual engine emergency. Here’s what happened &nbsp;&nbsp; Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUTE2SUU2Z1RtSWo5Vy0tNnprQmtCYXVtT3dGc21VOGFiVW5jVHFGeURYS2xrQ1BYRk9xdkJ1d0Nta2VPM3ZSakdFZWp3YzhyVzVvMXJVaWQ2aFdBTnAxN00wd1pJTVBxOFo3UU4tdE9IYnpKXzNUZVhEOU1DWmVRTXc2VHhuYnBaV3lITVdTVWh2X3FZNVZmcXpWUXk1S3hIbGZVT2VicktMN2Y5cDIyeUZpUWQ0ZzZvbWszNDVsSdIB0wFBVV95cUxPV2p3Rmpkd1dpVVBqQzJfSU44c0FPcDlfdkh6YjRwU2lReTZUbURzTTJaMlZqQjFnbFI1NkVIV19fakNOaVE3dkJCWmEzcTFhTU5EUC1sYkdlV1NJUFV6aGd1dG8wbWh2ZmlhNUo5RXRiZ0N6Z1J5VHNaeUdJMmxNQ05NdGxXRnh2bncyRUEtSGJZSEtzUWtwVVN1WDFmQk9sTzctbDhoaG9pSUxUUkFGcVRNZVF4V1VlYUU4aTRVRkFla2xpWWV2ME9pUXFYZ1JKTXZB?oc=5",
+      "source": "Cleveland.com",
+      "publishedAt": "2026-12-12T14:17:00.000Z",
+      "category": "incidents",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
@@ -42,17 +262,17 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "cockpit"
+      "imageSlot": null
     },
     {
-      "id": "c3b34ec2bf8c96",
-      "title": "The 1 Question Flight Attendants Hate When Passengers Ask, But Have To Give An Answer",
-      "summary": "Changes in temperature are unavoidable.",
-      "fullBrief": "The 1 Question Flight Attendants Hate When Passengers Ask, But Have To Give An Answer. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/1-question-flight-attendants-hate-passengers-ask-answer/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-12T01:00:17.000Z",
-      "category": "industry",
+      "id": "fbd958644021d2",
+      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says - Reuters",
+      "summary": "LOT Polish Airlines external service provider hit by cyberattack, PGL says &nbsp;&nbsp; Reuters",
+      "fullBrief": "LOT Polish Airlines external service provider hit by cyberattack, PGL says &nbsp;&nbsp; Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFZCSFpoQmp0Wl82YUVjMWs1QUl2TmNkVWFXZE9JbXNiaE0tbzBsY0pvOUNScmFGR2ViczZWVm1oRFpUSGtoZUV6cksxTXB2Z0VRbkdGeUFyOXBXRzhkaF9WUVJKOERMaTEtUW5CX0N0cHlvcmlfZ05sanZKckhNbjFpM1VMeWZIWlRneFAweWNmRUQtbW1ZSlFLeDRuT0lMeV9Cd3hBdkdyVU5IZmxhTWI3MjdTUS1Ua1lZazRDWDVaSnpK?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-12T13:43:44.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
@@ -64,45 +284,89 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "hangar"
+      "imageSlot": null
     },
     {
-      "id": "ec68220104be65",
-      "title": "Wizz Air confirms data breach, urges customers to change passwords ahead of holiday travel - Ynetnews",
-      "summary": "Wizz Air confirms data breach, urges customers to change passwords ahead of holiday travel &nbsp;&nbsp; Ynetnews",
-      "fullBrief": "Wizz Air confirms data breach, urges customers to change passwords ahead of holiday travel &nbsp;&nbsp; Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pWl83M3dyU0sxQW44Z096Vm9BRGlFWFFMaXdzVHlFU2lZUzZtTWtyYkVMenRjanFmcXRCcUhrbmZqNmd6UTFqbm5KVUQwYzRQSGVTTkJWdw?oc=5",
-      "source": "Ynetnews",
-      "publishedAt": "2026-12-12T00:49:59.000Z",
+      "id": "17a8778dd5640a",
+      "title": "American Airlines is Seriously Considering An Order For Airbus A350s in Massive Blow For Boeing - paddleyourownkanoo.com",
+      "summary": "American Airlines is Seriously Considering An Order For Airbus A350s in Massive Blow For Boeing &nbsp;&nbsp; paddleyourownkanoo.com",
+      "fullBrief": "American Airlines is Seriously Considering An Order For Airbus A350s in Massive Blow For Boeing &nbsp;&nbsp; paddleyourownkanoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUjc3UjJjQ0cyaWhUbnJWRlliTGtoM1RvMV80dGVEOHJWN2c5Y0YydktNcVBoTGlLQTlGVmVSLTF4ZjNTZU90VF85VW1hNXFPS1FibmZrQ1lOY3hvWmlwSm1Tb2x1ZXVHZE5Hc1EwbGNKTk05X0NPZExPeG83amdmSExKREVJU2pfZXV1SUJfNm5kbTVFaERsOEpLeXQxeXFjRnVMa0UxbGFRVm1TNWpGaDJ4cmR4eG40a2RBemROTGRpamVteGVIdmF1RVZqZ1FsUVVBQ3Y1Z3daUQ?oc=5",
+      "source": "paddleyourownkanoo.com",
+      "publishedAt": "2026-12-12T11:35:23.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "American Airlines",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "21c48ea8d48bad",
+      "title": "British Airways Has Now Installed Superfast Starlink Wi-Fi On Its Entire Boeing 787-8 Dreamliner Fleet - paddleyourownkanoo.com",
+      "summary": "British Airways Has Now Installed Superfast Starlink Wi-Fi On Its Entire Boeing 787-8 Dreamliner Fleet &nbsp;&nbsp; paddleyourownkanoo.com",
+      "fullBrief": "British Airways Has Now Installed Superfast Starlink Wi-Fi On Its Entire Boeing 787-8 Dreamliner Fleet &nbsp;&nbsp; paddleyourownkanoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUFRMV3lXME5tX2RoUXZxUkJQYzFDRV9fRGVaQ3NTQXJNcUJHdEFZTXZrUEtvTkNZVVhZcnlHNXE3Y2hPUTNwZ01TczZFcGRNNVpEZTc1Z0xhOXNqV1NJQjFUMWJnbG1CR29vdnhXWGNrczhWYUt1UDRFNjJpNUx4VGU2YUs2dmh0WFRmOGk5dFhrMjBqUGdOenY4VDFXSHA5YjBnZGxROV9zUHMtbXBJU2pRQnhtOFh0Z0hFX1RYeWdsVkVOdjVmVUt5aG95Z2w5S2hxVHRURzdGaXRrZk92QmFnTQ?oc=5",
+      "source": "paddleyourownkanoo.com",
+      "publishedAt": "2026-12-12T10:27:26.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": "British Airways",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "2b5afdc08baade",
+      "title": "Experienced backcountry pilot killed in Piper crash near Ocotillo Wells, NTSB says - Imperial Valley Press Online",
+      "summary": "Experienced backcountry pilot killed in Piper crash near Ocotillo Wells, NTSB says &nbsp;&nbsp; Imperial Valley Press Online",
+      "fullBrief": "Experienced backcountry pilot killed in Piper crash near Ocotillo Wells, NTSB says &nbsp;&nbsp; Imperial Valley Press Online",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOblVTSjZ5a0hoMW5zcE84eGppNUUxWU14cUZ0N0lfLXd1c2VjOVVkUlNxdTluVjF4bGwyOTZIZ25ReXlmUDNRRGZfZmc1b3YyZkNVc1B6TjAxRDdoNGdwS3NLYTBvaTVBLXh6aktXSjVZdGoyUjlKcGhVNVpXbVpXRFZ2MVQzbDRualhqNHJveF9zSzcwT3BTTWl5SkZ3b0M0anNQMi1uQlhYaFNscXhrNXAxN1FySG4yQjdoWmxlWTg2XzhDd3ZVWEl0RUdfYllQMWlqQkNzaGhjRE9nRWxzS1Zqa29QcDFEc0RTbFEzY01xdjQ5M2FFVEZ3?oc=5",
+      "source": "Imperial Valley Press Online",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
       "category": "incidents",
-      "severity": "routine",
+      "severity": "accident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
       "airline": null,
-      "region": "Global",
-      "icaoCode": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
       "flightNumber": null,
-      "isBreaking": false,
+      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "runway"
+      "imageSlot": null
     },
     {
-      "id": "9870eebc8e670a",
-      "title": "How Many Pilots Age Out Of Cockpits In The US Every Year?",
-      "summary": "4,300 pilots are set to hit mandatory retirement each year.",
-      "fullBrief": "How Many Pilots Age Out Of Cockpits In The US Every Year?. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/how-many-pilots-age-out-cockpits-us-year/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-12T00:01:17.000Z",
-      "category": "industry",
+      "id": "d9cd295692c83e",
+      "title": "Air India becomes first Indian airline to induct Airbus A350-1000 - ET TravelWorld",
+      "summary": "Air India becomes first Indian airline to induct Airbus A350-1000 &nbsp;&nbsp; ET TravelWorld",
+      "fullBrief": "Air India becomes first Indian airline to induct Airbus A350-1000 &nbsp;&nbsp; ET TravelWorld",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMVdYQWJuMjk2R2dTUThiMGlzQ1REYXY4VDVlNUhmRTFscDc5amVXRXpIT0wwcTZmWVFmTFV1bWVWT2lmNXRZNjZaYWJraGh0VTJ5Q0VKUVo1dGpGYnFWVjdiVm1nVWlkQ0d3amJzZnhvZUxkcUJxYWVwRU1aeXcwVC1OZFBDU3B0cTJfY2hwZy1hOU8tRDh6MS01bElZTzh0QVNnX2lBYklGWVJFLUI3Rld4VTlYRWNvUDhZUmJvZ2VQVWE4RGtBS1hpVTZmS1VPYnc3VVMzUmhEd9IB3wFBVV95cUxNb2Z6VUdITXBZM2lSczVlSzlnTUs3dWcweDlIMmY0eTdNazRIeU5lV1lEa0VEeGEtWG1Bb1RtYU92ZGhYTDBxWHR3UGNGYk83OHdMTEJfZGhENEFBdkt3dUw0bnNKRVpfLUpUMlVpenVZYVNvN2dESEg2aXF2QjN0b0hXcFhUVTk3ZlFkZ2IybUtYMFZKQVJwS1k1d0lCa3p2ZWtEVngwbFNwTEZqaEJvTHhKY2phNXFlaUVxQktlYXhjd3JQOS1LWXFxWXp1SDVNbEdDSVhPU3pibnpybmt3?oc=5",
+      "source": "ET TravelWorld",
+      "publishedAt": "2026-12-12T07:24:42.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Airbus A350"
       ],
-      "airline": null,
-      "region": "Global",
+      "airline": "Air India",
+      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -111,64 +375,20 @@
       "imageSlot": null
     },
     {
-      "id": "633e7491b86f32",
-      "title": "No Security Checks & No Baggage Carousel: My Air New Zealand Flight On A 21-Year-Old Turboprop",
-      "summary": "The compact Q300 offers good comfort on short hops, quick boarding, vineyard views from the window, and friendly onboard care.",
-      "fullBrief": "The compact Q300 offers good comfort on short hops, quick boarding, vineyard views from the window, and friendly onboard care.",
-      "url": "https://simpleflying.com/air-new-zealand-flight-review-akl-kke-5266/",
+      "id": "a5380655cec489",
+      "title": "American Airlines Weighs 1st Airbus A350 Order, 8 Years After Scrapping US Airways Deal - Simple Flying",
+      "summary": "American Airlines Weighs 1st Airbus A350 Order, 8 Years After Scrapping US Airways Deal &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "American Airlines Weighs 1st Airbus A350 Order, 8 Years After Scrapping US Airways Deal &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQk96SjB6VmUtRDl1OGhnbUR0MWxSX1ktTERBb085dVNpSWlpSTNTa2M0YXE4aFc1UWxIS2dSN0U5ZFpORElIR1VZalFqckFHZ1U5dVpHclg2X05tM0xsaXFKUUJWOVEzancwSEJJLUVoYzNzb3VoWFAyYUo5bkZYTEdhR3gybHNZUkVPbzhMOE05S3c?oc=5",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-11T23:00:18.000Z",
-      "category": "industry",
+      "publishedAt": "2026-12-12T05:38:16.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Airbus A350"
       ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "8cbb4701aa85f3",
-      "title": "42 Inches Of Pitch: Inside This Transpacific Airline's Breathtaking Premium Economy Cabin",
-      "summary": "This Taiwan-based carrier operates a variety of routes across the Pacific.",
-      "fullBrief": "42 Inches Of Pitch: Inside This Transpacific Airline's Breathtaking Premium Economy Cabin. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/transpacific-airline-inside-breathtaking-premium-economy-cabin-guide/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-11T22:31:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "2c13493af8044a",
-      "title": "What Are The Benefits Of Flying Singapore Airlines Business Class?",
-      "summary": "A closer look at one of the most polished premium products in the world of global aviation.",
-      "fullBrief": "A closer look at one of the most polished premium products in the world of global aviation.",
-      "url": "https://simpleflying.com/benefits-of-singapore-airlines-business-class/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-11T22:31:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Singapore Airlines",
-      "region": "Asia-Pacific",
+      "airline": "American Airlines",
+      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -199,50 +419,6 @@
       "imageSlot": null
     },
     {
-      "id": "2674d79380fd19",
-      "title": "US Senate Votes To End FAA’s Supersonic Flight Ban Imposed 53 Years Ago",
-      "summary": "The Senate's historic vote could pave the way for supersonic domestic flights and dramatically shorter journeys across the United States.",
-      "fullBrief": "The Senate's historic vote could pave the way for supersonic domestic flights and dramatically shorter journeys across the United States.",
-      "url": "https://simpleflying.com/us-senate-votes-end-faa-supersonic-ban-imposed-53-years-ago/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-11T21:35:13.000Z",
-      "category": "regulatory",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "8edb80a5707d35",
-      "title": "Episode 313: United Airlines Flight Diverts 3 Times, flydubai's Latest Order & More",
-      "summary": "Join Tom & Channing for the latest aviation hot topics.",
-      "fullBrief": "Episode 313: United Airlines Flight Diverts 3 Times, flydubai's Latest Order & More. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/podcast-313/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-11T21:28:18.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "United Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "a29505c85476f4",
       "title": "US Senate passes bill to allow supersonic flight over land",
       "summary": "The US Senate unanimously passed a bill on December 10, 2026, that would allow civilian aircraft to fly… The post US Senate passes bill to allow supersonic flight over land appeared first on AeroTime .",
@@ -265,28 +441,6 @@
       "imageSlot": null
     },
     {
-      "id": "43517394adc381",
-      "title": "Why Airbus' A320neo Successor May Need Folding Wingtips Just To Fit A Standard 118-Foot Gate",
-      "summary": "The radical redesign coming to the world's top jetliner series.",
-      "fullBrief": "Why Airbus' A320neo Successor May Need Folding Wingtips Just To Fit A Standard 118-Foot Gate. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/why-airbus-a320neo-successor-folding-wingtips-fit-standard-118-foot-gate/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-11T21:00:19.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A320neo"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "320811e1e103a5",
       "title": "Somali military helicopter crashes after supply flight, killing all 13 aboard",
       "summary": "A Somali National Army helicopter crashed in southern Somalia on December 11, 2026, killing all 13 people aboard… The post Somali military helicopter crashes after supply flight, killing all 13 aboard appeared first on AeroTime .",
@@ -301,28 +455,6 @@
       ],
       "airline": null,
       "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "3ebae36727657e",
-      "title": "American Airlines is considering its first Airbus A350 order as part of a split widebody order, according to Bloomberg - marketscreener.com",
-      "summary": "American Airlines is considering its first Airbus A350 order as part of a split widebody order, according to Bloomberg &nbsp;&nbsp; marketscreener.com",
-      "fullBrief": "American Airlines is considering its first Airbus A350 order as part of a split widebody order, according to Bloomberg &nbsp;&nbsp; marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNWY2SGZuXzF1ME5DQWZ4NU5rcVRzc3BnNDZ1clpXMDU1ZXNENVczblB0d3BERHJmUXp3dUZTaC1oM19BeE1EcVZpZmx1VC1SOFJLZVVyZ2lfakVVZ3dCWTF3dTZsUld5V2F2dFFjSm9qMDdkMl9GYnNRWDExOU5JRXk1anRILTZTRkhfU1NrMkM3WWZoNnNkbWtDU1BqXzlVSDM3cWFXVlpfaUpaeFQzX09pY2pSQm1oWGNDaGFyY2N6clVyNDExVWpWSm1lR2FMVkk5STJmbjBPcTd5Um1COW9LWVA1V0U?oc=5",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-11T19:46:04.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350"
-      ],
-      "airline": "American Airlines",
-      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -375,6 +507,28 @@
       "imageSlot": null
     },
     {
+      "id": "621567c6645366",
+      "title": "Livery of the Week: Vietnam Airlines - AirlineGeeks.com",
+      "summary": "Livery of the Week: Vietnam Airlines &nbsp;&nbsp; AirlineGeeks.com",
+      "fullBrief": "Livery of the Week: Vietnam Airlines - AirlineGeeks.com. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FNkJ1VF9WMEZsV2NFaFVfQ1lOVFdVNmVldnRSaUpqWW9LWkI4RzBQanZmWHJMYmFXUUxEMGNyNlJhT3JndzRnVlFDM1VWZ29PdVNzcDR1dWw5eE9uQ1dYcG9XSzc2S3N3cjhvRXZzdmJBUGpFbmdmV1I3TXRFV0E?oc=5",
+      "source": "AirlineGeeks.com",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "d4f57e1f965b2e",
       "title": "Loganair ATR Takeoff Incident Highlights Command, Reporting Issues - Aviation Week",
       "summary": "Loganair ATR Takeoff Incident Highlights Command, Reporting Issues &nbsp;&nbsp; Aviation Week",
@@ -392,28 +546,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "caeac9375671c5",
-      "title": "Nearly 40 International Routes: Air Canada Shifts Boeing 737 MAX Flights To Rouge & Other Aircraft - Simple Flying",
-      "summary": "Nearly 40 International Routes: Air Canada Shifts Boeing 737 MAX Flights To Rouge & Other Aircraft &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Nearly 40 International Routes: Air Canada Shifts Boeing 737 MAX Flights To Rouge & Other Aircraft &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd2FaVExhNjkydXl5M0Jyek9hcVFqeXB5d213bkcyMDVRMWxxUl9sMlR4cGQ2WlVMYTNHby16ZkVKa2lUUmVJM0d3b19UNUtnSFp1RjNnaVFhMDZWNlFlWkxrZzVHWXp3eDZINHVDNzlhb2FNcW13azhWY1lFS1p5Ylo3aXZwTy1mM2dB?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-11T14:15:18.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -623,7 +755,7 @@
       "fullBrief": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTdycGxLUWR0ZlBWeV9meFZLdnFxbk1pc1FjOW1VS2VNQmtvdFF5bjZtdEZ0X2ZEdXhSQ1d2RlB4amo2OUtDbzdvTXJMc2llZDNfanZLdWh4UGF3TWZINmlheWZxUWplQ2JudUNqS2ZBWTd0N1E4SUpIeURzLXlBaDVod3d5Z9IBiwFBVV95cUxPd0xPa3N0TzV0S1BaM0k5OWV4WndqT18xemxZd1NSak03YUI3ZUxrLUpzWU9lQk1JZlFXaXIwUGloeEpsWWJqNEY4VXVnVHhyRDlyUUttN0JHeFlIRXFlZHZZbFI1YU9nQW13MkpEbElKaFZIN1lacU9VbTJzNHJMVG1JWFdYd0RUdWM4?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-11T01:29:17.000Z",
+      "publishedAt": "2026-12-11T01:01:56.000Z",
       "category": "incidents",
       "severity": "accident",
       "aircraftModels": [
@@ -634,29 +766,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "3f8e4a20ccbcf7",
-      "title": "Why Airlines Keep Choosing The Airbus A321XLR Over The Boeing 737 MAX 10 - Simple Flying",
-      "summary": "Why Airlines Keep Choosing The Airbus A321XLR Over The Boeing 737 MAX 10 &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Why Airlines Keep Choosing The Airbus A321XLR Over The Boeing 737 MAX 10 &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjVnbHVFNThuRkU4djdCOFBWZFI0dEVuWXR6dUJrWTFkN3p1UjFKcklmc3h0UVlnMHVRVXFpZkxTM0NRNmdlRS1vU2h4dktic09RSDRHMUFraF8zd3FsUmM3ajJPeUF1ME1qU1YyMlpwakhsQUhZZm1KMF82YWFEeVNZZEsyaVVIRTFmdF9rRzljUHVhT292bnZn?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-10T23:33:36.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX",
-        "Airbus A320neo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -741,28 +850,6 @@
         "Regional & Cargo"
       ],
       "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "a88a72c4bd722c",
-      "title": "United Airlines passengers spend 3 hours guarding bathroom after traveler locks himself inside - Cleveland.com",
-      "summary": "United Airlines passengers spend 3 hours guarding bathroom after traveler locks himself inside &nbsp;&nbsp; Cleveland.com",
-      "fullBrief": "United Airlines passengers spend 3 hours guarding bathroom after traveler locks himself inside &nbsp;&nbsp; Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVh0NlhwX2t1M0ZHLVhNSExiR3R4Ujg4STMwYzZuc19wU2JjaExBWTd4eS1XQk9oaUtDOS03d1Uyc1A0Y0hDRDFpSmw3X3Zzd29kU1lpZUJtMndLQWcweG13X2pqV2JFYktvNUFkVWpjU2ppRlhnY2xVTHJvMUMwRWtyUHBkanRocGhPVmFSR1VfTDNhMHNsQWhaVE96RkZzTzFoVlBWM2JhcmdiWVFocjh2VlVjckd5Qzc1V1dncGwySnZxZG9BN3VGUnFwOWplSEJqVtIB6AFBVV95cUxOcmVIQzFYMGtrT0NtZzBvbi1EOFI3TUVvaWJacTVHZzJ6dzlvVkhuUEVmZlNoYm5YOHpWNXJKYVlhakZzbUZ6RzRrdVZmZWZnZ2R2NTFjVS16clh0eS1iN2NHbXJ2TWNtNXVaUlR2emdrcGUzOGVWZkNSM19ndHZXUmJxbWNvLUN6bGx4MzM4aUFNbTRUblptVFMtMlowdlJ0bmg0cE1TeU5lczdtRHN0QmJYVnpVVEhyNmJfaF9iQVZMU2NsUWthTkdmX3JMOF9lWXZqUXp6VTZ4Qk1LS0gtR3RBY19uY05K?oc=5",
-      "source": "Cleveland.com",
-      "publishedAt": "2026-12-10T19:25:00.000Z",
-      "category": "incidents",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "United Airlines",
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
@@ -905,28 +992,6 @@
       "imageSlot": null
     },
     {
-      "id": "d9cd295692c83e",
-      "title": "Air India becomes first Indian airline to induct Airbus A350-1000 - ET TravelWorld",
-      "summary": "Air India becomes first Indian airline to induct Airbus A350-1000 &nbsp;&nbsp; ET TravelWorld",
-      "fullBrief": "Air India becomes first Indian airline to induct Airbus A350-1000 &nbsp;&nbsp; ET TravelWorld",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMVdYQWJuMjk2R2dTUThiMGlzQ1REYXY4VDVlNUhmRTFscDc5amVXRXpIT0wwcTZmWVFmTFV1bWVWT2lmNXRZNjZaYWJraGh0VTJ5Q0VKUVo1dGpGYnFWVjdiVm1nVWlkQ0d3amJzZnhvZUxkcUJxYWVwRU1aeXcwVC1OZFBDU3B0cTJfY2hwZy1hOU8tRDh6MS01bElZTzh0QVNnX2lBYklGWVJFLUI3Rld4VTlYRWNvUDhZUmJvZ2VQVWE4RGtBS1hpVTZmS1VPYnc3VVMzUmhEd9IB3wFBVV95cUxNb2Z6VUdITXBZM2lSczVlSzlnTUs3dWcweDlIMmY0eTdNazRIeU5lV1lEa0VEeGEtWG1Bb1RtYU92ZGhYTDBxWHR3UGNGYk83OHdMTEJfZGhENEFBdkt3dUw0bnNKRVpfLUpUMlVpenVZYVNvN2dESEg2aXF2QjN0b0hXcFhUVTk3ZlFkZ2IybUtYMFZKQVJwS1k1d0lCa3p2ZWtEVngwbFNwTEZqaEJvTHhKY2phNXFlaUVxQktlYXhjd3JQOS1LWXFxWXp1SDVNbEdDSVhPU3pibnpybmt3?oc=5",
-      "source": "ET TravelWorld",
-      "publishedAt": "2026-12-10T07:44:48.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350"
-      ],
-      "airline": "Air India",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "28273eb29ed410",
       "title": "Turkish Airlines flight returns to LAX for emergency landing over possible bomb threat - KTLA",
       "summary": "Turkish Airlines flight returns to LAX for emergency landing over possible bomb threat &nbsp;&nbsp; KTLA",
@@ -949,86 +1014,20 @@
       "imageSlot": null
     },
     {
-      "id": "f43995b6ed8e3c",
-      "title": "American Airlines flight makes an emergency landing at DFW Airport due to mechanical issue - WFAA",
-      "summary": "American Airlines flight makes an emergency landing at DFW Airport due to mechanical issue &nbsp;&nbsp; WFAA",
-      "fullBrief": "American Airlines flight makes an emergency landing at DFW Airport due to mechanical issue &nbsp;&nbsp; WFAA",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNTlPQkxFMU5jU1M3bjREeFFOMjh1TzFWMlFYMFkyZjBFZ29QZlVoMElpd1loaHBNbnNPZmFMVTNTRUZPQ21UVTFScnN1dndKN2ZHSnMweFRnYXZFdkREVjN5dHZib2EtMXc2dWJQR3Y2OGpCb0ZpNWplU09jMkU2Z3VwNEpmUnZmLUxUUzZUc0JYN0hwR2N2SmFMTXhrY0FPa0gxUHR0cnNYdjhIVFpIWGpMWWZFbVNNS1BMSGVqSnllQ1RMejdSdE1YVnY3WTlIWkVwZU0wbEUwN19Dc2ZpaUJMTQ?oc=5",
-      "source": "WFAA",
-      "publishedAt": "2026-12-09T18:30:55.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "American Airlines",
-      "region": "North America",
-      "icaoCode": "WFAA",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "5b90be0fdf1f03",
-      "title": "Air India welcomes India’s first Airbus A350-1000 widebody jet - Aerospace Global News",
-      "summary": "Air India welcomes India’s first Airbus A350-1000 widebody jet &nbsp;&nbsp; Aerospace Global News",
-      "fullBrief": "Air India welcomes India’s first Airbus A350-1000 widebody jet &nbsp;&nbsp; Aerospace Global News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlVoV0FreDZtSzEySVQ1elVmbVpxNjduTmR6TG0xb2lUR0h5Y0dqWjZXYVBqMUV2TG8tVklfbWdndmVuT2c1d2xaczBueW83djJIckwtOGc2TWp6R190SVdpaWNlUG5sb1IyUXdVZVU5cURyRnpqTXBtWmdKU2ZLcEVEUUNLUQ?oc=5",
+      "id": "eed31888c268a0",
+      "title": "Air Europa doubles current Airbus A350 order to 40 aircraft - Aerospace Global News",
+      "summary": "Air Europa doubles current Airbus A350 order to 40 aircraft &nbsp;&nbsp; Aerospace Global News",
+      "fullBrief": "Air Europa doubles current Airbus A350 order to 40 aircraft &nbsp;&nbsp; Aerospace Global News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93aGlvdUU2dWdVQlRWQjZfd05NOG9BaEVrUHl4RTF2MVRjRW1xNGxGOGRXQjZ0d1lCWlZJWjVrR2RkYWpINHkwN1dhUW9kemRJMnNELUh2b09jbkJCMFNBVnBBdGR3eEpCa01yQkVZcXlGc2xfeHlmZGpiV09sZw?oc=5",
       "source": "Aerospace Global News",
-      "publishedAt": "2026-12-09T11:31:31.000Z",
+      "publishedAt": "2026-12-08T13:08:00.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
         "Airbus A350"
-      ],
-      "airline": "Air India",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "a24793f0e5d3bc",
-      "title": "Air India inducts first Airbus A350-1000, becomes first Indian airline to operate flagship aircraft - The Indian Express",
-      "summary": "Air India inducts first Airbus A350-1000, becomes first Indian airline to operate flagship aircraft &nbsp;&nbsp; The Indian Express",
-      "fullBrief": "Air India inducts first Airbus A350-1000, becomes first Indian airline to operate flagship aircraft &nbsp;&nbsp; The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeml6WnM3RzJ1emVXU3N4Y200VUl4Sm9zcWRWa2l4bHZtOXZKZjZ6LUQ2cUl0emd6d19pMzJ5ZjVHVzVuYVM0SlhwREYwVTFJUTd1cEE2RmVqbHZLQnh5eFFvNG9iWTFzay1xSjE3R2l5VEV2T3VrN29YOUUxU2hWRE1NMlNfY0dRWnA5UmtXaXJVYXR3SXJOZzU5S2YtaGIyaW1hUURKU3luMXlQ0gGzAUFVX3lxTE41RXpFUDl1VHZrVjRmSC1KcUZLYUNPZmp3RTgtVjlXMHA1Vy0wdDdFN3J0NDhwM0JWZC1ERi1aSzh4SnhZT0hscXoyb2xEdmtqZFAzRzdaZ3d1RWVnMVVGLU8zSFVIT094dUp2QnpGV2VTSlBlLVBDSVpKam1hX01QTlVhRjdyeElkZGRDTmpUcFBKbXNvWm1xeFB2a3BYLVB2YzRiczBVbzBqSWZSLTFZUWVV?oc=5",
-      "source": "The Indian Express",
-      "publishedAt": "2026-12-09T10:03:33.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350"
-      ],
-      "airline": "Air India",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "a617cb77d8895b",
-      "title": "Aviation safety deal targets failures identified in deadly DC midair collision - Baltimore Sun",
-      "summary": "Aviation safety deal targets failures identified in deadly DC midair collision &nbsp;&nbsp; Baltimore Sun",
-      "fullBrief": "Aviation safety deal targets failures identified in deadly DC midair collision &nbsp;&nbsp; Baltimore Sun",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkFrM19tZmVVVm5xWnV5c0tMU2VJSUFQenV2RGM4M0JULXFOV3ItOVcxOFJCTDlraWg5TkQyX09CSHNXTHB2MXNGWVlPcnRHMnZ2VUZiTVNZRUJja1daZTZST2hBcUpCNXptRG5FSU5wSzhKX2tRS1g1NTFkd0hxazF2c2pZN2xoM1E3X1gwa1dPdmhwbmU0d2NMdmx5am11eHdNWnZzVG9LbUJ5bGM3MFh6R01ZMFI5Wk5N?oc=5",
-      "source": "Baltimore Sun",
-      "publishedAt": "2026-12-08T22:30:39.000Z",
-      "category": "incidents",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
       ],
       "airline": null,
-      "region": "Global",
+      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -1037,13 +1036,13 @@
       "imageSlot": null
     },
     {
-      "id": "158114bdf6155c",
-      "title": "Southwest Airlines Pencils in First Boeing 737 MAX 7s Nearly Eight Years Late... But Any Flights You See Are Subject to Change - PYOK",
-      "summary": "Southwest Airlines Pencils in First Boeing 737 MAX 7s Nearly Eight Years Late... But Any Flights You See Are Subject to Change &nbsp;&nbsp; PYOK",
-      "fullBrief": "Southwest Airlines Pencils in First Boeing 737 MAX 7s Nearly Eight Years Late... But Any Flights You See Are Subject to Change &nbsp;&nbsp; PYOK",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQVBJODN2eWpFTFNCTDVJSVZ6U2E3SGoyd0ZjTXRtS3ZYaXJrSWpUNTBVU2lCTjc0NUJNdVcxaFhhR1VaSlBKSEtHVVJ5c29kNm9uMGdoU2FzQ1JBX2RFSWw3Nk5FUlBGd3dJOWh3YVAxUFZ6VV9xWnc1WDdEblFIR0paTWhjbmxKUFBmbHBwNkJCY0ZfUUxHZHVhZWszQlpfSjB1V29sRWsycmlsS0hodEp2VTVYM2c5cDd4Q1NwWUJnUTlzbUhPV1FOVkFqSTlqWllBOExqaWdSMlRuRG5jTHpVT25pSnlreUR1Z0dBNU1uUmUtTnNQZVpzeU5lM1U?oc=5",
-      "source": "PYOK",
-      "publishedAt": "2026-12-08T18:53:26.000Z",
+      "id": "acfa7284902ab6",
+      "title": "Southwest Airlines Set to Receive Its First Boeing 737 MAX 7 in Days - AeroXplorer",
+      "summary": "Southwest Airlines Set to Receive Its First Boeing 737 MAX 7 in Days &nbsp;&nbsp; AeroXplorer",
+      "fullBrief": "Southwest Airlines Set to Receive Its First Boeing 737 MAX 7 in Days &nbsp;&nbsp; AeroXplorer",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWFvakxkTC1jV1JneV9vRkFhX1VrWlFRd2NRMEdYVzdiUklXMkgxVVk5U3hacWlYVENURFJWTFg0dzlOaS1mUHJHWEdtVmNUQml2OHRWQlFaZVI2RWl4MzFLMG9rT0haSHpvVURvMUdPblU1RXNZc3BDWXh1bjE3ZTdUOHhWSzFJV2hpNlFnd0ZJMXpsY0NBWUJNQktPWThuMVpv?oc=5",
+      "source": "AeroXplorer",
+      "publishedAt": "2026-12-08T07:31:25.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
@@ -1059,7 +1058,7 @@
       "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-12T04:40:26.188Z",
+  "lastUpdated": "2026-12-13T03:26:13.637Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1090,19 +1089,19 @@
   ],
   "stats": {
     "total": 48,
-    "incidents": 15,
-    "breaking": 11,
+    "incidents": 14,
+    "breaking": 12,
     "byAircraft": {
       "Regional & Cargo": 34,
-      "Airbus A320neo": 3,
+      "Boeing 737 MAX": 6,
+      "Boeing 787": 3,
       "Airbus A350": 5,
-      "Boeing 737 MAX": 7,
-      "Boeing 787": 1
+      "Airbus A320neo": 1
     },
     "byCategory": {
       "industry": 8,
-      "incidents": 15,
-      "fleet": 22,
+      "fleet": 24,
+      "incidents": 13,
       "regulatory": 2,
       "sustainability": 1
     }
