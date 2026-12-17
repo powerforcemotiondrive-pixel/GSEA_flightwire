@@ -1,8 +1,294 @@
 {
   "articles": [
     {
-      "id": "668426984ecec1",
-      "title": "Qatar Airways Finally Receives Its First Airbus A321neo With Lie-Flat Business Class, 6 Years Late",
+      "id": "83502d33e61d01",
+      "title": "6 Airlines With The World's Most Superior Business Class Dining In 2026",
+      "summary": "These airlines all offer restaurant-level dining at 30,000 feet.",
+      "fullBrief": "6 Airlines With The World's Most Superior Business Class Dining In 2026. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/6-airlines-with-the-worlds-most-superior-business-class-dining-in-2026/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-17T02:45:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "hero"
+    },
+    {
+      "id": "e346480fed563e",
+      "title": "Southwest Airlines Takes Delivery of its First Boeing 737 MAX 7 - PYOK",
+      "summary": "Southwest Airlines Takes Delivery of its First Boeing 737 MAX 7 &nbsp;&nbsp; PYOK",
+      "fullBrief": "Southwest Airlines Takes Delivery of its First Boeing 737 MAX 7 &nbsp;&nbsp; PYOK",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXJNVEYyVGJKUHU0dF91b1luelZXQi1xbjlZZlRpQlEwdk5KUkt4Y01QTk0wTXNvaEZkS1lodTFiQXpkRG9zZk51VkpvNXlSTk03dGNTeXhFSFJvZnlja0lHWVI4UFI0SGZZdVpMYTI1LTBIOU91Uy1HTHNKcmlRV3dqbThkRDJtZXlkb0d0RGJrclozWV9abzhxR3phbGowX2xSUWdWMWxrOTAzM01z?oc=5",
+      "source": "PYOK",
+      "publishedAt": "2026-12-17T01:17:45.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": "Southwest Airlines",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "cockpit"
+    },
+    {
+      "id": "3fe189627903bb",
+      "title": "Southwest to fly smaller jets on 18 Hawaii routes as interisland competition tightens - The Business Journals",
+      "summary": "Southwest to fly smaller jets on 18 Hawaii routes as interisland competition tightens &nbsp;&nbsp; The Business Journals",
+      "fullBrief": "Southwest to fly smaller jets on 18 Hawaii routes as interisland competition tightens &nbsp;&nbsp; The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeF9Cc3NqUWpheTBGRWJOeDhXTnVLZEJSMVdRU2xFb2pEV0N4SjUtZ21hOFBIX1MyVEJjdjAwNHYxQU04dTVRdWNSVWNNYlJqeDJFUHJEalUzX3FOdnRoZTN1aUtCU0xGSkYyLWJ1RlNram9YbkEzclpnRUY2RFpGZERQd2tXS1Y5N0c2dFJNMl9FZw?oc=5",
+      "source": "The Business Journals",
+      "publishedAt": "2026-12-17T00:38:00.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "hangar"
+    },
+    {
+      "id": "005b26dc0ea3af",
+      "title": "Is It True That The V-22 Osprey Flies Twice As Fast As The Helicopters It Replaced?",
+      "summary": "The game-changing performance of the world's first tiltrotor and the price is cost.",
+      "fullBrief": "The game-changing performance of the world's first tiltrotor and the price is cost.",
+      "url": "https://simpleflying.com/true-v-22-osprey-flies-twice-fast-helicopters-replaced/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-17T00:00:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "runway"
+    },
+    {
+      "id": "45ba6b9d53a926",
+      "title": "NTSB: Learjet Crew Was Warned Of Extreme Weather Before Fatal 50,000-Feet-Per-Minute Nosedive",
+      "summary": "The NTSB has revealed repeated weather warnings, a catastrophic descent, and missing flight recorder data in November's fatal Learjet crash.",
+      "fullBrief": "The NTSB has revealed repeated weather warnings, a catastrophic descent, and missing flight recorder data in November's fatal Learjet crash.",
+      "url": "https://simpleflying.com/ntsb-learjet-crew-warned-extreme-weather-before-50000-feet-per-minute-nosedive/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-16T23:25:09.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "f605a830a4dcbd",
+      "title": "8 Long-Haul Business Class Products That Just Got A Major Upgrade & Are Worth Booking Right Now",
+      "summary": "Some business class products get the job done, but others punch well above their weight.",
+      "fullBrief": "Some business class products get the job done, but others punch well above their weight.",
+      "url": "https://simpleflying.com/long-haul-business-class-major-upgrades-worth-booking/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-16T22:30:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "62721e35c7927f",
+      "title": "United Express Bombardier CRJ550 Emergency Lands In Newark Due To Ice Build-Up At 16,000 Feet",
+      "summary": "The Washington-bound regional jet returned to Newark after its pilots reported heavy icing and a wing anti-icing system malfunction.",
+      "fullBrief": "The Washington-bound regional jet returned to Newark after its pilots reported heavy icing and a wing anti-icing system malfunction.",
+      "url": "https://simpleflying.com/united-bombardier-crj550-emergency-lands-newark-ice-build-up-16000-feet/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-16T22:04:51.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "142e8facfab680",
+      "title": "Why Qatar's Gifted Boeing 747-8 Had Serious Security Gaps When It Entered Service As Interim Air Force One",
+      "summary": "Trump has continued to use his new 747-8 despite it not meeting Air Force One's strict security standards.",
+      "fullBrief": "Trump has continued to use his new 747-8 despite it not meeting Air Force One's strict security standards.",
+      "url": "https://simpleflying.com/why-qatar-gifted-boeing-747-8-serious-security-gaps-entered-service-interim-air-force-one/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-16T22:00:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "76ed2a757a3d4f",
+      "title": "United Express jet declares two emergencies in a day over anti-icing malfunction",
+      "summary": "A United Express regional jet made two emergency landings on December 15, 2026, after experiencing repeated problems with… The post United Express jet declares two emergencies in a day over anti-icing malfunction appeared first on AeroTime .",
+      "fullBrief": "A United Express regional jet made two emergency landings on December 15, 2026, after experiencing repeated problems with… The post United Express jet declares two emergencies in a day over anti-icing malfunction appeared first on AeroTime .",
+      "url": "https://www.aerotime.aero/articles/united-express-jet-two-emergencies-anti-icing-malfunction",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-16T21:39:56.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "e5d2d2b8233d57",
+      "title": "Bombardier workers approve five-year labor deal, averting strike",
+      "summary": "Bombardier workers in Montreal have approved a five-year labor agreement with the Canadian business jet manufacturer, ending a… The post Bombardier workers approve five-year labor deal, averting strike appeared first on AeroTime .",
+      "fullBrief": "Bombardier workers in Montreal have approved a five-year labor agreement with the Canadian business jet manufacturer, ending a… The post Bombardier workers approve five-year labor deal, averting strike appeared first on AeroTime .",
+      "url": "https://www.aerotime.aero/articles/bombardier-workers-approve-five-year-labor-deal",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-16T21:17:45.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "61db1a5d25e6e3",
+      "title": "NTSB: Crew reported ice, turbulence, then mayday in Palm Beach jet crash that killed 9 - CBS News",
+      "summary": "NTSB: Crew reported ice, turbulence, then mayday in Palm Beach jet crash that killed 9 &nbsp;&nbsp; CBS News",
+      "fullBrief": "NTSB: Crew reported ice, turbulence, then mayday in Palm Beach jet crash that killed 9 &nbsp;&nbsp; CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaXh4dEpRV0ZwMHhGU0YwZTgtMGFMTHVoa2hHalFTYlQxM1dzaXBVeUo0TGRJOWJHZDdVeDVsY0hiYVhvZmczOUQyVEktOUdxWGVlcWVkQkpsbHZzQU5FNWtyMlJiMk5DSWxOLU51dGRtdFJjU1pnZlhCQ21paXp6YVY3b2V2VDRqbWVNQUt5MVpPYzV0YW10SGNNSzZXVlhBZWhOYW9mcEcxQVNWSG9PbGpkUDJISFR3MmlV?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "74a50ceff3f707",
+      "title": "Learjet pilots were warned about 100-mile storm shortly before crash: NTSB report - Miami Herald",
+      "summary": "Learjet pilots were warned about 100-mile storm shortly before crash: NTSB report &nbsp;&nbsp; Miami Herald",
+      "fullBrief": "Learjet pilots were warned about 100-mile storm shortly before crash: NTSB report &nbsp;&nbsp; Miami Herald",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iQk1sd0p6Z2NfeGlvYTBwcVhZOWREOTN4cGFoQUFXUE9JOEVJeERGcXRSZmtHYWdhS195T3ZFOWJSa3lrZHpxVlFkYThWLVhxT1N5RzBXVnhmdkw0LUlsUXc3bDByVG5EdnJBStIBbEFVX3lxTE5rMUNWSzFtQlNzWEdhVkNTcHEzalplSnRsU3FTZk45c2poTkxVX0RhOEtlZlBkd1RpeWRsa1o3dVktSDZvQ3V0Wm5JT2hpYmpXYk80TXBJRVBmbHFtc203YTF4NGNpTXQ5RWowaw?oc=5",
+      "source": "Miami Herald",
+      "publishedAt": "2026-12-16T20:58:00.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "582bf95bbe02eb",
+      "title": "US fires six air traffic controllers over timecard fraud after LaGuardia collision",
+      "summary": "The US Department of Transportation (DOT) has fired six air traffic controllers for timecard fraud, including two who… The post US fires six air traffic controllers over timecard fraud after LaGuardia collision appeared first on AeroTime .",
+      "fullBrief": "The US Department of Transportation (DOT) has fired six air traffic controllers for timecard fraud, including two who… The post US fires six air traffic controllers over timecard fraud after LaGuardia collision appeared first on AeroTime .",
+      "url": "https://www.aerotime.aero/articles/us-fires-air-traffic-controllers-timecard-fraud-laguardia",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-16T20:55:32.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "f3566ad9285a7f",
+      "title": "Qatar Airways Finally Receives Its 1st Airbus A321neo With Lie-Flat Business Class, 6 Years Late",
       "summary": "Unlike its 236-seat regional counterparts, the new aircraft pairs 16 lie-flat seats with a 4,000-nautical-mile range.",
       "fullBrief": "Unlike its 236-seat regional counterparts, the new aircraft pairs 16 lie-flat seats with a 4,000-nautical-mile range.",
       "url": "https://simpleflying.com/qatar-airways-first-airbus-a321neo-business-class/",
@@ -20,7 +306,7 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "hero"
+      "imageSlot": null
     },
     {
       "id": "0cce1b00ca9e0e",
@@ -42,7 +328,7 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "cockpit"
+      "imageSlot": null
     },
     {
       "id": "e2c4bdf315551c",
@@ -64,7 +350,7 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "hangar"
+      "imageSlot": null
     },
     {
       "id": "6f5f2bd86973b5",
@@ -86,7 +372,7 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "runway"
+      "imageSlot": null
     },
     {
       "id": "7d021b107ceebd",
@@ -111,58 +397,36 @@
       "imageSlot": null
     },
     {
-      "id": "23fc1db12c1ed2",
-      "title": "Where Southwest Airlines Is Flying Next: 10 New International Routes In 2027",
-      "summary": "They are from four US airports, with most of the launches being from two fast-growing facilities.",
-      "fullBrief": "They are from four US airports, with most of the launches being from two fast-growing facilities.",
-      "url": "https://simpleflying.com/where-southwest-airlines-is-flying-next-10-new-international-routes-in-2027/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-16T19:00:19.000Z",
-      "category": "industry",
-      "severity": "routine",
+      "id": "df9048b5a5557d",
+      "title": "‘Very blessed’: Flight student, instructor safe after plane makes emergency landing on Tallmadge road - Cleveland 19 News",
+      "summary": "‘Very blessed’: Flight student, instructor safe after plane makes emergency landing on Tallmadge road &nbsp;&nbsp; Cleveland 19 News",
+      "fullBrief": "‘Very blessed’: Flight student, instructor safe after plane makes emergency landing on Tallmadge road &nbsp;&nbsp; Cleveland 19 News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORHNEdDBHVnU4NWdqWG00MVpRUDVwSl9qSWdRSjNDSTVucUJHRlNnVWczSE4ySHRkRlVDc1Y4LTZLYVhpX2ZGZUo0eTA4OFVLaDZ2UHgzNkpjYU9zcmY5RzVUVENLeEsyeTRMdTRfSGZmMzNVNllZeVdtU3ZZWnFQeWNxY2JUMUpFMkHSAZ4BQVVfeXFMTnpLSmxDeE9DZkpKMkVXNzQxSlNlbzUxa1U2eDlxZkd1akFyckQyWjRzZG1yWDlKTWc0bTh3RGdrVDdHUVRWbTc0T0J3ZkpIQTRGV1dzMUZ6ZFZNMWhGX056QnNWOHFkV1kzcHVsS2txQ0NFX2luWXc5U09xQzl0VVh5Z3NaTVR0SXZpc0RiaUdPNkJOUXUyVUVRVDJqc3c?oc=5",
+      "source": "Cleveland 19 News",
+      "publishedAt": "2026-12-16T18:14:00.000Z",
+      "category": "incidents",
+      "severity": "incident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": "Southwest Airlines",
+      "airline": null,
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
-      "isBreaking": false,
+      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
     },
     {
-      "id": "b02214367df057",
-      "title": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now",
-      "summary": "This will be its second nonstop route to Hawaii from its third busiest hub.",
-      "fullBrief": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/american-airlines-restarts-9-hour-route-after-19-years/",
+      "id": "b56cb40ef0e852",
+      "title": "How Many Hours Airline Pilots Need Before Flying A Boeing 787 Dreamliner - Simple Flying",
+      "summary": "How Many Hours Airline Pilots Need Before Flying A Boeing 787 Dreamliner &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "How Many Hours Airline Pilots Need Before Flying A Boeing 787 Dreamliner &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzNMWG1DMFU3TFFwWUlvaDBXTExZV1BtS0o4ZllnOHhwc3ZTS3Y4WUJXbTh5V0gwYlI4NmkxaTZ6ZnlYYy02WE5fUEZFaUFfQWNVWDdHeU5VYkx6Nm1paTBxZjVrVC1weWI5MWV3UzlYLTZHVGRJNkRkV21pYWtWOFplX3gxZTJDdFJOLVZjclNxNG8?oc=5",
       "source": "Simple Flying",
       "publishedAt": "2026-12-16T17:00:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "American Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "5d87ab6dfc0e97",
-      "title": "How Many Hours Airline Pilots Need Before Flying A Boeing 787 Dreamliner",
-      "summary": "Flying the Boeing 787 takes far more than 1,500 hours. FAA rules, type ratings, line training and seniority determine who gets the Dreamliner cockpit.",
-      "fullBrief": "Flying the Boeing 787 takes far more than 1,500 hours. FAA rules, type ratings, line training and seniority determine who gets the Dreamliner cockpit.",
-      "url": "https://simpleflying.com/how-many-hours-airline-pilots-need-flying-boeing-787-dreamliner/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-16T17:00:18.000Z",
-      "category": "regulatory",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
         "Boeing 787"
@@ -177,13 +441,13 @@
       "imageSlot": null
     },
     {
-      "id": "36bdd4b40e3796",
-      "title": "American Airlines Shakes Up Loyalty Offering With 'Silverbird' Tier Coming May 4",
-      "summary": "The carrier says its new tier creates an easy path to status and rewards",
-      "fullBrief": "American Airlines Shakes Up Loyalty Offering With 'Silverbird' Tier Coming May 4. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/american-airlines-shakes-up-loyalty-offering-with-silverbird-tier-coming-may-4/",
+      "id": "2281667923a772",
+      "title": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now - Simple Flying",
+      "summary": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYm9ialVuYUZha0JyY1ZJUmxJUE81RTFqOE50Yms0YW1aNG9BX2dIOVcydU5SbmtSdHBOem0yeXdob2JKdEpUeW5zUEVQYWRSbVFRSEFRTlFLUG9hZF9ibW40STVZZWxVRDJwaklQc0tySTJ0Ym9iRGp4OE9sZXgtNWFMcVNjblk?oc=5",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-16T16:29:17.000Z",
+      "publishedAt": "2026-12-16T17:00:18.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -257,50 +521,6 @@
       ],
       "airline": null,
       "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "25586aa6bc6d35",
-      "title": "Air Canada Airbus A321XLR Hits Heathrow Today: 3 Routes Revealed",
-      "summary": "Three routes to Heathrow will see the equipment through next year,...",
-      "fullBrief": "Air Canada Airbus A321XLR Hits Heathrow Today: 3 Routes Revealed. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/air-canada-airbus-a321xlr-hits-heathrow-today-3-routes-revealed/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-16T15:00:19.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A320neo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "93ae259c3bb62d",
-      "title": "Impressive: The Airbus A330-200 Has Flown For 28 Years & Still Serves Over 80 Airlines",
-      "summary": "What made Airbus' unassuming airliner one of the world's top twin-aisles today?",
-      "fullBrief": "Impressive: The Airbus A330-200 Has Flown For 28 Years & Still Serves Over 80 Airlines. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/airbus-a330-200-flown-28-years-still-serves-over-80-airlines/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-16T15:00:19.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -485,6 +705,28 @@
       "imageSlot": null
     },
     {
+      "id": "10491a57c3b8ec",
+      "title": "China Airlines sets mid-year debut for new Boeing 787 - Executive Traveller",
+      "summary": "China Airlines sets mid-year debut for new Boeing 787 &nbsp;&nbsp; Executive Traveller",
+      "fullBrief": "China Airlines sets mid-year debut for new Boeing 787 &nbsp;&nbsp; Executive Traveller",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGRDamFqVGxSQ2JZSTNRR0FqMHE5LThwVUFlZUhCSlVyVUh3V05UVUlZb01MUzc2N3ZiNzZZWXlOZjFoUGpHaTdkQ2NZU0wwdVRRR2xISWtWSWpoc3pzVG1CN2hMMjhvUS1vYUdWZHkydVNzczBzX0FfNGxwRkdPUm8wR1lIdWhTOXc?oc=5",
+      "source": "Executive Traveller",
+      "publishedAt": "2026-12-16T10:55:29.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "623ba113e4664b",
       "title": "Korean Air obtains integrated AOC ahead of full takeover of Asiana Airlines",
       "summary": "Korean Air has received an Air Operator Certificate (AOC) for its integrated operations with recently acquired subsidiary Asiana… The post Korean Air obtains integrated AOC ahead of full takeover of Asiana Airlines appeared first on AeroTime .",
@@ -529,50 +771,6 @@
       "imageSlot": null
     },
     {
-      "id": "3a1624f231cc12",
-      "title": "Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete",
-      "summary": "Air Tahiti Nui has launched nonstop flights between Papeete and Sydney, giving Australian travelers a direct link to… The post Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete appeared first on AeroTime .",
-      "fullBrief": "Air Tahiti Nui has launched nonstop flights between Papeete and Sydney, giving Australian travelers a direct link to… The post Air Tahiti Nui returns to Sydney after 17 years with nonstop flight from Papeete appeared first on AeroTime .",
-      "url": "https://www.aerotime.aero/articles/air-tahiti-nui-returns-to-sydney-after-17-years-with-nonstop-flight-from-papeete",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-16T10:29:17.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Asia-Pacific",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "b1eaa6dbfb57fc",
-      "title": "California police helicopter crew helps catch laser strike suspect: video",
-      "summary": "A police helicopter crew in Southern California helped officers on the ground track down and arrest a suspect… The post California police helicopter crew helps catch laser strike suspect: video appeared first on AeroTime .",
-      "fullBrief": "A police helicopter crew in Southern California helped officers on the ground track down and arrest a suspect… The post California police helicopter crew helps catch laser strike suspect: video appeared first on AeroTime .",
-      "url": "https://www.aerotime.aero/articles/california-police-helicopter-laser-strike-arrest-video",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-16T09:20:25.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "2171167cb25cc0",
       "title": "Boeing 737 MAX 7: Southwest Takes Delivery of the First Jet - MiGFlug",
       "summary": "Boeing 737 MAX 7: Southwest Takes Delivery of the First Jet &nbsp;&nbsp; MiGFlug",
@@ -590,72 +788,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "10491a57c3b8ec",
-      "title": "China Airlines sets mid-year debut for new Boeing 787 - Executive Traveller",
-      "summary": "China Airlines sets mid-year debut for new Boeing 787 &nbsp;&nbsp; Executive Traveller",
-      "fullBrief": "China Airlines sets mid-year debut for new Boeing 787 &nbsp;&nbsp; Executive Traveller",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGRDamFqVGxSQ2JZSTNRR0FqMHE5LThwVUFlZUhCSlVyVUh3V05UVUlZb01MUzc2N3ZiNzZZWXlOZjFoUGpHaTdkQ2NZU0wwdVRRR2xISWtWSWpoc3pzVG1CN2hMMjhvUS1vYUdWZHkydVNzczBzX0FfNGxwRkdPUm8wR1lIdWhTOXc?oc=5",
-      "source": "Executive Traveller",
-      "publishedAt": "2026-12-16T09:05:23.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "7ee171a8d2ca4e",
-      "title": "Ryanair quits A4E in dispute with Lufthansa and Air France-KLM",
-      "summary": "Ryanair announced its departure from Airlines for Europe (A4E) on December 15, 2026, following a dispute with Lufthansa… The post Ryanair quits A4E in dispute with Lufthansa and Air France-KLM appeared first on AeroTime .",
-      "fullBrief": "Ryanair announced its departure from Airlines for Europe (A4E) on December 15, 2026, following a dispute with Lufthansa… The post Ryanair quits A4E in dispute with Lufthansa and Air France-KLM appeared first on AeroTime .",
-      "url": "https://www.aerotime.aero/articles/ryanair-quits-a4e-eu-airline-ownership-dispute",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-16T07:35:52.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Lufthansa",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "f2886d4da71773",
-      "title": "Alliance Aviation Services probes cyber incident - grafa.com",
-      "summary": "Alliance Aviation Services probes cyber incident &nbsp;&nbsp; grafa.com",
-      "fullBrief": "Alliance Aviation Services probes cyber incident - grafa.com. Reported via Global Aviation Safety Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkNDZ1hTWm9uSlR3VDhlVDFqdGdZX095U2RyWmNBWlFXUGxZM1FKQnB6QmVEREtBM0g5RWVsbGsyTjJ4UzJuWFhDWGtLSzhqbjVFTUxsSWdDQlJ2U21BbnlOY0hVdFc0WFgyeXNNM1dYbk1lSTFGTm5NWU1LN2tJQ0VNRHZlMUpoOUlvdQ?oc=5",
-      "source": "grafa.com",
-      "publishedAt": "2026-12-16T06:50:22.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -727,50 +859,6 @@
       "imageSlot": null
     },
     {
-      "id": "6034b56eba4ec2",
-      "title": "NTSB Presses Congress for Vote on Collision Avoidance Bill - Howl.Link",
-      "summary": "NTSB Presses Congress for Vote on Collision Avoidance Bill &nbsp;&nbsp; Howl.Link",
-      "fullBrief": "NTSB Presses Congress for Vote on Collision Avoidance Bill &nbsp;&nbsp; Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nR1BHVTMwRHl3cWtpaUwxeXdBc0FEcV8wdFRDMDlmSjliTHlQSU1vMEZsM0E1OW1MVEVv?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-16T03:53:59.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "05fbd9d785a056",
-      "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots - CBC",
-      "summary": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots &nbsp;&nbsp; CBC",
-      "fullBrief": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots &nbsp;&nbsp; CBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1N3ZTJMVmdYaENxLVZTUEhUNzhkYk1BM05HTFFQN0JjYzExT2xWcHNJTHBZdnRUekFsRDh5eHBCcnlSYnB3VUtMMVc1MkQzVU96djl0Z2RsUUY5RmpIa083bThtbmJnTnRUR2Z4QnpNa2o3MTZ1Vmc3UVRPRFJmbHJRUkF3bUk?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-12-16T03:05:01.000Z",
-      "category": "incidents",
-      "severity": "accident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "546e8e91a09b25",
       "title": "Atlanta-bound Delta flight makes emergency landing in Jacksonville after cabin pressure issue - firstcoastnews.com",
       "summary": "Atlanta-bound Delta flight makes emergency landing in Jacksonville after cabin pressure issue &nbsp;&nbsp; firstcoastnews.com",
@@ -793,23 +881,23 @@
       "imageSlot": null
     },
     {
-      "id": "a810a0f00115fd",
-      "title": "Delta flight from Salt Lake City to Seoul diverts to Alaska after onboard incident - KUTV",
-      "summary": "Delta flight from Salt Lake City to Seoul diverts to Alaska after onboard incident &nbsp;&nbsp; KUTV",
-      "fullBrief": "Delta flight from Salt Lake City to Seoul diverts to Alaska after onboard incident &nbsp;&nbsp; KUTV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTQyckRrTlFXYWVNRHJDRTI5a2NrMVZSNE1zdDJiZWNCeFRrNWJrTXNrWVY3M2hNcXhMNjhadnJJQ1hiTDVsTTk0ZC11UmxsWnplaWNqdXlHTkpWV0tqUkYxRFMwZVZycjNQV1FCZG9oRWtNZnZra0F0T19oUkgzYkJ4S0hXMzB3RGdsbV81VnZnYVZtckZSMTlNZ1ZwOVNFcU52a2NJQkR6SFhKcmJ3?oc=5",
-      "source": "KUTV",
-      "publishedAt": "2026-12-15T23:17:56.000Z",
+      "id": "ca356ed7d41894",
+      "title": "Washington state officials condemn ICE after 2 arrested boarding flight at Seattle airport - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Washington state officials condemn ICE after 2 arrested boarding flight at Seattle airport &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Washington state officials condemn ICE after 2 arrested boarding flight at Seattle airport &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNem55ZE5FYmpYN29NZ1VJQmljMTVGaFFsN3BKcHZhQmt3U25FaTk4VEJNZXVGc0dWTXRDRDZJQ19SLXNiNGJjcExtakhnOWJiWVFTM3RNYUlzR25xSkxndUoyc19YeV9VNEFCdExXeHJuQlVRcUxvQ1hMcVd5cnpBaXZ3Z19RbWZWVE52V1ZUc3hMMzRFUmtpMVJxYkQ0QdIBowFBVV95cUxNM3NNOU1KUEg2RTZzLW15YWVIdkFOeEJ1Q2pvYlFZNWNiMXJCWFRXcTlVVTRiMTJEc2NLWlpLOWRycURjRDNxU1JISjg2VWZyc3BWYkp1aU5ZMldtYUxvMTY4V1FOcFA3NEtlWERVNjhXN1hFWE1tZERMaG5XSmxIWW1wRHpKZ013ZlJEb3U1bl9yZlRYOTF3T0h1T1dCM01hT0Vz?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-15T23:44:18.000Z",
       "category": "incidents",
-      "severity": "incident",
+      "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": "Delta Air Lines",
-      "region": "Global",
-      "icaoCode": "KUTV",
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
       "flightNumber": null,
-      "isBreaking": true,
+      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -903,28 +991,6 @@
       "imageSlot": null
     },
     {
-      "id": "bc54618e43a9f8",
-      "title": "Three people injured after planes clip tails at JFK airport in New York - BBC",
-      "summary": "Three people injured after planes clip tails at JFK airport in New York &nbsp;&nbsp; BBC",
-      "fullBrief": "Three people injured after planes clip tails at JFK airport in New York &nbsp;&nbsp; BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12Q2NYRktRNnlzUHJucHlqQWoxQzlwQkpqSldDeXJGNXF6ZW55cWFjdVRjWDRMYW82UzlkV3UxaVB5SGo1U0RrNWNCazJjLUc1UVVXYnRSX1VZQ1U?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-15T12:51:18.000Z",
-      "category": "incidents",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "53c15cead0082d",
       "title": "Vietnam Airlines orders LEAP engines for 69 Boeing 737 MAX - AviTrader Aviation News",
       "summary": "Vietnam Airlines orders LEAP engines for 69 Boeing 737 MAX &nbsp;&nbsp; AviTrader Aviation News",
@@ -947,45 +1013,23 @@
       "imageSlot": null
     },
     {
-      "id": "fe11b56dbb144a",
-      "title": "Austrian Airlines to become first European carrier to fly nonstop to Australia - Air Data News",
-      "summary": "Austrian Airlines to become first European carrier to fly nonstop to Australia &nbsp;&nbsp; Air Data News",
-      "fullBrief": "Austrian Airlines to become first European carrier to fly nonstop to Australia &nbsp;&nbsp; Air Data News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWd1eXktSE1maE5zVnlXZzZ2VDBrN1pHX1dWZXJoMVRrTHhYRGpjVGxLRXVROUtkRElqYmtlbnRZREhuZE53b24zRGZ5WHdSd2hObUwzblRhRTI0dFVJenhiT1U5YnBhT2VtTkRvSVJ0NDViZ3IzSDdWNVp3dlBVdjRmaTFFUGxVQ19FdmduakhaSjQwZkR3TjJSYlhwWWQ5UFNKOGhlcEdPaUk?oc=5",
-      "source": "Air Data News",
-      "publishedAt": "2026-12-15T10:45:55.000Z",
-      "category": "fleet",
-      "severity": "routine",
+      "id": "d221ef94d6de87",
+      "title": "NTSB and Families of Flight 5342 to Hold Media Briefing on Need for Final Action by Congress on DCA Midair Collision Safety Recommendations - NTSB (.gov)",
+      "summary": "NTSB and Families of Flight 5342 to Hold Media Briefing on Need for Final Action by Congress on DCA Midair Collision Safety Recommendations &nbsp;&nbsp; NTSB (.gov)",
+      "fullBrief": "NTSB and Families of Flight 5342 to Hold Media Briefing on Need for Final Action by Congress on DCA Midair Collision Safety Recommendations &nbsp;&nbsp; NTSB (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5NDQ4MGRpNS1VaG9MME9vRDV1bXp1WktGVkljMHBnMF8zX0VwVDg5MDFMTXl4WUhKdlQyRDFXRzZ1eUY0aFJna3UxLXN6aFlWTk1UQ1VZT0hjazAwRzVYVWx5eUt5ZG1BNzlwRmpzU3o?oc=5",
+      "source": "NTSB (.gov)",
+      "publishedAt": "2026-12-14T22:03:34.000Z",
+      "category": "incidents",
+      "severity": "incident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
       "airline": null,
-      "region": "Asia-Pacific",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "07fd97c411c954",
-      "title": "Vietnam Airlines confirms the lease of 19 Boeing 737 MAX 8s on the sidelines of the G20 summit in Miami - Air Journal",
-      "summary": "Vietnam Airlines confirms the lease of 19 Boeing 737 MAX 8s on the sidelines of the G20 summit in Miami &nbsp;&nbsp; Air Journal",
-      "fullBrief": "Vietnam Airlines confirms the lease of 19 Boeing 737 MAX 8s on the sidelines of the G20 summit in Miami &nbsp;&nbsp; Air Journal",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1VoeFRYNmFVMEVWWXpfNkZkTWZ2VF9rUmpNeXZueU5famxsZEVhLTkxS2FQaS1IaENxVlo4ZUFEeXg1Ulc0YnpSdHYybnNWaVZNMlgzeDQzMWQ4a3lfbzhzVmpjbDF6WTN1cU9fdmdWdFEwNGxGRXlLUVJKSndYdWdNbGVLQXdOMnZ4MnkwUXN5WnNVc3c0UU5TckNBS0VqUDFZaERMek5GXzNxMTE3Uk15cEYwQ2NfU1ZPbGtuaVVHNUlydVFqZ1hZRTJUWVM0eVhrXzd3a2tJWDd5NU5hT0RLSHA0N2hkZDFjcVZ3?oc=5",
-      "source": "Air Journal",
-      "publishedAt": "2026-12-15T09:00:37.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": null,
       "region": "North America",
-      "icaoCode": null,
+      "icaoCode": "KJFK",
       "flightNumber": null,
-      "isBreaking": false,
+      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -1011,54 +1055,9 @@
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
-    },
-    {
-      "id": "ad77fa9871e1fb",
-      "title": "Vietnam Airlines to debut Boeing MAX 8 two years early after signing lease deal - AeroTime",
-      "summary": "Vietnam Airlines to debut Boeing MAX 8 two years early after signing lease deal &nbsp;&nbsp; AeroTime",
-      "fullBrief": "Vietnam Airlines to debut Boeing MAX 8 two years early after signing lease deal &nbsp;&nbsp; AeroTime",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTEhldHEzV3VwdVE4RVRqYjZEdGFkWHZ4aFVBTkp0ZGFFN1pkM2ZaY0JmQk1qdUJPOWltWDZyWWgzQzM4SkpIYkhrWGh3MTZuODdZTXk5V3duTk81dUJvWDBSWUNIUENyT3F6WV96QWpYQjRySGlfeEVPbzdQdWNzMFZvUkZOMU9SN1BUYVVNMkNycV9PNHNCQl9FZEZvdWc0cEozSWZjM2JqQk50TENPVDFVV0TSAboBQVVfeXFMUFpQVm90YWkxd1RqWEJEYUdROUVpN3VQZVhMaHJ6Ny1FeFZjSXFUYi1nVjhmR0pBZy1aX1hwWmJoUFR1Z1hsdmFxRUFJdTlLOVhLMnZWVU5HR2J5VTlqdHdKMzJ2dnlxYXhqZnR4bmd3YmpPLXhWMjlZOEVCdlBPc0JXaUNFWmNWNC00SnNEZXVUN1hLS2RteVB1dTVTa3ZEZmNQaFAzQ3lHaDgyanJCcGZ3UVhTVkRPU1dR?oc=5",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-14T14:02:50.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "20cfdbf8ffb915",
-      "title": "American Airlines weighs Airbus A350 and Boeing 787 order - Aerospace Global News",
-      "summary": "American Airlines weighs Airbus A350 and Boeing 787 order &nbsp;&nbsp; Aerospace Global News",
-      "fullBrief": "American Airlines weighs Airbus A350 and Boeing 787 order &nbsp;&nbsp; Aerospace Global News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTlEcHAtUGZqWEIycWJySGE3NlVqMVNzVkE2QWRuZ25xLVF1OHV5OG5TYzNQQzZjQ1ZBdDRxb0o0bHUxSnMxaFQxOW9VcDh1Wjl6cG41eXNIbmE1UVRyQUM0XzRTMFZ2X2xjRGRoRHV4aGlmZUxseElwTTJXb3YtNGFYSDFNWUtZR3lsNg?oc=5",
-      "source": "Aerospace Global News",
-      "publishedAt": "2026-12-14T10:38:00.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787",
-        "Airbus A350"
-      ],
-      "airline": "American Airlines",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-16T20:29:56.449Z",
+  "lastUpdated": "2026-12-17T03:43:07.957Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1089,20 +1088,20 @@
   ],
   "stats": {
     "total": 48,
-    "incidents": 13,
-    "breaking": 12,
+    "incidents": 14,
+    "breaking": 13,
     "byAircraft": {
-      "Airbus A320neo": 2,
-      "Regional & Cargo": 34,
-      "Boeing 787": 3,
-      "Airbus A350": 2,
-      "Boeing 737 MAX": 8
+      "Regional & Cargo": 36,
+      "Boeing 737 MAX": 8,
+      "Airbus A320neo": 1,
+      "Boeing 787": 2,
+      "Airbus A350": 1
     },
     "byCategory": {
-      "industry": 12,
-      "incidents": 13,
-      "regulatory": 2,
-      "fleet": 21
+      "industry": 13,
+      "fleet": 20,
+      "incidents": 14,
+      "regulatory": 1
     }
   }
 }
