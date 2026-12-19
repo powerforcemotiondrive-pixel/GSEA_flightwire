@@ -1,17 +1,17 @@
 {
   "articles": [
     {
-      "id": "f717136d1ee84c",
-      "title": "Why Aeromexico's CFO Says The Boeing 737 MAX Is Too Big For Some Markets Despite A 28% Cost Edge",
-      "summary": "Smaller jets are still integral to Aeromexico's vision",
-      "fullBrief": "Why Aeromexico's CFO Says The Boeing 737 MAX Is Too Big For Some Markets Despite A 28% Cost Edge. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/aeromexico-cfo-boeing-737-max-too-big-some-markets-despite-28-percent-cost-edge/",
+      "id": "80cba60fb4182e",
+      "title": "Still Testing: Boeing's 777-9s Flew 6 Days Out Of 7 In A Single Week",
+      "summary": "The Boeing 777-9 is set to enter commercial service in 2027.",
+      "fullBrief": "Still Testing: Boeing's 777-9s Flew 6 Days Out Of 7 In A Single Week. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/boeing-777-9-still-testing-6-days-out-of-7/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-19T02:00:17.000Z",
+      "publishedAt": "2026-12-19T16:00:17.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Boeing 737 MAX"
+        "Boeing 777X"
       ],
       "airline": null,
       "region": "North America",
@@ -21,6 +21,337 @@
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": "hero"
+    },
+    {
+      "id": "8335f82bac935d",
+      "title": "Contrary To Popular Belief, The Aircraft That Takes Off The Most In The US Isn’t A Boeing Or Airbus",
+      "summary": "Surprisingly, the Embraer 175 is the aircraft that takes to the skies the most often in the US.",
+      "fullBrief": "Surprisingly, the Embraer 175 is the aircraft that takes to the skies the most often in the US.",
+      "url": "https://simpleflying.com/aircraft-takes-off-most-us-isnt-boeing-or-airbus/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T15:01:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Embraer E2"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "cockpit"
+    },
+    {
+      "id": "812017c9f28f54",
+      "title": "Air India’s Massive Airbus A350-1000 Takes Off: Is This US Route Coming?",
+      "summary": "The airline has yet to confirm its A350-1000 destination, but a major US East Coast gateway could be next.",
+      "fullBrief": "The airline has yet to confirm its A350-1000 destination, but a major US East Coast gateway could be next.",
+      "url": "https://simpleflying.com/air-indias-massive-airbus-a350-1000-takes-off-us-route-coming/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T14:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A350"
+      ],
+      "airline": "Air India",
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "hangar"
+    },
+    {
+      "id": "077d3b84f697f8",
+      "title": "The Aircraft Replacing The Airbus A380 On Short-Haul Routes With Huge Demand",
+      "summary": "Twinjets are taking over for Emirates' iconic flying giant on its shortest itineraries.",
+      "fullBrief": "Twinjets are taking over for Emirates' iconic flying giant on its shortest itineraries.",
+      "url": "https://simpleflying.com/aircraft-repacing-airbus-a380-short-haul-routes-huge-demand/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T14:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A380"
+      ],
+      "airline": "Emirates",
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "runway"
+    },
+    {
+      "id": "95343fde4665e7",
+      "title": "British Airways Pulls The Plug On 18 Routes For 2027 [Full List]",
+      "summary": "They are spread across four London airports.",
+      "fullBrief": "British Airways Pulls The Plug On 18 Routes For 2027 [Full List]. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/british-airways-pulls-the-plug-on-18-routes-for-2027/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T14:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "British Airways",
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "3007c88e4da969",
+      "title": "Why Alaska Airlines Is Betting On The Boeing 787-10 For Its Next 5 Long-Haul Jets",
+      "summary": "In January 2026 Alaska Airlines unveiled the largest aircraft order in the carrier's history: A 110-airplane commitment bringing in 105 Boeing 737-10s (plus options for 35 more) with five Boeing 787 Dreamliners. The latter type Alaska intends to take as the...",
+      "fullBrief": "In January 2026 Alaska Airlines unveiled the largest aircraft order in the carrier's history: A 110-airplane commitment bringing in 105 Boeing 737-10s (plus options for 35 more) with five Boeing 787 Dreamliners. The latter type Alaska intends to take as the 787-10 variant. Why did the carrier choose the largest Dreamliner over other longer-range models?",
+      "url": "https://simpleflying.com/video/why-alaska-airlines-is-betting-on-the-boeing-787-10-for-its-next-5-long-haul-jets/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T13:25:17.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX",
+        "Boeing 787"
+      ],
+      "airline": "Alaska Airlines",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "b8788e11a2320c",
+      "title": "Rolls-Royce Earns Money Every Hour Its Trent Engines Fly Through TotalCare",
+      "summary": "How the century-old maker has built an industrial dynasty on customer loyalty.",
+      "fullBrief": "Rolls-Royce Earns Money Every Hour Its Trent Engines Fly Through TotalCare. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/rolls-royce-earns-money-every-hour-trent-engines-fly-totalcare/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T13:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "826eb2ca8329c6",
+      "title": "United Passengers On Sydney-Bound 787 Spend 10 Hours In Honolulu After Mid-Pacific Diversion",
+      "summary": "The flight ended up reaching Australia at the end of the day as opposed to its planned morning arrival.",
+      "fullBrief": "The flight ended up reaching Australia at the end of the day as opposed to its planned morning arrival.",
+      "url": "https://simpleflying.com/united-airlines-boeing-787-sydney-honolulu-diversion/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T12:51:58.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "Asia-Pacific",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "dffbb9c3385018",
+      "title": "Why Did McDonnell Douglas Build The C-17 Globemaster With 4 Engines?",
+      "summary": "The C-17 Globemaster III's four-engine design holds the key to its unrivaled capabilities, but was this a choice of power or necessity?",
+      "fullBrief": "The C-17 Globemaster III's four-engine design holds the key to its unrivaled capabilities, but was this a choice of power or necessity?",
+      "url": "https://simpleflying.com/why-mcdonnell-douglas-c-17-globemaster-4-engines/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T12:31:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "44d8081c63ba51",
+      "title": "Why Frontier Airlines Doesn't Believe In Recline, Even In Brand-New First Class",
+      "summary": "No first class reduces weight and improves capacity.",
+      "fullBrief": "Why Frontier Airlines Doesn't Believe In Recline, Even In Brand-New First Class. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/why-frontier-airlines-doesnt-believe-in-recline-even-brand-new-first-class/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-19T12:00:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "50ec12c50de3d1",
+      "title": "Parents and 2 young children among victims of Learjet crash in Florida, family says - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTdycGxLUWR0ZlBWeV9meFZLdnFxbk1pc1FjOW1VS2VNQmtvdFF5bjZtdEZ0X2ZEdXhSQ1d2RlB4amo2OUtDbzdvTXJMc2llZDNfanZLdWh4UGF3TWZINmlheWZxUWplQ2JudUNqS2ZBWTd0N1E4SUpIeURzLXlBaDVod3d5Z9IBiwFBVV95cUxPd0xPa3N0TzV0S1BaM0k5OWV4WndqT18xemxZd1NSak03YUI3ZUxrLUpzWU9lQk1JZlFXaXIwUGloeEpsWWJqNEY4VXVnVHhyRDlyUUttN0JHeFlIRXFlZHZZbFI1YU9nQW13MkpEbElKaFZIN1lacU9VbTJzNHJMVG1JWFdYd0RUdWM4?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-19T11:58:46.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "93bf59bd2cf7c7",
+      "title": "Boeing 787 Dreamliner — History, Specs & Stories - MiGFlug",
+      "summary": "Boeing 787 Dreamliner — History, Specs & Stories &nbsp;&nbsp; MiGFlug",
+      "fullBrief": "Boeing 787 Dreamliner — History, Specs & Stories - MiGFlug. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QdnZkRDBLWGIzZlJFZThKbkR3cXFXVmJWQTZrVVhlRlllZ0NhcXdCeThCRnpaV200aFc5dkh6eDNDY0FkR3MtajdTTzRQT0VEUmc?oc=5",
+      "source": "MiGFlug",
+      "publishedAt": "2026-12-19T10:52:28.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "3939e053032c70",
+      "title": "Airbus A350 — History, Specs & Stories - MiGFlug",
+      "summary": "Airbus A350 — History, Specs & Stories &nbsp;&nbsp; MiGFlug",
+      "fullBrief": "Airbus A350 — History, Specs & Stories - MiGFlug. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vNDd5UTJwSXllRXVwbDFJWGI4UTRXNTg1SWZOOW8wV2tpanFMRjhpUl9TVU8wXzByU19JOXUwVktianZzeXZhUkpaUzFsZUZDU2Vn?oc=5",
+      "source": "MiGFlug",
+      "publishedAt": "2026-12-19T10:51:58.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A350"
+      ],
+      "airline": null,
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "ef1b531d6d06c3",
+      "title": "Ryanair expects first Boeing 737 MAX 10 in January, plans March debut - Air Data News",
+      "summary": "Ryanair expects first Boeing 737 MAX 10 in January, plans March debut &nbsp;&nbsp; Air Data News",
+      "fullBrief": "Ryanair expects first Boeing 737 MAX 10 in January, plans March debut &nbsp;&nbsp; Air Data News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPem9KZ184bzA0T194WC1FNDRVdFpZb1RNVnlmNm9qbDdyUnNSUmtienZ5VGEyUnk5NDczeEw0bTFlWXB1bDZwdzBEaE5ZaXpXcEtVYWlOanp3VDE2U29XbWoxMFBZbUFTWkR0WEVPTy1JdmpndlA0SzhrQWRPeF9lY01vcVFQNHNNMjVLSXgydFN0NDBENWZKcFgyWG1YUQ?oc=5",
+      "source": "Air Data News",
+      "publishedAt": "2026-12-19T09:47:55.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": "Ryanair",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "e3a3c51e280368",
+      "title": "United flight UA994 to Brussels declares emergency and diverts to Bangor 3h30 after takeoff - airlive",
+      "summary": "United flight UA994 to Brussels declares emergency and diverts to Bangor 3h30 after takeoff &nbsp;&nbsp; airlive",
+      "fullBrief": "United flight UA994 to Brussels declares emergency and diverts to Bangor 3h30 after takeoff &nbsp;&nbsp; airlive",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVZadXcyTG02SnpaWU04WmVjcW1LRy16STh6eWxHWDM0ekxDTGFjYnJVWW1iM0sycXhXN1VPN3pnOGlrcnNCRVcwMHlFeGZCTVN6ME9XUloyVkRPS1h2cS1qUkJoNnZab1RSSVhHODdMMFJzSndKaVUwdXNlY1VaT2drb1JqNzdxc2puMVAwUjh4U25Ua19mUG9VUXRVb2dOa0s2T21CY09aOW10NERCWjhybUdYM0RkcDR5TnI0bVVoSmtlQUpaVXJR?oc=5",
+      "source": "airlive",
+      "publishedAt": "2026-12-19T09:33:45.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": "UA994",
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "8e4a5649860b38",
+      "title": "FedEx MD-11 Miami Overrun: NTSB Finds Runway Had No Grooves - MiGFlug",
+      "summary": "FedEx MD-11 Miami Overrun: NTSB Finds Runway Had No Grooves &nbsp;&nbsp; MiGFlug",
+      "fullBrief": "FedEx MD-11 Miami Overrun: NTSB Finds Runway Had No Grooves - MiGFlug. Reported via Global Aviation Safety Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVhpOHVBME9CbGNxblNFYmlnMVk3d2RBYnBQMGxta2sxV0FhelltTXptTzdWeENIeW1lQ3psRWhxZFl1dFVEMFFPWWdsNjQzZG1sUlpHVmpDRWZhLUJXV3RUM0taclNXeXB5dk1JXzMwaU45N0ZOVGJfdXlTdFJhLWJtbmlETm1DajhJMjRpRUlwZGZCWkFjNWVMaUliQm9pZUZPbA?oc=5",
+      "source": "MiGFlug",
+      "publishedAt": "2026-12-19T09:04:44.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
     },
     {
       "id": "2ad21563a3b2f0",
@@ -42,92 +373,26 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "cockpit"
-    },
-    {
-      "id": "01d03d8296b20f",
-      "title": "Where Airbus Builds Every A220, From Belfast Wings To 2 Final Assembly Lines",
-      "summary": "The A220 is the only Airbus family to not have a single final assembly plant in Europe.",
-      "fullBrief": "The A220 is the only Airbus family to not have a single final assembly plant in Europe.",
-      "url": "https://simpleflying.com/where-airbus-builds-every-a220-belfast-wings-2-final-assembly-lines/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-19T01:00:17.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A220"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": "hangar"
-    },
-    {
-      "id": "497a6eacde621a",
-      "title": "8 Business Jets Ranked By Months Late, From Falcon 10X's 48-Month Slip To An On-Time Global 8000",
-      "summary": "It isn't just commercial aviation that sees jets being delayed. Private jet developments have also been taking longer than planned.",
-      "fullBrief": "It isn't just commercial aviation that sees jets being delayed. Private jet developments have also been taking longer than planned.",
-      "url": "https://simpleflying.com/8-business-jets-ranked-months-late-falcon-10x-slip-on-time-global-8000/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-19T00:00:17.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": "runway"
-    },
-    {
-      "id": "516eb190203318",
-      "title": "The Airline Boeing's Narrowbody Quadjet Entered Service With In The US Nearly 70 Years Ago",
-      "summary": "Boeing's legendary jetliner shaped flying forever.",
-      "fullBrief": "The Airline Boeing's Narrowbody Quadjet Entered Service With In The US Nearly 70 Years Ago. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/airline-boeing-narrobody-quadjet-entered-service-with-us-nearly-70-years-ago/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-18T23:00:17.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
       "imageSlot": null
     },
     {
-      "id": "45b4f9ea68f976",
-      "title": "Lufthansa launches Starlink internet service on long-haul flights - Air Data News",
-      "summary": "Lufthansa launches Starlink internet service on long-haul flights &nbsp;&nbsp; Air Data News",
-      "fullBrief": "Lufthansa launches Starlink internet service on long-haul flights &nbsp;&nbsp; Air Data News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTNneG1TbExEWHRCeGxyTnBtVGhZTW85OEhDLXkxS2tQM1lPd1NwSk1JalAxeEdGdmRtSnNwX0NBR2pLSEczQjl4QlpQd2VTVWRZMU9rVzhDaVVfV0hFSnhtdnBQWnZUelcxdDNHdWlyVGhnaGw1NXBhOUdQWHFQMlN4bzRkUENfaXN5eVZnNk9rUGwwZ0JvaENB?oc=5",
-      "source": "Air Data News",
-      "publishedAt": "2026-12-18T22:13:31.000Z",
-      "category": "fleet",
-      "severity": "routine",
+      "id": "15e07563f61d5d",
+      "title": "FAA Records Show At Least 16 Potentially Catastrophic Close Calls At LAX Over Two Years, Including Nov. 7 Air France–American Airlines Incident - Avi-Go",
+      "summary": "FAA Records Show At Least 16 Potentially Catastrophic Close Calls At LAX Over Two Years, Including Nov. 7 Air France–American Airlines Incident &nbsp;&nbsp; Avi-Go",
+      "fullBrief": "FAA Records Show At Least 16 Potentially Catastrophic Close Calls At LAX Over Two Years, Including Nov. 7 Air France–American Airlines Incident &nbsp;&nbsp; Avi-Go",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JbzlTM0VTaUJZMHFMUS1jdEFVcG4yTnVwUTlnRUI1S3Y1OXAzNFBCZjI4STNnU2FJcmV6R3VaaTFHTnVLeVoxWFJaVDZFY2RVRTZFWXprWEQwY1dGblN1WENyajhvd3lYSEI0Yjg3QjV2d0k?oc=5",
+      "source": "Avi-Go",
+      "publishedAt": "2026-12-18T22:55:18.000Z",
+      "category": "incidents",
+      "severity": "incident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": "Lufthansa",
-      "region": "Europe",
-      "icaoCode": null,
+      "airline": "American Airlines",
+      "region": "North America",
+      "icaoCode": "KJFK",
       "flightNumber": null,
-      "isBreaking": false,
+      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -155,36 +420,14 @@
       "imageSlot": null
     },
     {
-      "id": "75eac8b6707765",
-      "title": "How Southwest Airlines Is Planning To Beat Out United's 54,000-Square-Foot Lounge Capacity Game",
-      "summary": "Southwest Airlines is planning the largest airline lounge in the Americas, opening in 2029.",
-      "fullBrief": "Southwest Airlines is planning the largest airline lounge in the Americas, opening in 2029.",
-      "url": "https://simpleflying.com/southwest-airlines-planning-beat-out-united-lounge-54000-square-foot-capacity-game/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-18T21:00:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Southwest Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "f5312bf64e5822",
-      "title": "Southwest Airlines Rolls Out 737 MAX 7s On 6.5-Hour Nonstops [See Map]",
-      "summary": "The 150-seat MAX 7 is slated for Hawaii routes where Southwest can pair added range with capacity for thinner markets. Check them out here!",
-      "fullBrief": "The 150-seat MAX 7 is slated for Hawaii routes where Southwest can pair added range with capacity for thinner markets. Check them out here!",
-      "url": "https://simpleflying.com/southwest-airlines-rolls-out-737-max-7s-65-hour-nonstops/",
+      "id": "29f2b94ddbfb30",
+      "title": "Southwest Airlines Rolls Out 737 MAX 7s On 6.5-Hour Nonstops [See Map] - Simple Flying",
+      "summary": "Southwest Airlines Rolls Out 737 MAX 7s On 6.5-Hour Nonstops [See Map] &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "Southwest Airlines Rolls Out 737 MAX 7s On 6.5-Hour Nonstops [See Map] &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlZ5ZGtNYlUwNjFxLUt1b2plQU9lMkFDSi1hYy1YeHBiaEZWMU9hWi1QbFh1UkdNT0lDUUtRTkIyc2p6MHdxV2RkcTlJTVFUblBPQ0FHdjlWX1BMVWxoVjhobDlQOF9SMWpkcS1QX3pxWGluSGRfZDBYdW81LWpOUlJmaDZVOHNMcGc?oc=5",
       "source": "Simple Flying",
       "publishedAt": "2026-12-18T20:30:18.000Z",
-      "category": "industry",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
         "Boeing 737 MAX"
@@ -221,94 +464,6 @@
       "imageSlot": null
     },
     {
-      "id": "d42054e83e96f7",
-      "title": "American Airlines Plans Shannon Return With Daily Airbus A321XLR Flights For Ryder Cup 2027",
-      "summary": "American Airlines is returning to Shannon with daily Airbus A321XLR flights to capitalize on demand for the Ryder Cup.",
-      "fullBrief": "American Airlines is returning to Shannon with daily Airbus A321XLR flights to capitalize on demand for the Ryder Cup.",
-      "url": "https://simpleflying.com/american-airlines-plans-shannon-return-daily-airbus-a321xlr-flights-ryder-cup-2027/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-18T20:08:25.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A320neo"
-      ],
-      "airline": "American Airlines",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "9bd40ab10f11e0",
-      "title": "Flying Christmas Day? American Runs 32% Fewer Flights, Cuts 53 Routes",
-      "summary": "One major hub will have 45% fewer flights on the festive day...",
-      "fullBrief": "Flying Christmas Day? American Runs 32% Fewer Flights, Cuts 53 Routes. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/flying-christmas-day-american-runs-32-fewer-flights-cuts-53-routes/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-18T19:05:20.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "f042c787bb9097",
-      "title": "We Tracked The World's Busiest Boeing 787s For A Week: One Flew 47 Times, Another Spent 140 Hours In The Air",
-      "summary": "The busiest Boeing 787 operated 47 flights in one week!",
-      "fullBrief": "We Tracked The World's Busiest Boeing 787s For A Week: One Flew 47 Times, Another Spent 140 Hours In The Air. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/worlds-busiest-boeing-787s-week/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-18T19:00:19.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "563e70ebbdef1a",
-      "title": "All Gone: American Airlines Won't Fly These 9 International Routes in 2027",
-      "summary": "Aircraft are shifting to higher-yield routes, as seasonal demand and rival capacity factor into several network decisions.",
-      "fullBrief": "Aircraft are shifting to higher-yield routes, as seasonal demand and rival capacity factor into several network decisions.",
-      "url": "https://simpleflying.com/american-airlines-wont-fly-these-9-international-routes-2027/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-18T18:54:23.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "American Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "3146b73c637364",
       "title": "Frontier Airlines Airbus A320neo Files Low Pass To Let ATC Inspect Gear After System Failure - Simple Flying",
       "summary": "Frontier Airlines Airbus A320neo Files Low Pass To Let ATC Inspect Gear After System Failure &nbsp;&nbsp; Simple Flying",
@@ -320,28 +475,6 @@
       "severity": "routine",
       "aircraftModels": [
         "Airbus A320neo"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "7f676c2dcb8609",
-      "title": "Aircalin takes delivery of its first Airbus A350-900 - Aviation24.be",
-      "summary": "Aircalin takes delivery of its first Airbus A350-900 &nbsp;&nbsp; Aviation24.be",
-      "fullBrief": "Aircalin takes delivery of its first Airbus A350-900 - Aviation24.be. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNendyN1FLT1ZtTVR5T1hmVHRaaUhGNVM4YlZYZlY2ZTl1U244eDA5MTNNX0pZU2JPaTV0SlVubGc4eWVzbWo4QXhXT2V1b2UxS1BDVDQ1U3N4TmdkdVNpN3NaRkZtMmlHX0otYzBIVFVKaHRkY05MeUVmemN6Zy1XRXI5NEh6WU0tRzd2dndvaVZZTUZiTWc2UmFZSlZRQQ?oc=5",
-      "source": "Aviation24.be",
-      "publishedAt": "2026-12-18T17:02:13.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350"
       ],
       "airline": null,
       "region": "Europe",
@@ -408,6 +541,28 @@
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "db4b79b62734dd",
+      "title": "Aircalin takes delivery of its first Airbus A350-900 - Airbus",
+      "summary": "Aircalin takes delivery of its first Airbus A350-900 &nbsp;&nbsp; Airbus",
+      "fullBrief": "Aircalin takes delivery of its first Airbus A350-900 - Airbus. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0sxOGxqSjRSME9ueG9VVl9uRWNSWU1IU1hkWkZlRmVoMUs0aGR2VHp6YmhocXNZOGtXUVlpYm9MaGd6Sk9sZTFCTUp0eng2ejBKeVA1WGEyNnNQckE4bHBSTk9kejhTaHJ0TV9ZbkxLT0NZUllYSWw5dGxhMEJ1a2MxdTZnclRwd0xlai1qcjlUUTA4Z19Oc1FmbllXMm8xOG1FeWU0X09OaURGUkRv?oc=5",
+      "source": "Airbus",
+      "publishedAt": "2026-12-18T15:06:24.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A350"
       ],
       "airline": null,
       "region": "Europe",
@@ -661,72 +816,6 @@
       "imageSlot": null
     },
     {
-      "id": "9018e6b9f37814",
-      "title": "NTSB: FedEx cargo jet pilots felt \"sliding\" with no brakes before overrunning MIA runway - CBS News",
-      "summary": "NTSB: FedEx cargo jet pilots felt \"sliding\" with no brakes before overrunning MIA runway &nbsp;&nbsp; CBS News",
-      "fullBrief": "NTSB: FedEx cargo jet pilots felt \"sliding\" with no brakes before overrunning MIA runway &nbsp;&nbsp; CBS News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHctRm9HajFFNnM4OUdxT0VKckhRd0FWeFhCT25QOHhONVBmY2pxY2kzNkNGR0JjMTVudlBkWlRvSXNSWmdMZFptOTB3Wl9kLXE4Z1Z0dmJROWJMc1dELU5XU2VxNmlFNTQydF90UExMWmFKeVhoOGtlSFZlVFJidkExMWZyWXNlX3R5Q3dxUmJYUEVBS2xNcE9iOTN0LVVrSDY0T3U0aHdUeVZXZDRfU3o1el8?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-17T20:50:00.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "cedf7122e02b60",
-      "title": "Airbus Incident Prompts Broad TSB Warning on Flight Control Software Errors - Aviation International News",
-      "summary": "Airbus Incident Prompts Broad TSB Warning on Flight Control Software Errors &nbsp;&nbsp; Aviation International News",
-      "fullBrief": "Airbus Incident Prompts Broad TSB Warning on Flight Control Software Errors &nbsp;&nbsp; Aviation International News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1gyTnpxTEprTkVUN3dZR2Q1U25iWTg1Vm11UG95NmhZbHFwRWYzd3I2dF9oczR3bkdVVC1LRGR2bkJwanZ6X1loMVM0MWpXd1ZCdXgwX01uOHJqcndaY3ZBQ2JYdXprSlhLWGhHb2xVQk5UME9raHhycm5lQjlhWUhDYmhiOXpiRl9raFZsWUtmejRHbHRkLWk2THp2b3BOd0xISGxoVG01bUhtR1lSemdhdURIMUtrc0hUWXEwQWk?oc=5",
-      "source": "Aviation International News",
-      "publishedAt": "2026-12-17T19:03:20.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": "EGLL",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "039b4123beb361",
-      "title": "Statement from NTSB Chairwoman Jennifer Homendy on the Passage of the ROTOR Act - NTSB (.gov)",
-      "summary": "Statement from NTSB Chairwoman Jennifer Homendy on the Passage of the ROTOR Act &nbsp;&nbsp; NTSB (.gov)",
-      "fullBrief": "Statement from NTSB Chairwoman Jennifer Homendy on the Passage of the ROTOR Act &nbsp;&nbsp; NTSB (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nb0l4cjBMZXJQU3RyNUtYSWlHaTBtVHZPcXJXR2ZlNUljd1FJRGpjUFk3UmpCNUNKN3J4d3ZGeVlPaUVmd0ZncHVnWGRXRzBic3BfNkdnZm5wWVpSNHlVMWhPZ3dmR3lUamx2VWJCOHA?oc=5",
-      "source": "NTSB (.gov)",
-      "publishedAt": "2026-12-17T13:18:59.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "82409fd03e60e4",
       "title": "Florida Learjet airplane crash: NTSB reveals new investigation findings - Beinsure",
       "summary": "Florida Learjet airplane crash: NTSB reveals new investigation findings &nbsp;&nbsp; Beinsure",
@@ -742,28 +831,6 @@
       "airline": null,
       "region": "North America",
       "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "e615e57c454848",
-      "title": "House passes aviation safety bill pushed by NTSB and midair collision victims' families - WJLA",
-      "summary": "House passes aviation safety bill pushed by NTSB and midair collision victims' families &nbsp;&nbsp; WJLA",
-      "fullBrief": "House passes aviation safety bill pushed by NTSB and midair collision victims' families &nbsp;&nbsp; WJLA",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZVNmd0x5OENWZ1Joalg2LTV3UDdwQnkzeHVrejc4ai04TW1vVEVHUHA1RHhZZUNSZTNVRjRaem54Nm1pU0g2c3RNUTMyUTNZSjdjSGdQbTdWY01NNHp4QTRFbl9Xc0JXMm5fcU91dXRnUlpadmdEZnIzdWNXR1ltaFI1YUREU2VmcHZNX1hKT1ZNTm5BcVJ5UXY0aW9KRzZJZE5maUltTHUyT3ZtZDNLc2tDVHJ4WERVcjZMRDlRNWdGUThxRGF5cTliR3NwUGdxNHYzX1dqYWM1YWRvVWlpMVZtQnY5dnBWMVoySWQ0N0xHaW94aklBN0t3Um5BRHN6dmpKZFRR?oc=5",
-      "source": "WJLA",
-      "publishedAt": "2026-12-17T03:57:20.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "WJLA",
       "flightNumber": null,
       "isBreaking": true,
       "isLiveSource": true,
@@ -788,50 +855,6 @@
       "icaoCode": "KJFK",
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "e346480fed563e",
-      "title": "Southwest Airlines Takes Delivery of its First Boeing 737 MAX 7 - PYOK",
-      "summary": "Southwest Airlines Takes Delivery of its First Boeing 737 MAX 7 &nbsp;&nbsp; PYOK",
-      "fullBrief": "Southwest Airlines Takes Delivery of its First Boeing 737 MAX 7 &nbsp;&nbsp; PYOK",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXJNVEYyVGJKUHU0dF91b1luelZXQi1xbjlZZlRpQlEwdk5KUkt4Y01QTk0wTXNvaEZkS1lodTFiQXpkRG9zZk51VkpvNXlSTk03dGNTeXhFSFJvZnlja0lHWVI4UFI0SGZZdVpMYTI1LTBIOU91Uy1HTHNKcmlRV3dqbThkRDJtZXlkb0d0RGJrclozWV9abzhxR3phbGowX2xSUWdWMWxrOTAzM01z?oc=5",
-      "source": "PYOK",
-      "publishedAt": "2026-12-17T01:17:45.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": "Southwest Airlines",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "6da3ba17693aa9",
-      "title": "Southwest to fly smaller jets on 18 Hawaii routes as interisland competition tightens - Pacific Business News - The Business Journals",
-      "summary": "Southwest to fly smaller jets on 18 Hawaii routes as interisland competition tightens - Pacific Business News &nbsp;&nbsp; The Business Journals",
-      "fullBrief": "Southwest to fly smaller jets on 18 Hawaii routes as interisland competition tightens - Pacific Business News &nbsp;&nbsp; The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeF9Cc3NqUWpheTBGRWJOeDhXTnVLZEJSMVdRU2xFb2pEV0N4SjUtZ21hOFBIX1MyVEJjdjAwNHYxQU04dTVRdWNSVWNNYlJqeDJFUHJEalUzX3FOdnRoZTN1aUtCU0xGSkYyLWJ1RlNram9YbkEzclpnRUY2RFpGZERQd2tXS1Y5N0c2dFJNMl9FZw?oc=5",
-      "source": "The Business Journals",
-      "publishedAt": "2026-12-17T00:38:00.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -881,28 +904,6 @@
       "imageSlot": null
     },
     {
-      "id": "7197b9f48023f0",
-      "title": "Boeing delivers first 737 MAX 7 to Southwest Airlines after seven-year delay - Aerospace Global News",
-      "summary": "Boeing delivers first 737 MAX 7 to Southwest Airlines after seven-year delay &nbsp;&nbsp; Aerospace Global News",
-      "fullBrief": "Boeing delivers first 737 MAX 7 to Southwest Airlines after seven-year delay &nbsp;&nbsp; Aerospace Global News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1dwTml4akhyZ21iVEcxNWgxdktPR2gxN2NYUEwxRU5uWjg5QjBla3dVbEI4c2N0dXF6WTA5bUhSX2szWjdQT1lQNjYzU2RTQ1gyUDBKZzdpUlpVOUlHX0lKQ0JXWHRwTFB0OUNFYWwyVjVOc2kzQ2pncGxmVms0N3VkMWxkN3ZocHRGYWxrSEFxQQ?oc=5",
-      "source": "Aerospace Global News",
-      "publishedAt": "2026-12-16T12:09:00.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": "Southwest Airlines",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "2171167cb25cc0",
       "title": "Boeing 737 MAX 7: Southwest Takes Delivery of the First Jet - MiGFlug",
       "summary": "Boeing 737 MAX 7: Southwest Takes Delivery of the First Jet &nbsp;&nbsp; MiGFlug",
@@ -925,6 +926,28 @@
       "imageSlot": null
     },
     {
+      "id": "50931b495f6ce0",
+      "title": "House passes aviation safety bill pushed by NTSB and midair collision victims' families - WPDE",
+      "summary": "House passes aviation safety bill pushed by NTSB and midair collision victims' families &nbsp;&nbsp; WPDE",
+      "fullBrief": "House passes aviation safety bill pushed by NTSB and midair collision victims' families &nbsp;&nbsp; WPDE",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZDU2WUNYeXhMOFNob3Q4VXd2R205dmpmS2luUkVCc2o0MlJSMV9LQUpZYTM3X3hfS3I2dkJYSHJQVmhGeXN5ZjZBZl96TEN5dHhaY2lpS0FwSzVwVDkyVXZUam9GbUlSeTF2ZmVqWWNQWU9zMElaY0MyUmVIQlgzcUtYTWJiM0tHTnRCcEt5M1dNQ1k5YXZ0YXRsSjJQTkc3UG9ZY3FzTGRPQlZ5SS1Zc0hQdExLeExwV2ZTejdvaVZpVTdZRmk5Mlp4dzRVdjZvbW4tU3pQNlUyVGRwcjlnVEVKcF93WHNUbk80UXQtMU5nNjdsd0ktZ0o2TXlNUFE2SWNlU0hsenNIZENJWlFr?oc=5",
+      "source": "WPDE",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "WPDE",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "1ac7b3119240ef",
       "title": "NTSB: Learjet 60 descended at more than 50,000 fpm before fatal Florida crash - AeroTime",
       "summary": "NTSB: Learjet 60 descended at more than 50,000 fpm before fatal Florida crash &nbsp;&nbsp; AeroTime",
@@ -942,28 +965,6 @@
       "icaoCode": "KJFK",
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "ca7ef137ad4719",
-      "title": "Unpopular 150-Seat Boeing 737 MAX 7 Joins Southwest Airlines Fleet - One Mile at a Time",
-      "summary": "Unpopular 150-Seat Boeing 737 MAX 7 Joins Southwest Airlines Fleet &nbsp;&nbsp; One Mile at a Time",
-      "fullBrief": "Unpopular 150-Seat Boeing 737 MAX 7 Joins Southwest Airlines Fleet &nbsp;&nbsp; One Mile at a Time",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuT3FNa1Q3T0E4b3RwVl93TTJqa3pCWnBIWVdydFhvRWlRbUt5YWpKLVBFTHNDdDZPVTZ2TktXeVhCM3Q3djRYaFhseXVYNFZ4QTdud2pQS0gtQjZkTkZlbTIyblh1bWo1WVlPa3U3ZEJ5R29uRWVj?oc=5",
-      "source": "One Mile at a Time",
-      "publishedAt": "2026-12-16T05:33:36.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": "Southwest Airlines",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -1057,7 +1058,7 @@
       "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-19T02:52:56.013Z",
+  "lastUpdated": "2026-12-19T16:09:25.131Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1088,21 +1089,23 @@
   ],
   "stats": {
     "total": 48,
-    "incidents": 14,
-    "breaking": 14,
+    "incidents": 15,
+    "breaking": 15,
     "byAircraft": {
-      "Boeing 737 MAX": 7,
-      "Airbus A350": 3,
-      "Airbus A220": 1,
-      "Regional & Cargo": 33,
-      "Airbus A320neo": 3,
-      "Boeing 787": 1
+      "Boeing 777X": 1,
+      "Embraer E2": 1,
+      "Airbus A350": 5,
+      "Airbus A380": 1,
+      "Regional & Cargo": 31,
+      "Boeing 737 MAX": 5,
+      "Boeing 787": 3,
+      "Airbus A320neo": 2
     },
     "byCategory": {
       "industry": 10,
-      "fleet": 22,
-      "regulatory": 2,
-      "incidents": 14
+      "fleet": 21,
+      "incidents": 15,
+      "regulatory": 2
     }
   }
 }
