@@ -1,6 +1,446 @@
 {
   "articles": [
     {
+      "id": "f0f766201729dc",
+      "title": "EVA Air Orders 16 Boeing 787-9 Dreamliners - Dj's Aviation",
+      "summary": "EVA Air Orders 16 Boeing 787-9 Dreamliners &nbsp;&nbsp; Dj's Aviation",
+      "fullBrief": "EVA Air Orders 16 Boeing 787-9 Dreamliners - Dj's Aviation. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwb2FLVW1PWnlyOWYzWGVjSDBPWnBhdkxnVGpTUjNqQnp2Q1hidUJlUmxtWk16OG9QSjBqLU03QmpZeEh6Qkk2R1hiVVlGLTlEWHdhQ1JfQWFzNTdaNmxUemdpVW9ldlFWdEE5UXVxRUl5bGRWMFE?oc=5",
+      "source": "Dj's Aviation",
+      "publishedAt": "2026-12-24T01:48:00.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "hero"
+    },
+    {
+      "id": "d43d7bbd8af713",
+      "title": "Air India deploys new Boeing 787-9 on Mumbai-New York route across 10 non-stop flights - The Economic Times",
+      "summary": "Air India deploys new Boeing 787-9 on Mumbai-New York route across 10 non-stop flights &nbsp;&nbsp; The Economic Times",
+      "fullBrief": "Air India deploys new Boeing 787-9 on Mumbai-New York route across 10 non-stop flights &nbsp;&nbsp; The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWXY1dE03aEFET0ZUMjh5dm91RkRsT3RJVDROS3FoaXhCRUY0NUxTMU03WXlZM1NSaXRHUWFjQTltZzFXNjlibUlqVU1XWWJwMVY0R0paYmpGWjB1ZThVQUVNZS0xTmRvNjFOUHhSeGFFdWNrbm16dk1EM3F0dWdwWjg2SDZPckwxQTZEQm5xOHBqMy1lODVJb3cxdnAyRGt4S0RLRWpCMHd0OC1ZNGdBbFRmY1RNUW9pZW94Tzdvd0M4RUY1RDlSTTlsTVVZUnZiRnFDU09jMWhLRUhPZGJXWC01eFIxbm51Y0dZRDFYZklyYTJiZ0dENWlmZ3VFUkN1WDZINVl5cS1nSloy0gGSAkFVX3lxTFBMaGw3QXl6TWlEYWJUVVZwQnJBdVptVHVuYmlmS3VRX3U0VnNFcUljNjBkTTBuSWZ3Nk5Udnd1YjJpNll5NlEtb0VWQjNXZTAwUDI1UTdITXhnUDFrNHpZbXhoYzk1Zm5pQVgweTVoVGd4eFFuY1UzWDZtQm93M0VWY1N3Z2hNdHZGOVA1d2RPRmxzZi1aemR6c3pSNUJVWmxLb1B1MU1WbEdFeTkxemhBQ0wtSExTYWtoRnVvb1V6bXRiZVRlbEdaa0d3WXBPcWhmS0tpa21hNDRDWFZ5UlJpRjBDOXFpNy1raGI3SzliT1BCVTFlZFRoWnpZUThkcUJZTmw1Rk9FZ1hvN2trVTVVOHc?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-24T01:29:36.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": "Air India",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "cockpit"
+    },
+    {
+      "id": "dddea19092a6b8",
+      "title": "Donald Trump, US envoy congratulate Air India on acquiring Boeing 787-9 aircraft - The Economic Times",
+      "summary": "Donald Trump, US envoy congratulate Air India on acquiring Boeing 787-9 aircraft &nbsp;&nbsp; The Economic Times",
+      "fullBrief": "Donald Trump, US envoy congratulate Air India on acquiring Boeing 787-9 aircraft &nbsp;&nbsp; The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRE13ZW05bjl1Z0Rtal9MYnR2a0E2TmxqSXFLLUEtcEVsWHVobmhqMnlDMklfdjFDWjNUdlhrRWI3WllJSkI5U1RHcUI2UDF1TkRKYjZyeEhrTHNsLWZwRGYxUFQ5ak5HVGhybmd2YXQzazNGcEpFZEw4STZIdFg2cGdoNUR5RWJMeW96QkM5QVJEZGxfS1NESFNWR0Rrbl9ORUpBNG9BVzdmcG0yUmFxbTF3YUNTSWFSeFJPQmZGSV92RjJLR2V4LWt3UDNPMzAtLTNyNFFKbVJ6VE1jR3lLOUppRl9PZUEtdjBYSDJ3VTJNZ1ZDRGM0TUVUemFBdHpSZExZMFJscGNfYlYwQVgxaHQ3aXjSAZoCQVVfeXFMTVh4b0hOd3JYUWpzemlFbE5GS2pFRmw1V0tDTkNRTlo0aUk2VVlLUURZWGp4ekx5ODBnU3VMaHVKUWkwUVEzZTVKSzhkWkJUNTlYVWRLalNNUk9rdVJHcEpuclZock45TXBDMVB4N05uYzRuLVV3LUlnNUZmbWhPWUV0a28wWnp1enhtS2xwb25FNldwVnB4VDl3U3hlemdQdmxLYUpXWmNBTVlpeFk0dlBVSmVOZEhxczktRHluTERZZXFkNzV2MjJZek96REJTTHIzTi10RmhodFdjMUdCMUxicWRUbHlWMGN0OFZ0amNCWm1iaWFvTXFaX3hNczJQWjBJLXJPZlFnWHFJaXdYM2hWT095Ul9WNlZR?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-24T00:43:45.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": "Air India",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "hangar"
+    },
+    {
+      "id": "58cbe17ba58b65",
+      "title": "I Found The Remains Of American WWII Aircraft On A Remote Pacific Island",
+      "summary": "Micronesia's far flung Yap Island is home to lost US fighter, dive bomber, and bomber wrecks side-by-side with WWII Japanese wrecks in the jungle.",
+      "fullBrief": "Micronesia's far flung Yap Island is home to lost US fighter, dive bomber, and bomber wrecks side-by-side with WWII Japanese wrecks in the jungle.",
+      "url": "https://simpleflying.com/remains-of-american-wwii-aircraft-on-a-remote-pacific-island/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-24T00:00:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": "WWII",
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "runway"
+    },
+    {
+      "id": "23f44267492956",
+      "title": "Ambassador Sergio Gor congratulates Air India on deploying new Boeing 787-9s for Mumbai-New York flights - ANI News",
+      "summary": "Ambassador Sergio Gor congratulates Air India on deploying new Boeing 787-9s for Mumbai-New York flights &nbsp;&nbsp; ANI News",
+      "fullBrief": "Ambassador Sergio Gor congratulates Air India on deploying new Boeing 787-9s for Mumbai-New York flights &nbsp;&nbsp; ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcUxMaTFUeVVMV0RJNl9HSEgtM1NWaHNYV2pESTdmcmVEOUhORmVZdjFJZ1EyTHBxdV9yZG85cFZEdmhnS3JQaEF4YzdZUUNaQ185a3htcXpNbTdOeEU4X0N2Y2xXa216ZW5xS2lEVVUwczRoSDI0YUpJclJfZUgzRlY5dll2OVVJN2lvZnNIekltUmtsNlpGc3hVeTh1N2JlT0pFTkdYdWx4d3d3aU9URUp6SjZzYjZkWjVpUERMMzZqbUlmcUl6REVqOFNybnhLWlR1bDJwQ0s5V1JuUVl5Q0J0QldUMWZzR2g4dTVmVQ?oc=5",
+      "source": "ANI News",
+      "publishedAt": "2026-12-23T22:51:00.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": "Air India",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "8d2bbd88a20c9b",
+      "title": "The Advancements The Boeing 797 Could Have Over The 777X",
+      "summary": "How Boeing's next truly clean-sheet airframe will frame the iconic maker's design future.",
+      "fullBrief": "How Boeing's next truly clean-sheet airframe will frame the iconic maker's design future.",
+      "url": "https://simpleflying.com/advancements-boeing-797-have-over-777x/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T22:00:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 777X"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "b90099587bd0e3",
+      "title": "JetBlue Will Reportedly Give 25 Employees $10,000 For Not Missing A Shift Over The Holidays",
+      "summary": "JetBlue is reportedly offering employees a share of $250,000 to keep its holiday flight schedule running smoothly.",
+      "fullBrief": "JetBlue is reportedly offering employees a share of $250,000 to keep its holiday flight schedule running smoothly.",
+      "url": "https://simpleflying.com/jetblue-reportedly-give-25-employees-10000-not-missing-shift-holidays/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T21:43:29.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "a6f12ad86eebec",
+      "title": "How To Track Santa Live On Christmas Eve 2026 With A Real Flight Tracker",
+      "summary": "Santa leaves the North Pole at 10:00 UTC on December 24. Here's how to follow his sleigh live on the Simple Flying Flight Tracker.",
+      "fullBrief": "Santa leaves the North Pole at 10:00 UTC on December 24. Here's how to follow his sleigh live on the Simple Flying Flight Tracker.",
+      "url": "https://simpleflying.com/how-to-track-santa-live-flight-tracker/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T21:30:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "43d4882bb383fe",
+      "title": "Alaska Airlines Jet Loses Autopilot, Brakes at 35,000 Feet, Makes Emergency Landing in San Jose - Hoodline",
+      "summary": "Alaska Airlines Jet Loses Autopilot, Brakes at 35,000 Feet, Makes Emergency Landing in San Jose &nbsp;&nbsp; Hoodline",
+      "fullBrief": "Alaska Airlines Jet Loses Autopilot, Brakes at 35,000 Feet, Makes Emergency Landing in San Jose &nbsp;&nbsp; Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVmQzNEpkdGktSFZuQWFQSUs4cGNicF9uV0thdkEyVDJwQjZSUFRmUDJBMnJEcGlTQkZuc1VPMC1hbHNLTlJLTWpIQlBnbWhKcWlTc2Zpb0s1amY2Vl9IQ3NTaFdYeFhjQmpGbHVITmFDc1h2OXNkN2tiOHJaZHBuNDFlakNjMTRnZlBoZnhMa1MzbkdPRThDaHdvay04ZGE5REdoenF5LXRzRXFHMDVJb2d1Uk1kNWVtQWQ4VWFHWUY?oc=5",
+      "source": "Hoodline",
+      "publishedAt": "2026-12-23T20:48:36.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Alaska Airlines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "3c6537fdcd4616",
+      "title": "JetBlue offers $250K lottery to employees who don’t call in sick over holidays",
+      "summary": "JetBlue Airways is reportedly offering employees the chance to win one of 25 cash prizes worth $10,000 each… The post JetBlue offers $250K lottery to employees who don’t call in sick over holidays appeared first on AeroTime .",
+      "fullBrief": "JetBlue Airways is reportedly offering employees the chance to win one of 25 cash prizes worth $10,000 each… The post JetBlue offers $250K lottery to employees who don’t call in sick over holidays appeared first on AeroTime .",
+      "url": "https://www.aerotime.aero/articles/jetblue-250k-employee-lottery-holiday-attendance",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-23T20:38:39.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "ac7da532791494",
+      "title": "F/A-18 Hornet Shoots Down Object That Crossed Into NATO Airspace From Russia",
+      "summary": "It is believed to be the first time Finland has opened fire on a hostile target at home since World War II.",
+      "fullBrief": "It is believed to be the first time Finland has opened fire on a hostile target at home since World War II.",
+      "url": "https://simpleflying.com/fa-18-shoots-down-object-crossed-into-nato-airspace-russia/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T20:33:08.000Z",
+      "category": "regulatory",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "f4297dec6684d9",
+      "title": "Norse Atlantic’s UK collapse leaves creditors facing $171M shortfall",
+      "summary": "The collapse of Norse Atlantic Airways’ UK subsidiary has left creditors facing an estimated $171.3 million shortfall, with… The post Norse Atlantic’s UK collapse leaves creditors facing $171M shortfall appeared first on AeroTime .",
+      "fullBrief": "The collapse of Norse Atlantic Airways’ UK subsidiary has left creditors facing an estimated $171.3 million shortfall, with… The post Norse Atlantic’s UK collapse leaves creditors facing $171M shortfall appeared first on AeroTime .",
+      "url": "https://www.aerotime.aero/articles/norse-atlantic-uk-collapse-creditors-171-million",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-23T20:18:57.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "c8aff547ca101d",
+      "title": "Delta Air Lines Cuts 68 Routes For Christmas Day: Check The Map Now",
+      "summary": "They are from multiple hubs across the country, with one particularly impacted...",
+      "fullBrief": "They are from multiple hubs across the country, with one particularly impacted...",
+      "url": "https://simpleflying.com/delta-air-lines-cuts-68-routes-for-christmas-day-check-the-map-now/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T20:06:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Delta Air Lines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "4e3e5d23ed1be6",
+      "title": "The Carrier That Flew For Over 60 Years Before It Was Bought Out By Delta Air Lines In The 80s",
+      "summary": "Western Airlines had a long standing place in the US airline market, before a merger left its colours out of the sky",
+      "fullBrief": "Western Airlines had a long standing place in the US airline market, before a merger left its colours out of the sky",
+      "url": "https://simpleflying.com/carrier-flew-over-60-years-before-bought-out-delta-air-lines-80s/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T20:00:18.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Delta Air Lines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "d8924cac484107",
+      "title": "Suspect in FlyDubai incident was previously identified as security risk: Officials - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1N5TlRFVUo5b3RqUm1BZGJfRU5wdHUzaGRNZkRDc0xLZ2tfNnhfeTZjZ01lZXFQVVVXSGFSYVB4OFFzZGV0MWU2U2dJUFpOTl8zc3FKTEVlaXNEYUNLV19NcHFROHh6S1NmVkJQV1QwZzdYTmdrQlR4bkowMm1sMU1uOE1ZNUtvd09lMmpGY2VZaF90dlVvaS1QMXpBMUlWbUhMR3dqQ29ZUi1GQU5QckprRdIBuAFBVV95cUxOSWNIMGs5NjZWNVFfbWdmVVZOQ2lrRHg5dzlLcVFxOHRST3NDY2FkNFAzZ19VVFEtbHhTLTROTHkwNjBUajZlbnpWSjcyZUJPR2x6NmpIUFRpeXhxMnI0VVdnS2Fvd1BHb1lqdndkb2w4cnBrQjdINnhTSy1UWXRLN1R3ejRCdXlfTjRjVGZNaExMdE9MZG95dVBIY2pKbnByVVFBclhnUGpzZEoyaXVwT1NkZEhtRUJy?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-23T19:59:07.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "fb6a1bfa9d9ea8",
+      "title": "EVA Air to buy 16 Boeing 787-9 Dreamliners in deal worth up to $6.76B",
+      "summary": "Taiwan’s EVA Air plans to purchase 16 additional Boeing 787-9 Dreamliners in a deal worth up to $6.76… The post EVA Air to buy 16 Boeing 787-9 Dreamliners in deal worth up to $6.76B appeared first on AeroTime .",
+      "fullBrief": "Taiwan’s EVA Air plans to purchase 16 additional Boeing 787-9 Dreamliners in a deal worth up to $6.76… The post EVA Air to buy 16 Boeing 787-9 Dreamliners in deal worth up to $6.76B appeared first on AeroTime .",
+      "url": "https://www.aerotime.aero/articles/eva-air-boeing-787-9-dreamliner-order-16-aircraft",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-23T19:51:15.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "50ec12c50de3d1",
+      "title": "Parents and 2 young children among victims of Learjet crash in Florida, family says - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTdycGxLUWR0ZlBWeV9meFZLdnFxbk1pc1FjOW1VS2VNQmtvdFF5bjZtdEZ0X2ZEdXhSQ1d2RlB4amo2OUtDbzdvTXJMc2llZDNfanZLdWh4UGF3TWZINmlheWZxUWplQ2JudUNqS2ZBWTd0N1E4SUpIeURzLXlBaDVod3d5Zw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-23T19:32:00.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "2ee19b5440e95c",
+      "title": "Piper M600 Runway Excursion in 2023 Traced to Nose Landing Gear Design - Aviation International News",
+      "summary": "Piper M600 Runway Excursion in 2023 Traced to Nose Landing Gear Design &nbsp;&nbsp; Aviation International News",
+      "fullBrief": "Piper M600 Runway Excursion in 2023 Traced to Nose Landing Gear Design &nbsp;&nbsp; Aviation International News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHRUTGRkWFd4MUNkSU5VSHY1VjUwVmt0OFYxQjZHa2RhNmdhZ2RmeTVCcnRsSFdfZl80QVRNdElESVotWExVTUNHUF9YaEI3cXZwQ2trTmEzaFAyNjRVNkF2ZFEwOXJFT0JlczV3c2k0dzZVTFZQTHNsN1BSd2NfZkFxblQ0N2tkTG9Wb010RnEwS0FVQTBkdUIzTGloRWtZNWQ2SFcxcERWT19oOFU1ZEN5ZG9JcFk?oc=5",
+      "source": "Aviation International News",
+      "publishedAt": "2026-12-23T18:56:11.000Z",
+      "category": "incidents",
+      "severity": "serious",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "44c12f55179cb9",
+      "title": "The US Air Force Is Pouring 20 Acres Of Concrete At Guam's Andersen AFB But Refuses To Build Shelters",
+      "summary": "How America is investing in air power over the Pacific.",
+      "fullBrief": "The US Air Force Is Pouring 20 Acres Of Concrete At Guam's Andersen AFB But Refuses To Build Shelters. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/usaf-pouring-20-acres-concrete-guam-andersen-afb-refuses-shelters/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T18:41:25.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "92fa9dbe73d0f0",
+      "title": "Boeing Lands $6.8 Billion EVA Air Order For 16 Additional 787-9 Dreamliners",
+      "summary": "With greater range than the 787-10, the aircraft are suited to EVA Air’s nonstop links across North America.",
+      "fullBrief": "With greater range than the 787-10, the aircraft are suited to EVA Air’s nonstop links across North America.",
+      "url": "https://simpleflying.com/boeing-lands-6-billion-eva-air-order-16-additional-787-9-dreamliners/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T18:33:49.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "3b17c091a93622",
       "title": "All Gone: Allegiant Air Won't Fly To These 4 Destinations In 2027 [Full List]",
       "summary": "All of these places on each side of the US stopped seeing the carrier in 2026...",
@@ -20,7 +460,7 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "hero"
+      "imageSlot": null
     },
     {
       "id": "dd2f4be42fad71",
@@ -42,51 +482,29 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "cockpit"
+      "imageSlot": null
     },
     {
-      "id": "abf8a775f36856",
-      "title": "Delta Launches Rare 16-Hour Nonstop Route In January For A Surprising Reason [Map]",
-      "summary": "Delta's unusual Hong Kong flight will form part of a remarkable temporary expansion of Las Vegas's international network.",
-      "fullBrief": "Delta's unusual Hong Kong flight will form part of a remarkable temporary expansion of Las Vegas's international network.",
-      "url": "https://simpleflying.com/delta-launches-rare-16-hour-nonstop-route-in-january/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T17:06:20.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Delta Air Lines",
-      "region": "Asia-Pacific",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": "hangar"
-    },
-    {
-      "id": "1949add2eb63cd",
-      "title": "Here's How Long The 1st US Coast-To-Coast Jet Service Took In 1959",
-      "summary": "American’s 707 debut nearly stalled before takeoff, as a pilot strike and noise rules threatened the launch.",
-      "fullBrief": "American’s 707 debut nearly stalled before takeoff, as a pilot strike and noise rules threatened the launch.",
-      "url": "https://simpleflying.com/how-long-1st-us-coast-to-coast-jet-service-took-1959/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T17:00:20.000Z",
-      "category": "industry",
-      "severity": "routine",
+      "id": "29722cd4be75ed",
+      "title": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Cockpit voice recorder indicates pilot tried to abort landing before Amazon cargo plane crash: NTSB &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3hjNDZDRVZpT05lTHdHTDhvVnZNU1BCNV9WQmtabENuZVhmSlRMU18wVnhuMlNTVFZKcmNZMlJXdy1ONVg5Y2RGX0VXM0d1X3FDT01IOUpoMXBOWjM5UzJTUzFEM09Mb2toTDljYjRjVWs5VXhNYnNERjlEYmcyWHFSQU5SQzVSc3luSHNHdjFnSmZMNF91OXEyNklKSm8?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-23T17:05:57.000Z",
+      "category": "incidents",
+      "severity": "accident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
       "airline": null,
-      "region": "Global",
-      "icaoCode": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
       "flightNumber": null,
-      "isBreaking": false,
+      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "runway"
+      "imageSlot": null
     },
     {
       "id": "d2a04bf8fdc71c",
@@ -117,7 +535,7 @@
       "fullBrief": "EVA Air Approves Acquisition Of 16 Boeing 787-9s - Aviation Week. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZVdhX0E4RHZoNHk4M21kalowRVVlT1B4ZjQwWGUzaWwydkJJaGpVR2NEb2tNc2VEWVdLVDFFaWM2TWtYVWNVd0pCdXNXYVpXZjJjYXZJQkN2OWJXU1ptX05uU2pwYlFCOUZjRnhnWDJHQ1U1TzhQRjFZdEhMZ1JOcGU5emZWbGgxc0plN1pNYlB1RGVWTi03QklWMjlZRHBYVng4?oc=5",
       "source": "Aviation Week",
-      "publishedAt": "2026-12-23T16:42:28.000Z",
+      "publishedAt": "2026-12-23T16:42:59.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
@@ -155,72 +573,6 @@
       "imageSlot": null
     },
     {
-      "id": "940e9de5127f53",
-      "title": "Qatar Airways Welcomes Stunning Specially-Liveried Boeing 777F After 14-Hour Delivery Flight",
-      "summary": "The newly delivered 777F livery honors Qatar Airways Cargo's Aerospace product.",
-      "fullBrief": "Qatar Airways Welcomes Stunning Specially-Liveried Boeing 777F After 14-Hour Delivery Flight. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/qatar-airways-special-livery-boeing-777f-delivery-flight/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T15:16:51.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Qatar Airways",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "84ae8633e3df7e",
-      "title": "Can You Rebook Within 21 Days If Qatar Airways Swaps Your Qsuite Flight For A Non-Qsuite Aircraft?",
-      "summary": "The 21-day guarantee protects Qsuite access, although it is more a gesture of goodwill than actual policy.",
-      "fullBrief": "The 21-day guarantee protects Qsuite access, although it is more a gesture of goodwill than actual policy.",
-      "url": "https://simpleflying.com/can-rebook-within-21-days-qatar-airways-swaps-qsuite-flight-non-qsuite-aircraft/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T15:01:19.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Qatar Airways",
-      "region": "Middle East",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "d708127ebb9711",
-      "title": "JFK Terminal 6: Why New York’s Airport Transformation Is About More Than Space - The Aviation Hub",
-      "summary": "JFK Terminal 6: Why New York’s Airport Transformation Is About More Than Space &nbsp;&nbsp; The Aviation Hub",
-      "fullBrief": "JFK Terminal 6: Why New York’s Airport Transformation Is About More Than Space &nbsp;&nbsp; The Aviation Hub",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWkzTWd4ZGo2eThmdDBtMTJZMExEVk1HNlVxaDVzb255OUVINmJvQnowTXdnSWd5M2JnWFBIajljakFUUWNpRW9ZOURMWkFhdHYyT0JORGFfQVBoVEtnLTJJR0ZqMjdIdTQwRS1yaE1kUW04ckVYV1NGU0YxaXBSOE5YYVczSG03T2ZoSmhOaDBMenVmY1VTZ0drcUdvWXBhRnFvM05jS3JhUQ?oc=5",
-      "source": "The Aviation Hub",
-      "publishedAt": "2026-12-23T15:00:00.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "83bb724e0dbe5f",
       "title": "Over 2,000 pounds of potatoes carried on Alaska’s first Boise-Honolulu flight",
       "summary": "Alaska Airlines’ inaugural nonstop flight from Boise Airport (BOI) to Daniel K. Inouye International Airport (HNL) in Honolulu… The post Over 2,000 pounds of potatoes carried on Alaska’s first Boise-Honolulu flight appeared first on AeroTime .",
@@ -234,50 +586,6 @@
         "Regional & Cargo"
       ],
       "airline": "Alaska Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "b11a754bca6c59",
-      "title": "A Look At The Salaries Of US Navy Fighter Jet Pilots In 2026",
-      "summary": "What it pays to strap into a Navy strike fighter.",
-      "fullBrief": "A Look At The Salaries Of US Navy Fighter Jet Pilots In 2026. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/a-look-at-the-salaries-of-us-navy-fighter-jet-pilots-in-2026/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T14:31:46.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "33122de1a2cd4e",
-      "title": "5 Things Pilots Do Differently Once They Cross Into Oceanic Airspace",
-      "summary": "Crossing into oceanic airspace is radically different from flying over land. Here are 5 things that pilots need to do when they cross this boundary.",
-      "fullBrief": "Crossing into oceanic airspace is radically different from flying over land. Here are 5 things that pilots need to do when they cross this boundary.",
-      "url": "https://simpleflying.com/things-pilots-do-differently-once-cross-oceanic-airspace/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T14:11:04.000Z",
-      "category": "regulatory",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
@@ -309,28 +617,6 @@
       "imageSlot": null
     },
     {
-      "id": "9d521a792fb5ff",
-      "title": "Ryanair Launches 35 Nonstop Routes From Top Country In 2027 [List & Map]",
-      "summary": "Most of these routes are brand new.",
-      "fullBrief": "Ryanair Launches 35 Nonstop Routes From Top Country In 2027 [List & Map]. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/ryanair-launches-35-nonstop-routes-from-top-country-2027/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T14:03:49.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Ryanair",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "8a50e799f71cc1",
       "title": "JetBlue Fort Lauderdale: Why South Florida Has Become a Major Network Focus - The Aviation Hub",
       "summary": "JetBlue Fort Lauderdale: Why South Florida Has Become a Major Network Focus &nbsp;&nbsp; The Aviation Hub",
@@ -345,28 +631,6 @@
       ],
       "airline": null,
       "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "628ebaf3d5f99b",
-      "title": "Air Canada Adds 1st-Ever Boeing 787-10 Routes: Here's The Full List",
-      "summary": "Air Canada has many aircraft on order, including the Boeing 787-10. An order for the largest Dreamliner was placed in 2023. Now, 14 airframes are on firm order, with options for another 12. The first example was due to arrive in 2025, which was delayed to 2...",
-      "fullBrief": "Air Canada has many aircraft on order, including the Boeing 787-10. An order for the largest Dreamliner was placed in 2023. Now, 14 airframes are on firm order, with options for another 12. The first example was due to arrive in 2025, which was delayed to 2026, and again to early 2027.",
-      "url": "https://simpleflying.com/video/air-canada-adds-1st-ever-boeing-787-10-routes-here-s-the-full-list/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T13:29:18.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -436,50 +700,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "bcbe20be09897f",
-      "title": "Air India to deploy new Boeing 787-9 aircraft on all Mumbai–New York flights from January 9 - Mathrubhumi English",
-      "summary": "Air India to deploy new Boeing 787-9 aircraft on all Mumbai–New York flights from January 9 &nbsp;&nbsp; Mathrubhumi English",
-      "fullBrief": "Air India to deploy new Boeing 787-9 aircraft on all Mumbai–New York flights from January 9 &nbsp;&nbsp; Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaVR0SENxVmFaeTFZbzVXSjNtMy03TEVNMENRaXdpSTl3M0pmQjlaeTJ6em14b25HdHUyUlBFNk9kbC1wQmhiQmp2YjE0LVJhdEd2dlh0OVdWWV9oUzZqemZHNmwxUTNQMFE5TEZYWWp5Y1lzbVBmSFctUlc2MklxVUFkQWJxQzNUZTBkWlZkYjQzc0h2WGZnUzduNWtQSnpzM09LalRSWUt4TU5TVnJXem8xSU95Z2tuc2pUYk9nVGVVU2U4NEkzZ2ZSWWp4bGx4QXpGLWIzMmRxUdIB3wFBVV95cUxNMzh2TEJoUDRabnc4Wl85cGZXMmJOQ1VLRFZjVXJXSlBidnBnYVNWZVJUWUwtNGI0QjFRWWNOUEl3LXdFcDFnRGloVUxDU0p5dm1KRU5BdlRXYWlIdmgyVjVRcUl3SWswWUh3NUpTbHEzVC1QUmhpUzhCeDdHYXJjeGVSeWFNYllSVnpHT3dDQW1PZk50MTY2blZUSV9Jb3I3SV9mcVRieWptNWkzQmppdWVFR29jTGQzUjNvOG9YcnJ0Y1FWSnYyU0hsaFRGN1JGUlRKTUxlZnBBbDFURWVj?oc=5",
-      "source": "Mathrubhumi English",
-      "publishedAt": "2026-12-23T12:45:53.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": "Air India",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "d8f6ed9c75fb85",
-      "title": "The Aircraft Set To Replace The Iconic Airbus A380",
-      "summary": "The aircraft will be replaced by other highly capable, but smaller, widebodies.",
-      "fullBrief": "The Aircraft Set To Replace The Iconic Airbus A380. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/aircraft-set-replace-the-iconic-airbus-a380/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-23T12:41:26.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A380"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -581,6 +801,28 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOTlMN1Y0bDU1WWxiX2VpakNYSEZJVXdlWS1selN0MENKaWdUNUx5ZW1xdmUtTFMwajVtNVFCLU9MMVcyZTd0YUd5aDA2VWxJZGNfNU5KQURMSzIwbzZqcjhiUUgtZ1NhWE44TkZsS25IWm5IMWVXWTROaHVUNnZpVGt2b2lqbThDdEEyN0hLVWw1V3pCMWpGWVFWMVgwZw?oc=5",
       "source": "Air Data News",
       "publishedAt": "2026-12-23T11:36:10.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "e8b094150fa5c1",
+      "title": "Rolls-Royce Boeing 787 Pilot Explains How To Fly The Dreamliner Like A Pro - Simple Flying",
+      "summary": "Rolls-Royce Boeing 787 Pilot Explains How To Fly The Dreamliner Like A Pro &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "Rolls-Royce Boeing 787 Pilot Explains How To Fly The Dreamliner Like A Pro &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVHNfY3REYTVPNDZWVXEycGQ1ZmVSTWZIS1ZtUEtPQ0pqVlF1SVJVSXJ3VzhCTURsQ3RSaS14ZXhBc3lxM08tRmxXMnZTQ1p5OWkwaUVoV0V0TDNHYy1jaWhEaVhZQjFacDV4NDZjYnppUQ?oc=5",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-23T11:30:57.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
@@ -708,28 +950,6 @@
       "imageSlot": null
     },
     {
-      "id": "56d2a0845b4f1c",
-      "title": "Fatal aviation incident, Swanfels - Queensland Police News",
-      "summary": "Fatal aviation incident, Swanfels &nbsp;&nbsp; Queensland Police News",
-      "fullBrief": "Fatal aviation incident, Swanfels - Queensland Police News. Reported via Global Aviation Safety Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1M2SjNBNklTb01vRkxfTkpSbk1SRjhpLUVtVW84YXpQaWtCaFNjbjB6M1VJdVFBenNXOU1tNjEwMmpzbnJSdEZJQTZEdlcyeVFNVFR4ZFV1R2gyb1VNOWZyVTZzMmpzWVc1WXlHMXQ4N1FYUFpTR2RsYVFUNVZEWTM0WQ?oc=5",
-      "source": "Queensland Police News",
-      "publishedAt": "2026-12-23T08:01:30.000Z",
-      "category": "incidents",
-      "severity": "accident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "0b8f631c08fdae",
       "title": "How Much A Boeing 787 Dreamliner Flight Costs Per Hour For Airlines - Simple Flying",
       "summary": "How Much A Boeing 787 Dreamliner Flight Costs Per Hour For Airlines &nbsp;&nbsp; Simple Flying",
@@ -796,28 +1016,6 @@
       "imageSlot": null
     },
     {
-      "id": "9e75421431ae3f",
-      "title": "Southwest's Global Grab: Air China Becomes Its 13th International Airline Partner - Simple Flying",
-      "summary": "Southwest's Global Grab: Air China Becomes Its 13th International Airline Partner &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Southwest's Global Grab: Air China Becomes Its 13th International Airline Partner &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFk2emdjV204aW5YQTdNUTE4N2RjaEhmWWpyUnZ4TGhUcDdPWlFiVnNTZXZZTWhfbEtFd05Da3ZmeXR0WHZWQl9RSGZKNmxDOGprbUppRURQdUM0M1hoMUYxZXN4MFNXMngxc1VlVHVfdDdiUjY1YU5iejZhSjQ0XzZReHJzOGM?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-22T21:42:13.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Asia-Pacific",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "f9e653d52d18d9",
       "title": "SpaceX makes history with first double catch of Starship and Super Heavy",
       "summary": "SpaceX recovered both stages of an orbital rocket for the first time on December 22, 2026, when the… The post SpaceX makes history with first double catch of Starship and Super Heavy appeared first on AeroTime .",
@@ -840,227 +1038,29 @@
       "imageSlot": null
     },
     {
-      "id": "741578cccf8a3e",
-      "title": "FP-7 ballistic missile hits Russian target in ‘first 100% effective strike’",
-      "summary": "Ukraine’s domestically produced FP-7 ballistic missile struck a Russian military target in what President Volodymyr Zelenskyy described as… The post FP-7 ballistic missile hits Russian target in ‘first 100% effective strike’ appeared first on AeroTime .",
-      "fullBrief": "Ukraine’s domestically produced FP-7 ballistic missile struck a Russian military target in what President Volodymyr Zelenskyy described as… The post FP-7 ballistic missile hits Russian target in ‘first 100% effective strike’ appeared first on AeroTime .",
-      "url": "https://www.aerotime.aero/articles/fp-7-ballistic-missile-hits-russian-target-in-first-100-effective-strike",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-22T16:12:51.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "643a288ba3be76",
-      "title": "Eve Air Mobility completes successful first eVTOL full transition flight",
-      "summary": "Eve Air mobility, the advanced air mobility subsidiary of Brazilian aircraft maker Embraer, announced on December 22, 2026,… The post Eve Air Mobility completes successful first eVTOL full transition flight appeared first on AeroTime .",
-      "fullBrief": "Eve Air mobility, the advanced air mobility subsidiary of Brazilian aircraft maker Embraer, announced on December 22, 2026,… The post Eve Air Mobility completes successful first eVTOL full transition flight appeared first on AeroTime .",
-      "url": "https://www.aerotime.aero/articles/eve-air-mobility-completes-successful-first-evtol-full-transition-flight",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-22T15:01:01.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Embraer E2"
-      ],
-      "airline": null,
-      "region": "Latin America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "cc960ae902dc13",
-      "title": "JAL changes turbulence rules for cabin crew after a flight attendant breaks foot",
-      "summary": "Japan Airlines (JAL) has changed how its cabin crew secure the cabin during turbulence, after a flight attendant… The post JAL changes turbulence rules for cabin crew after a flight attendant breaks foot appeared first on AeroTime .",
-      "fullBrief": "Japan Airlines (JAL) has changed how its cabin crew secure the cabin during turbulence, after a flight attendant… The post JAL changes turbulence rules for cabin crew after a flight attendant breaks foot appeared first on AeroTime .",
-      "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-22T14:31:00.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Japan Airlines",
-      "region": "Asia-Pacific",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "1e8e817e481ee3",
-      "title": "How Qantas Freed Up A Boeing 787-9 For Its 7,720-Mile Nonstop Las Vegas Flights - Simple Flying",
-      "summary": "How Qantas Freed Up A Boeing 787-9 For Its 7,720-Mile Nonstop Las Vegas Flights &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "How Qantas Freed Up A Boeing 787-9 For Its 7,720-Mile Nonstop Las Vegas Flights &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGxsQXpHNExZN3NaZ0JsbW55R3Y2S2J1N2xRNnpqRGF3Tm1SYTFIbExLOHpnaEdTLURYLWFlVFpLeG9HMDVVQzNrWkpEYS1iSHhqVVpQdm1tTHExY2g4SDBuYXBvTGhlT2dkVW5LbzVFb2pfMy1NelVyVlJRMGd2XzlNVQ?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-22T06:00:18.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": "Qantas",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "5013c72cbf2bd9",
-      "title": "Video shows small plane parachuting to safety during emergency landing in Buckingham Township, Bucks County - 6abc Philadelphia",
-      "summary": "Video shows small plane parachuting to safety during emergency landing in Buckingham Township, Bucks County &nbsp;&nbsp; 6abc Philadelphia",
-      "fullBrief": "Video shows small plane parachuting to safety during emergency landing in Buckingham Township, Bucks County &nbsp;&nbsp; 6abc Philadelphia",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5",
-      "source": "6abc Philadelphia",
-      "publishedAt": "2026-12-22T03:44:07.000Z",
+      "id": "622a522ce7a6f0",
+      "title": "Bizarre incident leaves Delta passenger sprayed with deicing fluid in Minneapolis - airlive",
+      "summary": "Bizarre incident leaves Delta passenger sprayed with deicing fluid in Minneapolis &nbsp;&nbsp; airlive",
+      "fullBrief": "Bizarre incident leaves Delta passenger sprayed with deicing fluid in Minneapolis &nbsp;&nbsp; airlive",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkduelY1OVB5YUc4UkU1aUtVSWxQNVZTQl9PUHoyMkFOOWozYmtuaEFSZXM5TzBVbFI1bUFLbVVUeHB0VDdjdnlyOGk0TzFwTkNtLXZRRmJxb1JLWTlMalpWa2JEZEVyYW56dnFMMG4zdTRHT3ZvSlcyN2tYQ0ZNQm1vb2g0QWtpeTFTZEwyLXU1NFdocC1jbGhQZndMSnBPc285X3RvUHcyMndVT1VtTktvdVVwSFpzUDVlZnFn?oc=5",
+      "source": "airlive",
+      "publishedAt": "2026-12-22T11:30:34.000Z",
       "category": "incidents",
       "severity": "incident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": null,
+      "airline": "Delta Air Lines",
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "181a2356853f65",
-      "title": "Small Aircraft Makes Successful Emergency Landing at Loma Vista Elementary Saturday - News Channel 3-12",
-      "summary": "Small Aircraft Makes Successful Emergency Landing at Loma Vista Elementary Saturday &nbsp;&nbsp; News Channel 3-12",
-      "fullBrief": "Small Aircraft Makes Successful Emergency Landing at Loma Vista Elementary Saturday &nbsp;&nbsp; News Channel 3-12",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnBTMnFwWUpTX2lCQ0tMa0xTSDBObks2UzlUWWtVX0x5QlhubmhWTThqSFFSOElXXzZNYVo5RDZ5U196YU1wTTBWbXZXVEVvNkFjYW9hQ29RSWZkNWF6LWxoaXNiNmQ3ZHhrTXIzblR2d290aUZyQVhRZkVEcENhNGo0QmxOaG5oOVY2OW9Oc2N3YmVzTlRfdjJ4ek5mTDhtS1dIc0kzYkh2TUU3QWlObzFMbVpvcUV2cXlHMDFxRGtIY2dTbnRMV2lzSTU?oc=5",
-      "source": "News Channel 3-12",
-      "publishedAt": "2026-12-21T20:25:34.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "b56b01aa6838ca",
-      "title": "The Key Routes Southwest Airlines' New Boeing 737 MAX 7 Will Save What The MAX 8 Has Struggled On - Simple Flying",
-      "summary": "The Key Routes Southwest Airlines' New Boeing 737 MAX 7 Will Save What The MAX 8 Has Struggled On &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "The Key Routes Southwest Airlines' New Boeing 737 MAX 7 Will Save What The MAX 8 Has Struggled On &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS29oOXhIX0hkRDNvbFBUX091aHJRVEJLS3VyNGg0NFJIa01wLUpySnZqckZydm4yWEhqLVJjME5aZ2dRODk1NU93dFFpZ2FmVjhOR1JkZ1RBZ1V3LWdlZ0JpalJkQWk1cGNBdWpoUXZkemhSSHFyNTdwMmVIbXpRLXRiZC0yZzFrWURXT1JtbFNJLTVvc2tqcVZOT3EyUQ?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-21T17:00:18.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": "Southwest Airlines",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "07586dcbb70de9",
-      "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured - ABC News - Breaking News, Latest News and Videos",
-      "summary": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-21T13:00:51.000Z",
-      "category": "incidents",
-      "severity": "accident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "d8924cac484107",
-      "title": "Suspect in FlyDubai incident was previously identified as security risk: Officials - ABC News - Breaking News, Latest News and Videos",
-      "summary": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1N5TlRFVUo5b3RqUm1BZGJfRU5wdHUzaGRNZkRDc0xLZ2tfNnhfeTZjZ01lZXFQVVVXSGFSYVB4OFFzZGV0MWU2U2dJUFpOTl8zc3FKTEVlaXNEYUNLV19NcHFROHh6S1NmVkJQV1QwZzdYTmdrQlR4bkowMm1sMU1uOE1ZNUtvd09lMmpGY2VZaF90dlVvaS1QMXpBMUlWbUhMR3dqQ29ZUi1GQU5QckprRdIBuAFBVV95cUxOSWNIMGs5NjZWNVFfbWdmVVZOQ2lrRHg5dzlLcVFxOHRST3NDY2FkNFAzZ19VVFEtbHhTLTROTHkwNjBUajZlbnpWSjcyZUJPR2x6NmpIUFRpeXhxMnI0VVdnS2Fvd1BHb1lqdndkb2w4cnBrQjdINnhTSy1UWXRLN1R3ejRCdXlfTjRjVGZNaExMdE9MZG95dVBIY2pKbnByVVFBclhnUGpzZEoyaXVwT1NkZEhtRUJy?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-21T10:23:19.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "3a37be80e4dd90",
-      "title": "Unruly passenger arrested after being restrained with duct tape during flight - ABC News - Breaking News, Latest News and Videos",
-      "summary": "Unruly passenger arrested after being restrained with duct tape during flight &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "Unruly passenger arrested after being restrained with duct tape during flight &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHh3dkd3SGUxNzZmclRxckppd3FvdEZvU2dnZ25LZWhFUjU4Sjctd3gxN1VOeWNnT2x3cXBMVW4ybUtnaVdUVEJ3azV3ZWdYRXphNzV4UG5qZkFYc0tiNWFOOXVXSzFxNThGZlBEaTJ4aThpRDZtZFozQlgtYlhHNHU1d1Jabk0zdXAzSDExcmRpUXlJbUFGbmY3bHRnZ08xejNV0gGoAUFVX3lxTE5mM09Va25KODRwS2JaamlPTFZwbk1zVGdHN24ySjlUaFpXUHFjbkFzdWlZd1E3LU9SVXFVU2hsa2l6X1pIeHp6SGRtNU1oUjIxWnBrMmJlSEZsc0lBemRyUjZSMVIyUVRHT25SWUhsY0NiOGQwSUxSeDFJN2pwYmpoM0JObHN3eFlSZnJ1UXRYQmFudXhFR0d3eEw3cFRXdFJjNW51bUFrQQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-21T10:12:56.000Z",
-      "category": "incidents",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-23T18:19:48.137Z",
+  "lastUpdated": "2026-12-24T03:53:38.851Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1092,21 +1092,19 @@
   "stats": {
     "total": 48,
     "incidents": 10,
-    "breaking": 8,
+    "breaking": 9,
     "byAircraft": {
-      "Regional & Cargo": 36,
-      "Boeing 787": 8,
+      "Boeing 787": 12,
+      "Regional & Cargo": 34,
+      "Boeing 777X": 2,
       "Airbus A350": 2,
-      "Airbus A380": 1,
-      "Boeing 777X": 1,
-      "Boeing 737 MAX": 2,
-      "Embraer E2": 1
+      "Boeing 737 MAX": 1
     },
     "byCategory": {
-      "industry": 13,
       "fleet": 24,
-      "regulatory": 1,
-      "incidents": 10
+      "industry": 13,
+      "incidents": 10,
+      "regulatory": 1
     }
   }
 }
