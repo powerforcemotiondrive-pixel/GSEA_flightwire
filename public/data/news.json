@@ -1,20 +1,20 @@
 {
   "articles": [
     {
-      "id": "9c7e62ee1a77ea",
-      "title": "Air Force One Can Refuel In Midair But The VC-25B Will Not",
-      "summary": "Why the next-gen AF1 is cutting a core capability to save cash.",
-      "fullBrief": "Air Force One Can Refuel In Midair But The VC-25B Will Not. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/air-force-one-refuel-midair-vc-25b-will-not/",
+      "id": "207303c31b1a44",
+      "title": "\"You're Last\": Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami",
+      "summary": "The crew was on the wrong frequency when Miami Tower canceled clearance for departure.",
+      "fullBrief": "The crew was on the wrong frequency when Miami Tower canceled clearance for departure.",
+      "url": "https://simpleflying.com/air-france-boeing-777-loses-takeoff-clearance-miami-missed-atc-calls/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-26T17:01:18.000Z",
+      "publishedAt": "2026-12-27T02:45:07.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Boeing 777X"
       ],
-      "airline": null,
-      "region": "Global",
+      "airline": "Air France-KLM",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -23,20 +23,20 @@
       "imageSlot": "hero"
     },
     {
-      "id": "29442452fdbccb",
-      "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
-      "summary": "Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.",
-      "fullBrief": "Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.",
-      "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
+      "id": "26041b66264257",
+      "title": "The Aircraft Set To Replace The Iconic Boeing 767",
+      "summary": "The Boeing 767 has had a long career of 43 years, but someday soon it will be retired. Will the Airbus A330 make a good replacement for airlines?",
+      "fullBrief": "The Boeing 767 has had a long career of 43 years, but someday soon it will be retired. Will the Airbus A330 make a good replacement for airlines?",
+      "url": "https://simpleflying.com/the-aircraft-set-to-replace-the-iconic-boeing-767/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-26T17:01:18.000Z",
+      "publishedAt": "2026-12-27T02:31:17.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": "American Airlines",
-      "region": "Asia-Pacific",
+      "airline": null,
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -45,13 +45,13 @@
       "imageSlot": "cockpit"
     },
     {
-      "id": "f48a854f9d08d9",
-      "title": "Allegiant Air Adds Only 1 \"New\" City For 2027: Here's The Catch For Flyers",
-      "summary": "The routes in question will run seasonally in the summer.",
-      "fullBrief": "Allegiant Air Adds Only 1 \"New\" City For 2027: Here's The Catch For Flyers. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/allegiant-air-new-city-2027/",
+      "id": "afc34496bc3ed2",
+      "title": "Nearly Half Of F-22 Maintenance Time Goes On Stealth Coatings & Langley Is Adding A Low-Observable Repair Facility",
+      "summary": "Time has somewhat caught up to the US Air Force’s maiden stealth fighter.",
+      "fullBrief": "Nearly Half Of F-22 Maintenance Time Goes On Stealth Coatings & Langley Is Adding A Low-Observable Repair Facility. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/nearly-half-f-22-maintenance-time-stealth-coatings-langley-adding-low-observable-repair-facility/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-26T17:01:18.000Z",
+      "publishedAt": "2026-12-27T02:00:17.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -67,14 +67,14 @@
       "imageSlot": "hangar"
     },
     {
-      "id": "2b9eb5238e2ef7",
-      "title": "The 7 Largest Canadian Air Bases By Land Area",
-      "summary": "Air power of the Great North.",
-      "fullBrief": "The 7 Largest Canadian Air Bases By Land Area. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/largest-canadian-air-bases-by-land-area/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-26T16:31:19.000Z",
-      "category": "industry",
+      "id": "cc51096ffdd147",
+      "title": "Passenger will be charged by police after making ‘concerning comments’ on Air NZ plane, causing flights delays - NZ Herald",
+      "summary": "Passenger will be charged by police after making ‘concerning comments’ on Air NZ plane, causing flights delays &nbsp;&nbsp; NZ Herald",
+      "fullBrief": "Passenger will be charged by police after making ‘concerning comments’ on Air NZ plane, causing flights delays &nbsp;&nbsp; NZ Herald",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEl3M1VRbENDcWgwTDdiWjZNQTBtZzBSQnh1RmF3Q1RqZUNBU3VLMnZvaW9wOERTaXVDQnJkRktQamFOaVJsOVNpSU9CZFBlU0JaVjlnWERqTGVBMkdic2JRTlpEWFdRd1c3bHdmUVV6Z1VhMnN6b3ZUMmhIVU5RX1h1a09MeEV0Ty1yZUZSNklyZmJFek1ZWXJUQUQxeWhId1FzT0FoeF9KU2NiRzJzT1pScWZiWTk3dW1DRFQ3a3IyRktGaklDckNlMFZUS3ZuWVI4?oc=5",
+      "source": "NZ Herald",
+      "publishedAt": "2026-12-27T01:23:57.000Z",
+      "category": "incidents",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
@@ -89,13 +89,13 @@
       "imageSlot": "runway"
     },
     {
-      "id": "41c3052bbc5cd0",
-      "title": "The F-15 Eagle Has Over 100 Aerial Victories & Has Never Lost A Dogfight",
-      "summary": "The claim the F-15 has never lost a dogfight is now debated after Operation Epic Fury, although it can still claim the accolade with qualifications.",
-      "fullBrief": "The claim the F-15 has never lost a dogfight is now debated after Operation Epic Fury, although it can still claim the accolade with qualifications.",
-      "url": "https://simpleflying.com/f-15-eagle-over-100-aerial-victories-never-lost-dogfight/",
+      "id": "4976b47d2da4c4",
+      "title": "Could Hackers Really Take Control Of A Commercial Flight? What The Cockpit Systems Actually Connect To",
+      "summary": "Jets split flight controls from cabin networks, and no one has publicly taken over an airliner, but GPS spoofing is now a growing real-world risk.",
+      "fullBrief": "Jets split flight controls from cabin networks, and no one has publicly taken over an airliner, but GPS spoofing is now a growing real-world risk.",
+      "url": "https://simpleflying.com/could-hackers-take-control-commercial-flight/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-26T16:00:18.000Z",
+      "publishedAt": "2026-12-27T01:00:17.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -103,6 +103,182 @@
       ],
       "airline": null,
       "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "7c2bff84524009",
+      "title": "How Much Southwest Airlines' New 34-36-Inch Assigned Seats Cost On A Typical Flight",
+      "summary": "Its new Extra Legroom seats can cost $100 extra per segment, or they can be complimentary depending on status, fare, and flight.",
+      "fullBrief": "Its new Extra Legroom seats can cost $100 extra per segment, or they can be complimentary depending on status, fare, and flight.",
+      "url": "https://simpleflying.com/how-much-southwest-airlines-new-34-36-inch-assigned-seats-costs-typical-flight/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-26T23:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Southwest Airlines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "f1082d58646cf1",
+      "title": "Goodbye Boeing 747 & 767: Paris Charles de Gaulle To Ban Its Noisiest Jets Completely In 6 Years",
+      "summary": "Some older 747s and 767s could be shut out by 2033, with cargo airlines likely to feel the biggest impact.",
+      "fullBrief": "Some older 747s and 767s could be shut out by 2033, with cargo airlines likely to feel the biggest impact.",
+      "url": "https://simpleflying.com/paris-charles-de-gaulle-ban-noisiest-jets-completely-6-years/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-26T22:53:08.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "8af7f4864f81c1",
+      "title": "Delta Air Lines’ Sole Detroit Hub Caterer Facing FDA Warning Over Recurring Listeria Since 2024",
+      "summary": "The airline began a 10-year contract with the inflight meal company in 2021.",
+      "fullBrief": "Delta Air Lines’ Sole Detroit Hub Caterer Facing FDA Warning Over Recurring Listeria Since 2024. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/delta-air-lines-sole-detroit-hub-caterer-facing-fda-warning-recurring-listeria-2024/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-26T21:38:12.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Delta Air Lines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "b32d9aa1a50e33",
+      "title": "How Much Boeing Has Lost Building The 2 VC-25B Air Force One Jets",
+      "summary": "Boeing has lost over $3 billion on its $3.9 billion Air Force One contract. Why are the two VC-25B presidential jets years late and still unfinished?",
+      "fullBrief": "Boeing has lost over $3 billion on its $3.9 billion Air Force One contract. Why are the two VC-25B presidential jets years late and still unfinished?",
+      "url": "https://simpleflying.com/how-much-boeing-lost-building-2-vc-25b-air-force-one-jets/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-26T21:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "106f129187a3d7",
+      "title": "Security incident halts Auckland Airport arrivals for two hours as flights divert to Wellington and Ohakea - airlive",
+      "summary": "Security incident halts Auckland Airport arrivals for two hours as flights divert to Wellington and Ohakea &nbsp;&nbsp; airlive",
+      "fullBrief": "Security incident halts Auckland Airport arrivals for two hours as flights divert to Wellington and Ohakea &nbsp;&nbsp; airlive",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMzlEVmZDMVZvc1RDblc2aThVZmlOUzl2T093R3dQbWtlVGhNWjBGbmtrV1BYYUd1Wlk4cWxBbWlHd2J5STN5clE3bFFRUE1EZnVjVVZfM3ZnbmNPN3VTaHlZbFpSdW1JRVMya0ZlbFo1ckY1aDU0SDhhNmF6SmwybDBZN1dGd1dLNGxLLU1UVGF0SW1pMjVUMXRWVnhyak8waFkycGp6dXZJTkdVOVJlbjZ2X3BzSWg3UnlyYlBYRlVTSGw4eW5HMjVHc0tub2VOOTJ5X2doOHFQVFMtMXM4bA?oc=5",
+      "source": "airlive",
+      "publishedAt": "2026-12-26T20:21:29.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "7bc0622570d74d",
+      "title": "Auckland Airport Security Incident: Flights Diverted and What Travellers Should Expect - Around Prague",
+      "summary": "Auckland Airport Security Incident: Flights Diverted and What Travellers Should Expect &nbsp;&nbsp; Around Prague",
+      "fullBrief": "Auckland Airport Security Incident: Flights Diverted and What Travellers Should Expect &nbsp;&nbsp; Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3VKUk5UcmZmdHNDRjc5NGFOanRybkQ4bDROSGdGTTZtamxsQm1SMjZKVm9PYndhcnpPUGJSNnVGdzMydnE1dm4zdVBBWUpaa2pnWURHVThQeG1rUC1yZ2tYZkUzZmpTR25iQ1UxcElpclhOZ2Z3ZmFVNzF3UmtMUXlVMHR0QURaWDJlT1pTV1ZXaUhxNDFjYmNYRkUtZ01JM3JVcVh2MTlod0FYai05bFBBVEdtZGM?oc=5",
+      "source": "Around Prague",
+      "publishedAt": "2026-12-26T20:17:32.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "600698e076f4e3",
+      "title": "Do Ultra-Low-Cost Carriers Actually Make More Money Cramming Nearly 50 More Seats On Planes?",
+      "summary": "Why do low-cost carriers put so many seats inside their aircraft, and does it actually work?",
+      "fullBrief": "Why do low-cost carriers put so many seats inside their aircraft, and does it actually work?",
+      "url": "https://simpleflying.com/ultra-low-cost-carriers-actually-make-more-money-cramming-50-more-seats-planes/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-26T19:00:17.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "a44628c7d4e84f",
+      "title": "United Airlines Passengers Stuck For 8 Hours After Extra Fuel Made Boeing 777 Too Heavy To Taxi",
+      "summary": "The return leg was also affected, with its scheduled Hong Kong departure pushed from late evening to the next morning.",
+      "fullBrief": "The return leg was also affected, with its scheduled Hong Kong departure pushed from late evening to the next morning.",
+      "url": "https://simpleflying.com/united-airlines-passengers-stuck-8-hours-extra-fuel-boeing-777-too-heavy-taxi/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-26T18:53:26.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 777X"
+      ],
+      "airline": "United Airlines",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -133,73 +309,6 @@
       "imageSlot": null
     },
     {
-      "id": "9655fd9eee3810",
-      "title": "What Flight Attendants First Notice About Passengers Flying In A Business Class Seat They Didn't Pay For",
-      "summary": "Flight attendants can often spot a non-rev by the meal order first. Boarding, cabin eligibility, and how the passenger behaves once seated also help.",
-      "fullBrief": "Flight attendants can often spot a non-rev by the meal order first. Boarding, cabin eligibility, and how the passenger behaves once seated also help.",
-      "url": "https://simpleflying.com/flight-attendants-first-notice-passengers-flying-business-class-seat-didnt-pay-for/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-26T15:00:18.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "14c93cea25f018",
-      "title": "Qantas Airbus A380 Retirement: 2027 Could Be The Last Chance To Fly These Routes",
-      "summary": "By the end of 2027, new A350-1000ULRs will start taking over A380 routes, with the superjumbo starting to retire down under soon after.",
-      "fullBrief": "By the end of 2027, new A350-1000ULRs will start taking over A380 routes, with the superjumbo starting to retire down under soon after.",
-      "url": "https://simpleflying.com/qantas-a380-retirement-2027-last-chance-routes/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-26T14:00:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350",
-        "Airbus A380"
-      ],
-      "airline": "Qantas",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "4c7065d661b98a",
-      "title": "Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails",
-      "summary": "Emirates, the largest customer for the Boeing 777X, has removed the long-delayed widebody from its 2027 plans after GE Aerospace's first attempt to fix a durability problem with the jet's GE9X engines failed tests. The Dubai-based airline had previously exp...",
-      "fullBrief": "Emirates, the largest customer for the Boeing 777X, has removed the long-delayed widebody from its 2027 plans after GE Aerospace's first attempt to fix a durability problem with the jet's GE9X engines failed tests. The Dubai-based airline had previously expected to receive between three and five 777-9s towards the end of next year, but now believes none will arrive in 2027.",
-      "url": "https://simpleflying.com/video/emirates-now-expects-zero-boeing-777x-deliveries-in-2027-after-ge-s-engine-fix-fails/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-26T13:32:18.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 777X"
-      ],
-      "airline": "Emirates",
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "f8e902c64e6173",
       "title": "Wizz Air flight from Tenerife makes emergency landing after Mayday alert - Canarian Weekly",
       "summary": "Wizz Air flight from Tenerife makes emergency landing after Mayday alert &nbsp;&nbsp; Canarian Weekly",
@@ -222,41 +331,19 @@
       "imageSlot": null
     },
     {
-      "id": "169f63bc690221",
-      "title": "British Airways' 8 New International Routes For 2027: Fjords, Safari & Beach Escapes",
-      "summary": "Some are entirely new additions to its network, while others are returning routes.",
-      "fullBrief": "Some are entirely new additions to its network, while others are returning routes.",
-      "url": "https://simpleflying.com/british-airways-8-new-international-routes-for-2027/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-26T13:00:18.000Z",
-      "category": "industry",
+      "id": "495c215021e8f1",
+      "title": "Air India introduces Boeing 787-9 aircraft on Mumbai-New York flights - Travel Radar",
+      "summary": "Air India introduces Boeing 787-9 aircraft on Mumbai-New York flights &nbsp;&nbsp; Travel Radar",
+      "fullBrief": "Air India introduces Boeing 787-9 aircraft on Mumbai-New York flights &nbsp;&nbsp; Travel Radar",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVpwb0xPY1pTRUxlUHhCTTBIQ2ZscHdjVDhlNm1UR2VUWG5kOWNyYXZsN0x4enU2N1pHbGhwSzB3WWUtakdHdXcwRmY1VVd0Y2VrbDZ2RDBHdnR4QmlkN3ZlUmxUdDV2Z3VsQUNPbi14Q1RPdXpMOTNCN2pjUDgweUdudTJRSHJvZFdtOXk1ZC1pU3U1UlZGYkJhQQ?oc=5",
+      "source": "Travel Radar",
+      "publishedAt": "2026-12-26T12:40:25.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Boeing 787"
       ],
-      "airline": "British Airways",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "7033f2b726c162",
-      "title": "How Many Boeing 747s Are Still In Active Military Service?",
-      "summary": "The short list of air forces still flying military-grade jumbo jets.",
-      "fullBrief": "How Many Boeing 747s Are Still In Active Military Service?. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/how-many-boeing-747s-still-in-military-service/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-26T13:00:18.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
+      "airline": "Air India",
       "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
@@ -305,28 +392,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "1a41ba8c296a94",
-      "title": "Pelita Air flight makes emergency landing after smoke fills cabin - The Star",
-      "summary": "Pelita Air flight makes emergency landing after smoke fills cabin &nbsp;&nbsp; The Star",
-      "fullBrief": "Pelita Air flight makes emergency landing after smoke fills cabin &nbsp;&nbsp; The Star",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnJUVFJIV3NlZkNXeGZRaldBcGI3M0ozZTFxZklUelZuQktEekRkNWVNWGhERy0wWmtuTENwbXVQVXlsUjEzYl9RQk9XdUx2RTFRVmQ4NzMxdDRhTExxaVdJMmhqUC1xRl9NU1BLaGNTRDNTS25vc25hOEZUN21KTlRNVzliMnl6Wi1fUHU0LS04SUttOGs0anlwMEsyckI4aHJ3ei04ell6bVFZQWhIYzIxVGgyVjB0bHBfY1dld2FSa0FRcDVB?oc=5",
-      "source": "The Star",
-      "publishedAt": "2026-12-26T08:29:00.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -398,28 +463,6 @@
       "imageSlot": null
     },
     {
-      "id": "6b92bb24185d52",
-      "title": "Aircalin takes delivery of its first Airbus A350-900 - avioradar.net",
-      "summary": "Aircalin takes delivery of its first Airbus A350-900 &nbsp;&nbsp; avioradar.net",
-      "fullBrief": "Aircalin takes delivery of its first Airbus A350-900 - avioradar.net. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnFvemNLNlZGclZaWndZdkNoMVRUS19XbEp6NWd5ZXU3NzNFaDhIRnJuVE5ndm1nQ2lUUU1yMmlVRzc2NUlPVzlqNjVDaUo0TWxydUxUUGxLbXM3QTZZVWFWZGU1bFdqZHZNQ1p3all0d3pHdEo3RDBnMmNCX0VFZmlBcmc?oc=5",
-      "source": "avioradar.net",
-      "publishedAt": "2026-12-26T00:22:14.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "3e9bc65517bf11",
       "title": "Every Airbus A350-900 Has A Problem - Dj's Aviation",
       "summary": "Every Airbus A350-900 Has A Problem &nbsp;&nbsp; Dj's Aviation",
@@ -434,50 +477,6 @@
       ],
       "airline": null,
       "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "2fb8e98327c3e6",
-      "title": "Biman flight makes emergency landing in Dhaka after engine glitch - The Business Standard",
-      "summary": "Biman flight makes emergency landing in Dhaka after engine glitch &nbsp;&nbsp; The Business Standard",
-      "fullBrief": "Biman flight makes emergency landing in Dhaka after engine glitch &nbsp;&nbsp; The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFVCSDgzWDVZYmxOWncyVmgtdnhnOVExYUtKT3hXdmpWbnd4UjJZOVQ3RjVaUWZmNzFEVW05ZUhhMWNfZ2NpS0V6UHhFRDJuYXJyZjZJdHBNYjNLWTdVWGI3WVV0VVB3Z0FWUkpiZENESVVmR3dlcTU0alFpX05IX0Q0eHVqYmszUF9tWlZwNi1zbTB0LUZVSlYtVW5wTjY4VlBleHNVY1RLYVVUc3hDMQ?oc=5",
-      "source": "The Business Standard",
-      "publishedAt": "2026-12-25T20:15:35.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "39bdffbf307763",
-      "title": "Air New Zealand Brings Boeing 787 To 15-Hour Nonstop Route In 2027: Here's The Catch - Simple Flying",
-      "summary": "Air New Zealand Brings Boeing 787 To 15-Hour Nonstop Route In 2027: Here's The Catch &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Air New Zealand Brings Boeing 787 To 15-Hour Nonstop Route In 2027: Here's The Catch &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTl0LXdlOWR2UlFVa3dUbV8yMkhqaktYMzI1bDBCWURjNWM5MXJpTFZLa2FMWFlLQWhtWnIyYzV1bnZ0NG1TaVlOd1pGdWFYM1U0aXZXR0VYYUZOT2hueDJKMGpBcXlZUnI4di0ydkFwWjVZcWV6a2JKMlVLR05fV1BCZC0yZThFM3c?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-25T20:10:17.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -530,6 +529,28 @@
       "imageSlot": null
     },
     {
+      "id": "07586dcbb70de9",
+      "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured - ABC News - Breaking News, Latest News and Videos",
+      "summary": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-25T00:02:46.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "45c52092650752",
       "title": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines - Simple Flying",
       "summary": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines &nbsp;&nbsp; Simple Flying",
@@ -544,6 +565,28 @@
       ],
       "airline": null,
       "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "257abc4db7ade2",
+      "title": "Qatar Airways to boost its Hong Kong frequency to 21 weekly flights - Economy Class & Beyond -",
+      "summary": "Qatar Airways to boost its Hong Kong frequency to 21 weekly flights &nbsp;&nbsp; Economy Class & Beyond -",
+      "fullBrief": "Qatar Airways to boost its Hong Kong frequency to 21 weekly flights &nbsp;&nbsp; Economy Class & Beyond -",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmlDNFF0R1VMdXgzbGw1ZzltSDkxSVNpNHgtTWpkUTl3bk5ZazZGa1k2MkpxVlNwRWVnOGFEYlc4U3RaWTd4YnVMUTVKeldMQmhoS1hjLVM5THUyeEswOEJuSTR6TmxoT05LcUw2RWpPWnhYM01ZdkVpZEw4REYyRFlEX1NZR19YN29Fb3c3WHVzLW9RTkphaEdtNTZONmY5TmF1Wld6SVUwUVplc1pvNFRGOVQ3U1BLdEtHNTRTZHBjSDhm?oc=5",
+      "source": "Economy Class & Beyond -",
+      "publishedAt": "2026-12-24T21:44:32.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Qatar Airways",
+      "region": "Asia-Pacific",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -613,6 +656,28 @@
       "icaoCode": "KJFK",
       "flightNumber": null,
       "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "56aed87092af1f",
+      "title": "Delta Air Lines Flight Slides Off Taxiway at MSP Airport on Christmas Eve - Limitless Media News",
+      "summary": "Delta Air Lines Flight Slides Off Taxiway at MSP Airport on Christmas Eve &nbsp;&nbsp; Limitless Media News",
+      "fullBrief": "Delta Air Lines Flight Slides Off Taxiway at MSP Airport on Christmas Eve &nbsp;&nbsp; Limitless Media News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFFVQWRNWFdkQ3ViLVVMbkdzWFNaZmNHSzFtSGxhbkFDWC1tOHNWUTRsdHdSUWtZbEl0WVFqcnFCbW50ZDRKcDBPYW1qOFJWdTFxSGpGcVh3akI5ajZjWG9VdDhyM21OSllENVZtcmlHVXRJNEhvSTJPYkxaYm1EcVJMRkVBQlhvLUR1MGJmUGM4Q21fT29RUW9R?oc=5",
+      "source": "Limitless Media News",
+      "publishedAt": "2026-12-24T17:52:33.000Z",
+      "category": "incidents",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Delta Air Lines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -838,28 +903,6 @@
       "imageSlot": null
     },
     {
-      "id": "d741ef035df753",
-      "title": "EVA Air Approves Acquisition Of 16 Boeing 787-9s - Aviation Week",
-      "summary": "EVA Air Approves Acquisition Of 16 Boeing 787-9s &nbsp;&nbsp; Aviation Week",
-      "fullBrief": "EVA Air Approves Acquisition Of 16 Boeing 787-9s - Aviation Week. Reported via Commercial Fleet & Orders Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZVdhX0E4RHZoNHk4M21kalowRVVlT1B4ZjQwWGUzaWwydkJJaGpVR2NEb2tNc2VEWVdLVDFFaWM2TWtYVWNVd0pCdXNXYVpXZjJjYXZJQkN2OWJXU1ptX05uU2pwYlFCOUZjRnhnWDJHQ1U1TzhQRjFZdEhMZ1JOcGU5emZWbGgxc0plN1pNYlB1RGVWTi03QklWMjlZRHBYVng4?oc=5",
-      "source": "Aviation Week",
-      "publishedAt": "2026-12-23T16:42:59.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "83bb724e0dbe5f",
       "title": "Over 2,000 pounds of potatoes carried on Alaska’s first Boise-Honolulu flight",
       "summary": "Alaska Airlines’ inaugural nonstop flight from Boise Airport (BOI) to Daniel K. Inouye International Airport (HNL) in Honolulu… The post Over 2,000 pounds of potatoes carried on Alaska’s first Boise-Honolulu flight appeared first on AeroTime .",
@@ -873,28 +916,6 @@
         "Regional & Cargo"
       ],
       "airline": "Alaska Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "8a50e799f71cc1",
-      "title": "JetBlue Fort Lauderdale: Why South Florida Has Become a Major Network Focus - The Aviation Hub",
-      "summary": "JetBlue Fort Lauderdale: Why South Florida Has Become a Major Network Focus &nbsp;&nbsp; The Aviation Hub",
-      "fullBrief": "JetBlue Fort Lauderdale: Why South Florida Has Become a Major Network Focus &nbsp;&nbsp; The Aviation Hub",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2R2dm51eWlQTlBHTTh1TVk1R2dLZXF4eDJ1czl6ckpZeGtDd1RHZzNDUWZTQmFJY3pDUFAzOGpMNlVjSl9qd2hKVlk5ZnJlaHQ2Ymg0Wmo2RkVrdU9QM1oyeHlvVVViRVJzb05Pak9Da1lqYTMweWtFbU5nbjJCLXh4VWVnbWdSSnQ2VnBmREFqQ0xweEQ3VDZiQ21PaWVUWk4ybTE1RQ?oc=5",
-      "source": "The Aviation Hub",
-      "publishedAt": "2026-12-23T14:00:00.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
@@ -1035,31 +1056,9 @@
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
-    },
-    {
-      "id": "f6b0db62b8fcda",
-      "title": "NTSB chair urges Congress to approve aviation safety bill before adjourning - Reuters",
-      "summary": "NTSB chair urges Congress to approve aviation safety bill before adjourning &nbsp;&nbsp; Reuters",
-      "fullBrief": "NTSB chair urges Congress to approve aviation safety bill before adjourning &nbsp;&nbsp; Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYTNHTTF3VW5IWkFQXzVFajlNU3lJQXpNUnByTjhyQWJYNm5pVzloQVNHd1E2Z1JibmtuaGVKenZ3OUdDM0tlUUZiaWN6MWtFWUxxZUFEMHRNMFZDTFByR2U1UTdzVHdKSXRZdmFyc2ZQbWdadTc4cFhQM0tEbEh5c2hrc0J6M2dBNnMwNnI3MXgzNlZFQjZRWlR2b29NYkVCMEZEb3plYl8xWG51M244VTVOaG4tRm1u?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-26T17:02:25.097Z",
+  "lastUpdated": "2026-12-27T03:05:43.210Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1090,20 +1089,19 @@
   ],
   "stats": {
     "total": 48,
-    "incidents": 10,
+    "incidents": 12,
     "breaking": 8,
     "byAircraft": {
-      "Regional & Cargo": 32,
-      "Airbus A350": 6,
-      "Airbus A380": 1,
-      "Boeing 777X": 2,
-      "Boeing 737 MAX": 1,
-      "Boeing 787": 8
+      "Boeing 777X": 3,
+      "Regional & Cargo": 34,
+      "Boeing 787": 7,
+      "Airbus A350": 4,
+      "Boeing 737 MAX": 1
     },
     "byCategory": {
       "industry": 12,
-      "incidents": 10,
-      "fleet": 25,
+      "incidents": 12,
+      "fleet": 23,
       "regulatory": 1
     }
   }
