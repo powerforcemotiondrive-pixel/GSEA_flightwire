@@ -1,19 +1,19 @@
 {
   "articles": [
     {
-      "id": "1bf6629af560d6",
-      "title": "Delta Air Lines Cuts 10 Routes From Major Hub For 2027: 2 Still Flying Early Next Year",
-      "summary": "Seven are domestic and three are international. Find them here!",
-      "fullBrief": "Delta Air Lines Cuts 10 Routes From Major Hub For 2027: 2 Still Flying Early Next Year. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/delta-air-lines-cuts-10-routes-from-major-hub-for-2027-2-still-flying-early-next-year/",
+      "id": "db4590f5cc6c6e",
+      "title": "Which Airlines Provide Amenity Kits In Economy Class?",
+      "summary": "Surprisingly, some airlines offer amenity kits in regular economy.",
+      "fullBrief": "Which Airlines Provide Amenity Kits In Economy Class?. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-30T18:05:21.000Z",
+      "publishedAt": "2026-12-31T02:30:21.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": "Delta Air Lines",
+      "airline": null,
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
@@ -23,42 +23,42 @@
       "imageSlot": "hero"
     },
     {
-      "id": "ad2368fe0ef61f",
-      "title": "LIVE: Flight 5342 families, NTSB Chair joining Sen. Jerry Moran, Rep. Ron Estes in Wichita to recognize ROTOR Act passage - KWCH",
-      "summary": "LIVE: Flight 5342 families, NTSB Chair joining Sen. Jerry Moran, Rep. Ron Estes in Wichita to recognize ROTOR Act passage &nbsp;&nbsp; KWCH",
-      "fullBrief": "LIVE: Flight 5342 families, NTSB Chair joining Sen. Jerry Moran, Rep. Ron Estes in Wichita to recognize ROTOR Act passage &nbsp;&nbsp; KWCH",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdTREejRYVU5KTDB3OEZZWmxIT3pWX1lYeHBEY29wUkVRZWY2Z29Rb2otdnVEcG5pTFdQRkxjX2g2MHJJRUhudld4a1VaUXFDSVFDSnNaZFEzWE9HcEU0TFZXYjF2MFhCcldheFFaZFlyZ3psWGxITkZEOWROZmVicU02ZkFJLWtOMmVoN1ZYaV9Eb29KNDgxekZZTmV6YmJkUkNWYWhOVG9ncnUxMm9rWVhfd1k0bzFiRUhHOFY4emFqRWxMV0stY0dPcnBOb2NLMDFRRC1YWjNYQms?oc=5",
-      "source": "KWCH",
-      "publishedAt": "2026-12-30T17:15:00.000Z",
-      "category": "incidents",
-      "severity": "incident",
+      "id": "48e4d7dd491c50",
+      "title": "United Airlines Is Pioneering The Starlink Game Even Though It Wasn't The 1st US Carrier To Introduce It",
+      "summary": "United Airlines has turned high-speed inflight connectivity into a competitive weapon that could give it an advantage for years.",
+      "fullBrief": "United Airlines has turned high-speed inflight connectivity into a competitive weapon that could give it an advantage for years.",
+      "url": "https://simpleflying.com/united-airlines-pioneering-starlink-game-even-though-1st-us-carrier-introduce/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-31T01:00:20.000Z",
+      "category": "industry",
+      "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "LIVE",
+      "airline": "United Airlines",
+      "region": "Global",
+      "icaoCode": null,
       "flightNumber": null,
-      "isBreaking": true,
+      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": "cockpit"
     },
     {
-      "id": "373ce92e654bf1",
-      "title": "Uzbekistan Airways receives Central Asia's first Airbus A350-900 - UzDaily.uz",
-      "summary": "Uzbekistan Airways receives Central Asia's first Airbus A350-900 &nbsp;&nbsp; UzDaily.uz",
-      "fullBrief": "Uzbekistan Airways receives Central Asia's first Airbus A350-900 &nbsp;&nbsp; UzDaily.uz",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRnZiYVhYUUZTRFhTM0dxNHR1cWl0d0lzbl9jZ24talBCTnpKLUtlclhuQlZSUWt0S1JsV0NFM0RURzFNMEx3YXNyUlp4dVZRX19WZ29sMGR4V0ZCbF9JMTA5WG9qWnJNZ0pTRG5Nc1Rzck00TUJDZGJMQUJHbjJnOXZqMFAzbklqSG54em4yaVJ4ZUtF?oc=5",
-      "source": "UzDaily.uz",
-      "publishedAt": "2026-12-30T17:15:00.000Z",
-      "category": "fleet",
+      "id": "50652ff80bc916",
+      "title": "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport",
+      "summary": "For how long will Denver stay Southwest Airlines' busiest airport?",
+      "fullBrief": "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-31T00:00:20.000Z",
+      "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Airbus A350"
+        "Regional & Cargo"
       ],
-      "airline": null,
-      "region": "Europe",
+      "airline": "Southwest Airlines",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -67,13 +67,13 @@
       "imageSlot": "hangar"
     },
     {
-      "id": "d105718eb8bc71",
-      "title": "Finnair Eyes 2 New Nonstop US Routes: Which Cities Are Next?",
-      "summary": "Both of these could be East Coast services.",
-      "fullBrief": "Finnair Eyes 2 New Nonstop US Routes: Which Cities Are Next?. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/finnair-eyes-2-new-nonstop-us-routes-which-cities-are-next/",
+      "id": "e7de67414b11b7",
+      "title": "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
+      "summary": "No tailhook required to earn wings of gold?",
+      "fullBrief": "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-30T17:05:23.000Z",
+      "publishedAt": "2026-12-30T23:00:20.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -89,20 +89,42 @@
       "imageSlot": "runway"
     },
     {
-      "id": "218ac5e050f098",
-      "title": "What Are The Benefits Of Flying In Emirates' Business Class On The World’s Largest Commercial Aircraft?",
-      "summary": "From private pods to onboard lounges, Emirates' A380 business class is the epitome of luxury.",
-      "fullBrief": "From private pods to onboard lounges, Emirates' A380 business class is the epitome of luxury.",
-      "url": "https://simpleflying.com/what-are-the-benefits-of-flying-in-emirates-business-class-on-the-worlds-largest-commercial-aircraft/",
+      "id": "c57e1a26eefdaf",
+      "title": "NTSB opens investigation after United passenger burned by electronic device - ABC News - Breaking News, Latest News and Videos",
+      "summary": "NTSB opens investigation after United passenger burned by electronic device &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "NTSB opens investigation after United passenger burned by electronic device &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFBkMi1PYzF6c0RIRzRpMWFnOEtqck8tc1pZZU9BU3ZhSnJGbXBFQzRhOVp0Vk0tdENmZGNDSWJ2WGVBUC1KZU5UUVZSUVl1ZzJQMUdBdFFXLWkycXBVMWVUWm9NOEJTREZqNm1FUUUxUXVFU3FUVkJSUXdobTAwZDZpenB0SmdDOWhnTDU4LVhDa3lKb2JiYWhpZXJ0T3A0eURkStIBqgFBVV95cUxQa08yZmR0R25Ud0xUZEJDdUFxem00aENxV1VWeU5QcXQ3c1N3UzRaQmJJMXhFNGJMX1BlWHlyQk1veXRCTDk2MFJ5SEZvaHNMR21oUDJUT0dqNDk2MktDaEJsNGpqdTgwaTRDbi1kdk5LeDRwdTh3Z0o5RjZXRkNycDFYNWhpQVpmaGozX09tOGxQZXZaZkpuSTFXem92aWhLWExaSGlSS2lHQQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-30T22:37:48.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "99a12cd9e2cedd",
+      "title": "How Lufthansa Landed On Being The 1st To Fly The Boeing 777-9's Passenger Flight",
+      "summary": "Lufthansa is having to learn the meaning of patience when it comes to being even the launch customer for the 777-9.",
+      "fullBrief": "Lufthansa is having to learn the meaning of patience when it comes to being even the launch customer for the 777-9.",
+      "url": "https://simpleflying.com/how-lufthansa-landed-1st-fly-boeing-777-9-passenger-flight/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-30T17:00:22.000Z",
+      "publishedAt": "2026-12-30T22:00:21.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Airbus A380"
+        "Boeing 777X"
       ],
-      "airline": "Emirates",
-      "region": "Middle East",
+      "airline": "Lufthansa",
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -111,13 +133,57 @@
       "imageSlot": null
     },
     {
-      "id": "2d8a587c595d72",
-      "title": "Canada Has Just 2 Airlines Flying Widebodies Between North America & Asia",
-      "summary": "Which airlines are flying the flag for Canada in Asia?",
-      "fullBrief": "Canada Has Just 2 Airlines Flying Widebodies Between North America & Asia. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/canada-2-airlines-flying-widebodies-north-america-asia/",
+      "id": "1fd0de36b3c22f",
+      "title": "Waves On The Tarmac: SFO Airfield Floods After 1-In-500-Year Downpour In 1 Hour",
+      "summary": "The airport had its wettest hour on record as wind and rain left flights facing average delays of more than five hours.",
+      "fullBrief": "The airport had its wettest hour on record as wind and rain left flights facing average delays of more than five hours.",
+      "url": "https://simpleflying.com/sfo-airfield-floods-1-in-500-year-downpour-1-hour/",
       "source": "Simple Flying",
-      "publishedAt": "2026-12-30T17:00:22.000Z",
+      "publishedAt": "2026-12-30T21:34:36.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "f8b090071292ba",
+      "title": "Cargo Airline In Deadly Miami Boeing 767 Crash Faces $65,000 Fine Over Alleged Drug Test Lapses",
+      "summary": "The FAA alleges 21 Air excluded 11 employees from mandatory random drug and alcohol testing over two years.",
+      "fullBrief": "The FAA alleges 21 Air excluded 11 employees from mandatory random drug and alcohol testing over two years.",
+      "url": "https://simpleflying.com/21-air-miami-boeing-767-crash-faa-fine-drug-testing/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-30T21:04:57.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "1ee9806b8d8edb",
+      "title": "Air Canada Launching 12 International Routes In 2027: 1st-Ever Nonstops & Launch Dates",
+      "summary": "Nearly all are brand-new, while only a tiny number have seen the carrier before...",
+      "fullBrief": "Nearly all are brand-new, while only a tiny number have seen the carrier before...",
+      "url": "https://simpleflying.com/air-canada-launching-12-international-routes-in-2027-1st-ever-nonstops-launch-dates/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-30T20:05:21.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -125,6 +191,50 @@
       ],
       "airline": null,
       "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "7751a314568c1a",
+      "title": "How Much A First Officer Earns In Their 1st Month Working At A US Airline",
+      "summary": "Working as a pilot in the US can be incredibly rewarding financially.",
+      "fullBrief": "How Much A First Officer Earns In Their 1st Month Working At A US Airline. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/how-much-first-officer-earns-1st-month-working-us-airline/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-30T20:00:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "1bf6629af560d6",
+      "title": "Delta Air Lines Cuts 10 Routes From Major Hub For 2027: 2 Still Flying Early Next Year",
+      "summary": "Seven are domestic and three are international. Find them here!",
+      "fullBrief": "Delta Air Lines Cuts 10 Routes From Major Hub For 2027: 2 Still Flying Early Next Year. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/delta-air-lines-cuts-10-routes-from-major-hub-for-2027-2-still-flying-early-next-year/",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-30T18:05:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Delta Air Lines",
+      "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -177,36 +287,14 @@
       "imageSlot": null
     },
     {
-      "id": "447daae4863734",
-      "title": "40 Minutes Waiting Outside & Crew Stuck In Traffic: My Transavia Boeing 737 Flight",
-      "summary": "An unexpected delay made my Transavia Boeing 737-800 flight from Eindhoven to Valencia anything but ordinary.",
-      "fullBrief": "An unexpected delay made my Transavia Boeing 737-800 flight from Eindhoven to Valencia anything but ordinary.",
-      "url": "https://simpleflying.com/transavia-boeing-737-flight-review/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-30T16:30:22.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "b36606e1631980",
-      "title": "United Airlines’ 1st Long-Haul Flights From This US City: Here's The Catch",
-      "summary": "United will temporarily relocate one of its established transpacific services to an unexpected US airport for just three days.",
-      "fullBrief": "United will temporarily relocate one of its established transpacific services to an unexpected US airport for just three days.",
-      "url": "https://simpleflying.com/united-airlines-1st-long-haul-flights-from-this-us-city/",
+      "id": "a94bef6559b053",
+      "title": "United Airlines’ 1st Long-Haul Flights From This US City: Here's The Catch - Simple Flying",
+      "summary": "United Airlines’ 1st Long-Haul Flights From This US City: Here's The Catch &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "United Airlines’ 1st Long-Haul Flights From This US City: Here's The Catch &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDBtNHRlTjh5X0ZPWVZRUVhSRHU1azV1TDlYUFd1am5JcEZuVzR3X2JTRnYxTjdNWXNyZkNpY0lVR3JwaHRBcHdGaFltVmd1WGJ4RmYwY3B1em9fU3VNNmJjdEtadUR5d050ajE3VG05S1AtTFRvaW9iUTVfN0ZGZVAwRHFQMVBu?oc=5",
       "source": "Simple Flying",
       "publishedAt": "2026-12-30T16:04:46.000Z",
-      "category": "industry",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
@@ -287,50 +375,6 @@
       "imageSlot": null
     },
     {
-      "id": "174416650acc4b",
-      "title": "Cathay Pacific Business Lounge Review: 8 Hours In Hong Kong On An Economy Ticket & No Membership",
-      "summary": "Eight hours in a premier Cathay business lounge was compensation for delayed flights resulting in missing the connecting flight.",
-      "fullBrief": "Eight hours in a premier Cathay business lounge was compensation for delayed flights resulting in missing the connecting flight.",
-      "url": "https://simpleflying.com/cathay-pacific-business-lounge-review/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-30T15:08:26.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Cathay Pacific",
-      "region": "Asia-Pacific",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "91487cb0a0b94a",
-      "title": "British Airways Quits Major UK Airport Next Spring: All Flights & Routes Axed",
-      "summary": "It'll pull out of serving the country's fourth-busiest airport for a decade...",
-      "fullBrief": "British Airways Quits Major UK Airport Next Spring: All Flights & Routes Axed. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/british-airways-quits-major-uk-airport-next-spring-all-flights-routes-axed/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-30T15:05:21.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "British Airways",
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "faf09bb3406250",
       "title": "Cessna 152 Makes Emergency Landing on Long Beach Shoreline After Engine Loses Power - The Aviation Hub",
       "summary": "Cessna 152 Makes Emergency Landing on Long Beach Shoreline After Engine Loses Power &nbsp;&nbsp; The Aviation Hub",
@@ -348,28 +392,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "5c4e6294a4a179",
-      "title": "The Boeing 747 Is Mostly A Cargo Jet Now, But 1 Passenger Airline Still Works Its Jumbos Just As Hard",
-      "summary": "These are the busiest Boeing 747 aircraft in the skies.",
-      "fullBrief": "The Boeing 747 Is Mostly A Cargo Jet Now, But 1 Passenger Airline Still Works Its Jumbos Just As Hard. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/busiest-boeing-747s-almost-all-freighters-except-1-airline/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-30T14:56:31.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -397,20 +419,20 @@
       "imageSlot": null
     },
     {
-      "id": "13bff1cdf5722e",
-      "title": "United Airlines passenger says a casual remark about her headache cost her thousands of dollars after the - The Economic Times",
-      "summary": "United Airlines passenger says a casual remark about her headache cost her thousands of dollars after the &nbsp;&nbsp; The Economic Times",
-      "fullBrief": "United Airlines passenger says a casual remark about her headache cost her thousands of dollars after the &nbsp;&nbsp; The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQZU54SWx3M2ttMFRyMlQ0MlVBZXNwTk5tY05tZ3NlS0JFU2JXNGxXWm9wNktzcHBDM0VWU2lBT19LQm9ydVRKdHNWcWhETktIdzdxdnRpbWlFYS1IeGdPREwzQXdaMjFhbFZYUGxUbFhJMFFXYlJ6QVFNZU1iVlJxRExfYzhPSXVoRUt0cTNrR0xubWZha0FIZW1RcXZfa3hJMzkweE9PNjkxU29xazI5OWlJMC1CT3FSblZ3cm9MYzBIZ1FFQUd5c3BOQzQyalBCQ1FwVzJ5ajNNVEpGSEZmdnFJRUNJTVpHalE1c0E2R0tjbG5VSUlSUVhua2xoYlBFbUxBUEJ3aTFMdEJfZWxTVW1vTTRmRWtIZVBiNFRFdGpWQWJnTFppa213ZTc2aGI2cVc2NFh2NVlVOTlFbGpSR25vdUhNbHkwVU54VG00RFIwaWprbzQwa1E0Z25IcXZ2T1EtcUJRR0NiM05Rd2NuMFRKWUg3eFlQ0gH-AkFVX3lxTE1TRnNOaVdGVUFkdzBzWDhObG5iLUJlYkRwbk1VampEbV9LREVJczBLdzFxc0NzNHNxSjl2OXpEak5WTGVTdEhFYlpvREhGZFZSS0lxMEd3a0dWUW9Vay1rMUM4TXF6Ukt6dnNMbldaX1NjbEdiME9iVk1GWk9CSElxMFRIaUVVd3J5UUxkTXlzVE1NZ1F5X0JIUzNnOUhKNC15QVZyNUtyMFJXZEFrYzhNNEpJeWYxNTdXeDZGTHhJbVpjbzFHV3hYQ2lHemNkMGpPVHA5aGdhWkEzTng1UEdHLWZONXBybXI2QU1YbUN6eDd0Ui1kSWxLdHg2SjI5c1dCbUZqdDI2SzcyUW9GTGliVHdYRmVWQ3NTS1VHeXJUbnRVZ21DV2RLTkpSLXFwXzNxR2sxV2EtLU1mdTV0LXFlR0N6cEtXaWhOc2NGeW81eTFGMXJQaXJpQlFWWWxRSWpHbzk3MXNqQ2dGU1c1U1RUeXctSUlKOVgxWEgxSkE?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-30T14:35:58.000Z",
-      "category": "incidents",
+      "id": "64fd8b555128c4",
+      "title": "Here’s How Much Bigger The Boeing 747-8 Is Compared To The Airbus A350 - Simple Flying",
+      "summary": "Here’s How Much Bigger The Boeing 747-8 Is Compared To The Airbus A350 &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "Here’s How Much Bigger The Boeing 747-8 Is Compared To The Airbus A350 &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FbFpucGY2ZlI0aG5QVmRhNTZjSHV2REp0UnlsWFBsOXNiaHdseDRaaGNfTUZyNEM0MjgydmQtWmdOTTU5UmdGbzFIbEhRUVptZVBVd3ZLM2U3a1VERGtkWlB4TnBwOVI3b3NyMFNR?oc=5",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-30T13:39:40.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
-        "Regional & Cargo"
+        "Airbus A350"
       ],
-      "airline": "United Airlines",
-      "region": "Global",
+      "airline": null,
+      "region": "North America",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -419,17 +441,17 @@
       "imageSlot": null
     },
     {
-      "id": "5d7b2b0cb32f45",
-      "title": "Here’s How Much Bigger The Boeing 747-8 Is Compared To The Airbus A350",
-      "summary": "From extra length to a wingspan several meters wider, the Boeing 747-8 remains a giant, yet the future of long-haul travel belongs to the Airbus A350!",
-      "fullBrief": "From extra length to a wingspan several meters wider, the Boeing 747-8 remains a giant, yet the future of long-haul travel belongs to the Airbus A350!",
-      "url": "https://simpleflying.com/how-bigger-boeing-747-8-airbus-a350/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-30T13:39:40.000Z",
+      "id": "a616c94101c3dd",
+      "title": "United A321neo Captain Flies Alone After First Officer Is Incapacitated on Way to Denver - The Aviation Hub",
+      "summary": "United A321neo Captain Flies Alone After First Officer Is Incapacitated on Way to Denver &nbsp;&nbsp; The Aviation Hub",
+      "fullBrief": "United A321neo Captain Flies Alone After First Officer Is Incapacitated on Way to Denver &nbsp;&nbsp; The Aviation Hub",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnZuODNQUU1xQW8wNXJ0RUl3dDY0cDBpcFd0RHl2Y2p0YXVkakFWdUpyYzh3NU5HNHZBOThVbGpTLXctWXNxN2QzMnU0aXpuQVlVUldfdmkwQ1BwYlNHSF9aOTlwdjY2aHdyekhnSTE1bU9hQnJ3X3dveUpzSkpORzlUdkxjTmpKemlpMGZPWU9jRzY5bFdyWHJQc2NMUmVEeDI0OWFhSnItUTlJQ1Ytb3p1b0FFMzhpeUE?oc=5",
+      "source": "The Aviation Hub",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Airbus A350"
+        "Airbus A320neo"
       ],
       "airline": null,
       "region": "North America",
@@ -568,28 +590,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "349948858073f8",
-      "title": "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson - ABC15 Arizona",
-      "summary": "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson &nbsp;&nbsp; ABC15 Arizona",
-      "fullBrief": "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson &nbsp;&nbsp; ABC15 Arizona",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWRkbzMzUTlwbWtGTEpLaTBzMkU0ZXRNSjQzbzlMRzVKUFJBZU90c1JadUxzakZBMDJzVUNMb0lrY2JiUWNmbVlvWjI1bi04QUEyN3RodE5aNFJTcXNITWU4RkM0eHczOE4xeHBNMTM0Y3lrSW1aLWdCaFhPX1ZCZ3JDRlN2NFMycGItaTNWNGhPbGpxd25pbUoxV2l5ZWV0aHFnempWeGtPSVV3R1gyaUZ5OHBWMExSTjI0OHZR?oc=5",
-      "source": "ABC15 Arizona",
-      "publishedAt": "2026-12-29T20:16:00.000Z",
-      "category": "incidents",
-      "severity": "incident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -815,6 +815,72 @@
       "imageSlot": null
     },
     {
+      "id": "d8924cac484107",
+      "title": "Suspect in FlyDubai incident was previously identified as security risk: Officials - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Suspect in FlyDubai incident was previously identified as security risk: Officials &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1N5TlRFVUo5b3RqUm1BZGJfRU5wdHUzaGRNZkRDc0xLZ2tfNnhfeTZjZ01lZXFQVVVXSGFSYVB4OFFzZGV0MWU2U2dJUFpOTl8zc3FKTEVlaXNEYUNLV19NcHFROHh6S1NmVkJQV1QwZzdYTmdrQlR4bkowMm1sMU1uOE1ZNUtvd09lMmpGY2VZaF90dlVvaS1QMXpBMUlWbUhMR3dqQ29ZUi1GQU5QckprRdIBuAFBVV95cUxOSWNIMGs5NjZWNVFfbWdmVVZOQ2lrRHg5dzlLcVFxOHRST3NDY2FkNFAzZ19VVFEtbHhTLTROTHkwNjBUajZlbnpWSjcyZUJPR2x6NmpIUFRpeXhxMnI0VVdnS2Fvd1BHb1lqdndkb2w4cnBrQjdINnhTSy1UWXRLN1R3ejRCdXlfTjRjVGZNaExMdE9MZG95dVBIY2pKbnByVVFBclhnUGpzZEoyaXVwT1NkZEhtRUJy?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-29T01:56:38.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "50ec12c50de3d1",
+      "title": "Parents and 2 young children among victims of Learjet crash in Florida, family says - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "Parents and 2 young children among victims of Learjet crash in Florida, family says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTdycGxLUWR0ZlBWeV9meFZLdnFxbk1pc1FjOW1VS2VNQmtvdFF5bjZtdEZ0X2ZEdXhSQ1d2RlB4amo2OUtDbzdvTXJMc2llZDNfanZLdWh4UGF3TWZINmlheWZxUWplQ2JudUNqS2ZBWTd0N1E4SUpIeURzLXlBaDVod3d5Z9IBiwFBVV95cUxPd0xPa3N0TzV0S1BaM0k5OWV4WndqT18xemxZd1NSak03YUI3ZUxrLUpzWU9lQk1JZlFXaXIwUGloeEpsWWJqNEY4VXVnVHhyRDlyUUttN0JHeFlIRXFlZHZZbFI1YU9nQW13MkpEbElKaFZIN1lacU9VbTJzNHJMVG1JWFdYd0RUdWM4?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-29T01:03:07.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "07586dcbb70de9",
+      "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured - ABC News - Breaking News, Latest News and Videos",
+      "summary": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "fullBrief": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-29T00:45:50.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "584893755444f1",
       "title": "United Airlines Downgrades Unruly Passenger Incident After Fighter Jets Were Nearly Scrambled - PYOK",
       "summary": "United Airlines Downgrades Unruly Passenger Incident After Fighter Jets Were Nearly Scrambled &nbsp;&nbsp; PYOK",
@@ -881,28 +947,6 @@
       "imageSlot": null
     },
     {
-      "id": "96aad5c7cec3cd",
-      "title": "Pilot uninjured after crop-duster helicopter crash lands in Kings County, sheriff's office says - ABC30 Fresno",
-      "summary": "Pilot uninjured after crop-duster helicopter crash lands in Kings County, sheriff's office says &nbsp;&nbsp; ABC30 Fresno",
-      "fullBrief": "Pilot uninjured after crop-duster helicopter crash lands in Kings County, sheriff's office says &nbsp;&nbsp; ABC30 Fresno",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0dhcS1jRzFEbE9ENFM3LVpiRzljLXZjcWVMUTlScjQ1cTNhODR2bkdLb3FxRE1xX3A4bnF4SXVqNkVGaV9kM2RUUW94aS1VVVd1UV9JTThCQmhILTRMamt0RGhrY1J6VGg2Z2ZnejgyajZFQzJyNXdfek5yS2drMW1ERXVrRTh1YnNMWkFtZGtxOUk4UnJR0gGcAUFVX3lxTE5jZHc2TnVGazl6anpPa0lJWkhPVzFuVzZwbzE1SW5ZZUZOS2diZlRDSmh2di1yUHp4WEhSd0lDUXZ3ZDBURElKcERMcnd2Ukxra055RXZHTDdVRUdrRkZLcDZfRHE1NkViVTZGNVc4YVZnRjByamg2WVBNLXAyWGZ6cnozUDNlamVBV19WTy1QOGJlbk93QUh1RGZhMw?oc=5",
-      "source": "ABC30 Fresno",
-      "publishedAt": "2026-12-28T04:20:46.000Z",
-      "category": "incidents",
-      "severity": "accident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "6d261fff3637fe",
       "title": "Uzbekistan Airways Takes First Airbus A350 - Dj's Aviation",
       "summary": "Uzbekistan Airways Takes First Airbus A350 &nbsp;&nbsp; Dj's Aviation",
@@ -920,28 +964,6 @@
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "0d97f13d391990",
-      "title": "‘Mayday, mayday’: Small plane makes emergency landing on Long Beach sand - KTLA",
-      "summary": "‘Mayday, mayday’: Small plane makes emergency landing on Long Beach sand &nbsp;&nbsp; KTLA",
-      "fullBrief": "‘Mayday, mayday’: Small plane makes emergency landing on Long Beach sand &nbsp;&nbsp; KTLA",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mOFR3cFB5NWlxaUF2MlJneXdidWlOUk5OMjhEdUszaVhQUUZvNUhkakNwdE1GeXBINDl1S0ZsMWx2ZWFTS21ibVdLOHZSS3RqeDVtN2ZSczBTM0ttLWVDUkRMVkhFN09hODE1bHFOV29hR0xteVY00gF8QVVfeXFMUFdGUW5ZM2Y5cFI3cTB0MEIwc3NkOUk1OS1jOThvQjQ1dlVpZ2VXdWhFamI3cnFWR0Y5bGtVazR3ZzdYWnhqbjVJUjRvWXZKQXVrYm5FNWZqNlNUbnVJM1pUeUFQV2t3M2NhWkpSb1hsRkZSa25QRWRSRVZvTA?oc=5",
-      "source": "KTLA",
-      "publishedAt": "2026-12-27T20:54:03.000Z",
-      "category": "incidents",
-      "severity": "serious",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": "KTLA",
-      "flightNumber": null,
-      "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -1034,31 +1056,9 @@
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
-    },
-    {
-      "id": "c108946751e4cf",
-      "title": "Boeing reaches 737 MAX order agreement with Uzbekistan Airways: reports - AeroTime",
-      "summary": "Boeing reaches 737 MAX order agreement with Uzbekistan Airways: reports &nbsp;&nbsp; AeroTime",
-      "fullBrief": "Boeing reaches 737 MAX order agreement with Uzbekistan Airways: reports &nbsp;&nbsp; AeroTime",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONllJZTBvSTBHQ0ZhdDN4R252UzZDY1NjNzV0YXFUQ0E2eDJ6OHJ5aUtwdEtXSEFqOUd1SWdDbXJIZGNYZ0dqalo2QnpqRDZDUFU0d3YxWXJQOXU0clUtaXF3emlqMGJIMm1oODJJRmhmeTAzR0h6UVJkY3F0eWpWamZQX2xzN1lrWFNFeNIBkgFBVV95cUxQVWN5WFZNU1lHWl90akF5ZUtkOTlaUl8tajd3SVB1blhUOHFRVGFKd3Rha3kwWnRpVnVjSVh1ZmxoZlNhRlJTQUxUY3lHRDVtS01kSTFPRkNseTJsNjZ6czFrSVdwUlg5UV9NNHhvQzNxQnNjMjY0NlQtRHNvbUtwVWJDdmhaNERMN2NBOTdmd1JMUQ?oc=5",
-      "source": "AeroTime",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
     }
   ],
-  "lastUpdated": "2026-12-30T18:48:04.947Z",
+  "lastUpdated": "2026-12-31T04:03:00.520Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1090,21 +1090,21 @@
   "stats": {
     "total": 48,
     "incidents": 14,
-    "breaking": 12,
+    "breaking": 13,
     "byAircraft": {
-      "Regional & Cargo": 33,
-      "Airbus A350": 6,
-      "Airbus A380": 1,
-      "Boeing 737 MAX": 5,
-      "Airbus A320neo": 1,
+      "Regional & Cargo": 35,
+      "Boeing 777X": 1,
+      "Airbus A350": 5,
+      "Airbus A320neo": 2,
+      "Boeing 737 MAX": 3,
       "Embraer E2": 1,
       "Boeing 787": 2
     },
     "byCategory": {
       "industry": 13,
       "incidents": 13,
-      "fleet": 20,
-      "regulatory": 2
+      "regulatory": 2,
+      "fleet": 20
     }
   }
 }
