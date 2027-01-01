@@ -1,19 +1,19 @@
 {
   "articles": [
     {
-      "id": "3797600cf0143e",
-      "title": "Ditching Explained: How Airliners Prepare for a Water Landing - The Aviation Hub",
-      "summary": "Ditching Explained: How Airliners Prepare for a Water Landing &nbsp;&nbsp; The Aviation Hub",
-      "fullBrief": "Ditching Explained: How Airliners Prepare for a Water Landing &nbsp;&nbsp; The Aviation Hub",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUE9JWThpd09kbmlsUGdPZGxyeC1xREpFWHFZcWlJT0dyNGFmMjNLcHFTNlpVZUJNSHhydEswRlRabWJVczhwTGc1d204YlRpNWtGeWxKV1VoRXJKOEl0V3BYaGZTNU10ODlkR3FQaVJ3cUUxdzNGd2k2Y3Myc2VVQUFB?oc=5",
-      "source": "The Aviation Hub",
-      "publishedAt": "2027-01-01T04:00:00.000Z",
+      "id": "3edd8b642cf6ee",
+      "title": "Delta Air Lines Adds 7 Routes From This Fast-Growing City: Full List",
+      "summary": "Delta is expanding six times faster in Austin than across its network, with ambitious plans to challenge Southwest Airlines.",
+      "fullBrief": "Delta is expanding six times faster in Austin than across its network, with ambitious plans to challenge Southwest Airlines.",
+      "url": "https://simpleflying.com/delta-air-lines-adds-7-routes-from-this-fast-growing-city/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T19:05:21.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
       ],
-      "airline": null,
+      "airline": "Delta Air Lines",
       "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
@@ -23,13 +23,35 @@
       "imageSlot": "hero"
     },
     {
-      "id": "2692aa76ba4da1",
-      "title": "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
-      "summary": "Rolls-Royce engines have had their fair share of issues and controversy over recent years. Now, the manufacturer has regained the trust of customers.",
-      "fullBrief": "Rolls-Royce engines have had their fair share of issues and controversy over recent years. Now, the manufacturer has regained the trust of customers.",
-      "url": "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
+      "id": "0474c55eeef183",
+      "title": "Cleveland Hopkins' Concourse D Has Sat Empty Since United Airlines Ended Its Hub & Now Has A 2032 Deadline",
+      "summary": "Cleveland's new Concourse D and terminal headhouse are due by 2032, but the old concourse is being cleared, and the schedule hinges on parking.",
+      "fullBrief": "Cleveland's new Concourse D and terminal headhouse are due by 2032, but the old concourse is being cleared, and the schedule hinges on parking.",
+      "url": "https://simpleflying.com/cleveland-hopkins-concourse-d-sat-empty-since-united-airlines-ended-hub-now-2032-deadline/",
       "source": "Simple Flying",
-      "publishedAt": "2027-01-01T03:00:31.000Z",
+      "publishedAt": "2027-01-01T19:00:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "United Airlines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "cockpit"
+    },
+    {
+      "id": "856e64fcb0cfdc",
+      "title": "Breeze Airways Launches New 5.5-Hour Nonstop Route Next Week, Starting At $99",
+      "summary": "It'll become the carrier's new longest link from this major airport...",
+      "fullBrief": "Breeze Airways Launches New 5.5-Hour Nonstop Route Next Week, Starting At $99. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/breeze-airways-launches-new-55-hour-nonstop-route-next-week-starting-at-99-dollars/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T18:05:22.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
@@ -42,18 +64,62 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "cockpit"
+      "imageSlot": "hangar"
     },
     {
-      "id": "2021fea0da2c59",
-      "title": "Adam Air Flight 574: Twenty Years On From the Crash - The Aviation Hub",
-      "summary": "Adam Air Flight 574: Twenty Years On From the Crash &nbsp;&nbsp; The Aviation Hub",
-      "fullBrief": "Adam Air Flight 574: Twenty Years On From the Crash &nbsp;&nbsp; The Aviation Hub",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QcGNiZUdoVzhiN2VWYkFvM3BaSHZHRmxTSllVS0xGRHV5Q0lhQmRUalRPY2NzMWplQ002djQ3alVtRG5lblYtVzc0cmxsa3JGaHNUcGNFZkJyV1lpRHNfTlRGWjZ0M204Y1ZEUGlhM09YRjA?oc=5",
-      "source": "The Aviation Hub",
-      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "id": "d668b304fec682",
+      "title": "Why Lockheed Corporation's Skunk Works Built The U-2, SR-71 & F-117 In Secret",
+      "summary": "Shrouded in secrecy, much of Skunk Works' efforts take decades to come to light.",
+      "fullBrief": "Why Lockheed Corporation's Skunk Works Built The U-2, SR-71 & F-117 In Secret. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/why-lockheed-skunk-works-built-u-2-sr-71-f-117-secret/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T17:00:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": "runway"
+    },
+    {
+      "id": "8ac6c04f66970a",
+      "title": "Over 20 Million Seats: This Was The Busiest Day For Flights In 2026",
+      "summary": "Airlines globally operated 115,000 flights on the day.",
+      "fullBrief": "Over 20 Million Seats: This Was The Busiest Day For Flights In 2026. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
+      "url": "https://simpleflying.com/busiest-day-flights-2026/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T16:58:29.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "373ad59ce331e2",
+      "title": "Cessna 150 makes emergency landing on Ohio highway, both occupants unharmed - Aviation24.be",
+      "summary": "Cessna 150 makes emergency landing on Ohio highway, both occupants unharmed &nbsp;&nbsp; Aviation24.be",
+      "fullBrief": "Cessna 150 makes emergency landing on Ohio highway, both occupants unharmed &nbsp;&nbsp; Aviation24.be",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRW1tT1YtSzlGYXZCOVg3WDFSZWI3TW40QWtVdEVHMGExbGo5RXNQaG5fMHpYOGdLN0lEVmFnWXh3eHRHUTRxcHNWS3V3TTJPbHphNTc0QVE2bTFnOXNSeFNndnExbXBjLVA5Vm5KazdkTlFqRTdtTER1S29XSExMcE1TVWNlSGxlUDZkcGVtb0x5UzlCTnFid2dMeGxlTHEwck1xakJ2WXVFRWZ5S1RDTlAxMVJvOU1FTHppVGdJWGFlU3c?oc=5",
+      "source": "Aviation24.be",
+      "publishedAt": "2027-01-01T16:17:36.000Z",
       "category": "incidents",
-      "severity": "accident",
+      "severity": "incident",
       "aircraftModels": [
         "Regional & Cargo"
       ],
@@ -64,17 +130,171 @@
       "isBreaking": true,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "hangar"
+      "imageSlot": null
     },
     {
-      "id": "c9d980dc720af6",
-      "title": "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds",
-      "summary": "After another winter scramble, Airbus rethinks its strategy for 2027 and beyond.",
-      "fullBrief": "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
+      "id": "b8f90809107f73",
+      "title": "New Era: Icelandair Expands Airbus A321XLR Order To 17 Jets As Boeing 757s Bow Out",
+      "summary": "Icelandair is eyeing new destinations in the western United States and Middle East as it accelerates its fleet transformation.",
+      "fullBrief": "Icelandair is eyeing new destinations in the western United States and Middle East as it accelerates its fleet transformation.",
+      "url": "https://simpleflying.com/icelandair-expands-airbus-a321xlr-order-boeing-757-retirement/",
       "source": "Simple Flying",
-      "publishedAt": "2027-01-01T02:05:20.000Z",
+      "publishedAt": "2027-01-01T16:17:34.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A320neo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "e46dbd959e2071",
+      "title": "WestJet 737 MAX Flights To UK’s 19th-Busiest Airport: 75% Full, Back 2027",
+      "summary": "WestJet is retaining its only Welsh destination despite dropping three other transatlantic Boeing 737 MAX routes next summer.",
+      "fullBrief": "WestJet is retaining its only Welsh destination despite dropping three other transatlantic Boeing 737 MAX routes next summer.",
+      "url": "https://simpleflying.com/75-full-flights-westjet-737-max-8-route-to-uks-19th-busiest-airport-back-in-2027/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T16:05:21.000Z",
       "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "3ec5a57a2b3022",
+      "title": "Why Does The Airport Closest To The US Capitol Even Have A 1,250-Mile Limit?",
+      "summary": "Over the skies of the US Capitol, a strict limit is kept in place that restricts how far aircraft are able to fly.",
+      "fullBrief": "Over the skies of the US Capitol, a strict limit is kept in place that restricts how far aircraft are able to fly.",
+      "url": "https://simpleflying.com/why-airport-closest-us-capitol-have-1250-mile-limit/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T16:00:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "eb60c489d1c4dc",
+      "title": "Instrument Landing System: How Pilots Land in Cloud - The Aviation Hub",
+      "summary": "Instrument Landing System: How Pilots Land in Cloud &nbsp;&nbsp; The Aviation Hub",
+      "fullBrief": "Instrument Landing System: How Pilots Land in Cloud &nbsp;&nbsp; The Aviation Hub",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qVE9SRmhVNHZmbjl4RmdVTGdlTmZYSE9rMU1YOW5nbnVUczN4N25pZ3Y5WFlFQWxnV2M3Q1BLQVFpbFpDcXgzcUNqZTNJbGdWN3R2dmxvY3RETUhkLXZUdEhOWExHeTdBVmRtT2kxM256a1ZvRVNWYw?oc=5",
+      "source": "The Aviation Hub",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "6ec68533d87acf",
+      "title": "Why The Boeing 787 Dreamliner Is Built In North Charleston & Not Washington",
+      "summary": "Boeing decided to move its 787 production entirely to South Carolina, but where did that decision come from?",
+      "fullBrief": "Boeing decided to move its 787 production entirely to South Carolina, but where did that decision come from?",
+      "url": "https://simpleflying.com/why-boeing-787-dreamliner-built-north-charleston-not-washington/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T15:00:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 787"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "c305da9fa6f866",
+      "title": "EGPWS Explained: How Airliners Avoid Flying Into Terrain - The Aviation Hub",
+      "summary": "EGPWS Explained: How Airliners Avoid Flying Into Terrain &nbsp;&nbsp; The Aviation Hub",
+      "fullBrief": "EGPWS Explained: How Airliners Avoid Flying Into Terrain &nbsp;&nbsp; The Aviation Hub",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hVmRDUHF4TTdqSURxOTF1UU5SOTJWcjhWX2RUUy1tR3E1RnJ2aXdyT19NbzluMFVsMFVuQ3BMekdYU0pQMU8tOXdfWC1WbzdXdkNTOF9kWk5aeXR3clFuajFySXBXa3Z1emVOOGp3?oc=5",
+      "source": "The Aviation Hub",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "73a91c44815981",
+      "title": "American Airlines 737 Declares Emergency As Pilots Shut Down Engine Stuck At High Thrust",
+      "summary": "An American Airlines Boeing 737-800 returned to Dallas/Fort Worth International on the night of December 11th after its crew declared an emergency, reporting that one of its engines was stuck at high thrust and not responding to the thrust lever. A pilot to...",
+      "fullBrief": "An American Airlines Boeing 737-800 returned to Dallas/Fort Worth International on the night of December 11th after its crew declared an emergency, reporting that one of its engines was stuck at high thrust and not responding to the thrust lever. A pilot told air traffic control (ATC) that the right engine was \"running away\" and warned that the aircraft was at risk of exceeding its maximum speed.",
+      "url": "https://simpleflying.com/video/american-airlines-737-declares-emergency-as-pilots-shut-down-engine-stuck-at-high-thrust/",
+      "source": "Simple Flying",
+      "publishedAt": "2027-01-01T13:28:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": "American Airlines",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "5f2cb7d4d3a60f",
+      "title": "Air Europa to share ownership of up to 17 Airbus A350s with AerCap - Air Data News",
+      "summary": "Air Europa to share ownership of up to 17 Airbus A350s with AerCap &nbsp;&nbsp; Air Data News",
+      "fullBrief": "Air Europa to share ownership of up to 17 Airbus A350s with AerCap &nbsp;&nbsp; Air Data News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWGVRS1JUeDRCUXdEOGZxV1lBODZZZTRVS0VCVHdUN2hacHl3cUtqSThQX0ZoWUJTdkl0V3VOS3pNMmZreTdDQjdfeGIwaFZZQmZ4Q2w1SjBEZTNfWE5Ud2hma2o5SzY0V2x4S3BWckhQYUh3NzNKNjA5elBrajBoRFhDRGZEVE1TOEZoYlQ3UzJmb0tvSHZCTjhjRlM?oc=5",
+      "source": "Air Data News",
+      "publishedAt": "2027-01-01T13:00:49.000Z",
+      "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
         "Regional & Cargo"
@@ -86,22 +306,66 @@
       "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
-      "imageSlot": "runway"
+      "imageSlot": null
     },
     {
-      "id": "2ca76936bb8bcd",
-      "title": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
-      "summary": "The answer largely comes down to the pricing strategy the airline uses.",
-      "fullBrief": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
-      "source": "Simple Flying",
-      "publishedAt": "2027-01-01T02:00:20.000Z",
+      "id": "52fdaa58fc9c1e",
+      "title": "Etihad Airways ends 2026 with an additional Airbus A350-1000 and a record fleet of 150 aircraft - Air Journal",
+      "summary": "Etihad Airways ends 2026 with an additional Airbus A350-1000 and a record fleet of 150 aircraft &nbsp;&nbsp; Air Journal",
+      "fullBrief": "Etihad Airways ends 2026 with an additional Airbus A350-1000 and a record fleet of 150 aircraft &nbsp;&nbsp; Air Journal",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRF80MWJ1NmhxRzdnMlpsdURHeEVxTThNbmdMOXhmc181SlRqZTl1Zk9IekVkc0lMQ3NHZ1cxazVFSnMyMDFQUGhJSm9ObDJWUjBTQy1tcTd6U2tfU0hzX2ZZOUI3cm5YNElMNEJEd3RGUXJfaFVDc3NQSGhKT0VGQ25KNXhMeDljbEtENzg4SDN3djYwNXBPZlRIUWtwWGlDdWNsTmg1Q2s0NEdybXk1OURBaUlUSmZ6anpVVGJyWnRNR1pSRS1CY3FzQXdlUFZtX25jOWtDRGJNdw?oc=5",
+      "source": "Air Journal",
+      "publishedAt": "2027-01-01T11:00:31.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A350"
+      ],
+      "airline": "Etihad Airways",
+      "region": "Europe",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "f8eccdb8909468",
+      "title": "First Airline Flight: 113 Years Since Tampa Bay Took Off - The Aviation Hub",
+      "summary": "First Airline Flight: 113 Years Since Tampa Bay Took Off &nbsp;&nbsp; The Aviation Hub",
+      "fullBrief": "First Airline Flight: 113 Years Since Tampa Bay Took Off &nbsp;&nbsp; The Aviation Hub",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UX1l5NEY2RnhRU2VFTEd0b1lTMVdfV2hjSDkxVEVwZ1J5ejRqZF9JMU16TUNLQ3JEWjlTcHlKNHZ4aDlLVUdLd0FtbUNXVnFpWlBBQ2ctd2lRd0xLdVBnc2VWS3E5WVQzQ0lDWFlSMERQYjA?oc=5",
+      "source": "The Aviation Hub",
+      "publishedAt": "2027-01-01T09:00:00.000Z",
       "category": "industry",
       "severity": "routine",
       "aircraftModels": [
-        "Airbus A380"
+        "Regional & Cargo"
       ],
-      "airline": "Emirates",
+      "airline": null,
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "ff533c71251cc0",
+      "title": "Heading365 Expands Virgin Atlantic Training Agreement to Include Airbus A350 FMS Trainer - afm.aero",
+      "summary": "Heading365 Expands Virgin Atlantic Training Agreement to Include Airbus A350 FMS Trainer &nbsp;&nbsp; afm.aero",
+      "fullBrief": "Heading365 Expands Virgin Atlantic Training Agreement to Include Airbus A350 FMS Trainer &nbsp;&nbsp; afm.aero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmRxcDNNMTVJbFJWRG02WVh2RjQwWlMyMTctWDkyV2RXc3BDZzFsTC0wNTE5bE9VNURpOF9fS2FKa3JKZmdWZ1JzRGF2V0M4NGdHZHJXUmVacmhiMkF0Q1hoaE55dVM5TEVkbmV0UUhrMTVnTnpnaHB2dTV0TTRYc0FWT2N6eWxYWmgzVWEzWVpuQ0IyaV9IT3Y4OGRNNXZOVHkxaEpVa3E?oc=5",
+      "source": "afm.aero",
+      "publishedAt": "2027-01-01T08:58:43.000Z",
+      "category": "fleet",
+      "severity": "routine",
+      "aircraftModels": [
+        "Airbus A350"
+      ],
+      "airline": null,
       "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
@@ -125,182 +389,6 @@
       ],
       "airline": null,
       "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "b49de0f216d1c1",
-      "title": "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
-      "summary": "The F-35's $2 trillion price tag has fallen. But the Pentagon's latest figures reveal a more complicated story about the fighter's true cost.",
-      "fullBrief": "The F-35's $2 trillion price tag has fallen. But the Pentagon's latest figures reveal a more complicated story about the fighter's true cost.",
-      "url": "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
-      "source": "Simple Flying",
-      "publishedAt": "2027-01-01T01:00:21.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "2056488eb5146f",
-      "title": "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
-      "summary": "A wind-shear warning sent the A321neo climbing from 1,000 feet as heavy rain and restricted visibility battered SFO.",
-      "fullBrief": "A wind-shear warning sent the A321neo climbing from 1,000 feet as heavy rain and restricted visibility battered SFO.",
-      "url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
-      "source": "Simple Flying",
-      "publishedAt": "2027-01-01T00:38:22.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A320neo"
-      ],
-      "airline": "American Airlines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "909583c183ceec",
-      "title": "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market",
-      "summary": "Fewer seats per row offers an advantage.",
-      "fullBrief": "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
-      "source": "Simple Flying",
-      "publishedAt": "2027-01-01T00:00:20.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A220"
-      ],
-      "airline": null,
-      "region": "Europe",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "711faac1f12791",
-      "title": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
-      "summary": "Discover the rich history and vital roles of the USAF's oldest active bases.",
-      "fullBrief": "The 7 Oldest United States Air Force Bases & Their Strategic Roles. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-31T23:00:21.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "6d8252ac13c365",
-      "title": "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
-      "summary": "Delta, American, and United captains can reach $500,000, but the 2023 contracts did more than the 2000s concessions to lift pay to that level.",
-      "fullBrief": "Delta, American, and United captains can reach $500,000, but the 2023 contracts did more than the 2000s concessions to lift pay to that level.",
-      "url": "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-31T22:00:21.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Delta Air Lines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "bebf6ed3fcb6de",
-      "title": "Delta Air Lines Facing 2nd Lawsuit Over Alleged AI Surveillance Pricing",
-      "summary": "A Florida couple claims Delta used passengers' flight searches and competitors' pricing information to determine how much to charge.",
-      "fullBrief": "A Florida couple claims Delta used passengers' flight searches and competitors' pricing information to determine how much to charge.",
-      "url": "https://simpleflying.com/delta-air-lines-facing-2nd-lawsuit-over-alleged-ai-surveillance-pricing/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-31T21:38:41.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": "Delta Air Lines",
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "fb631a4b55a78f",
-      "title": "1 Minute Left In 2026: The Final 49 US Flights Of The Year",
-      "summary": "They're the final services of the year. Find them all here!",
-      "fullBrief": "1 Minute Left In 2026: The Final 49 US Flights Of The Year. Reported via Simple Flying. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://simpleflying.com/1-minute-left-in-2026-the-final-49-us-flights-of-the-year/",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-31T21:05:21.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "a2087676b299cc",
-      "title": "Regional Jets: Why the 50 Seat Jet Is Disappearing - The Aviation Hub",
-      "summary": "Regional Jets: Why the 50 Seat Jet Is Disappearing &nbsp;&nbsp; The Aviation Hub",
-      "fullBrief": "Regional Jets: Why the 50 Seat Jet Is Disappearing - The Aviation Hub. Reported via Global Aviation Safety Wire. Full operational filing available from the originating aviation wire when online.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWVhPaHIzWnh6MzFlTkhqbkpkOHNKNmx5aGtFNmRjblRvdi1FUEtCVjBCNmxjckNhcl9tZ0xhYWJrTW9ETjlmSXJJR3Q5NnAtT04yeHcwakJpQXFOWV95VWg5b0FyWVZtSFZONUtySGNHTjgtWXRGLTl1RWNUMDVwRUx2azdtQQ?oc=5",
-      "source": "The Aviation Hub",
-      "publishedAt": "2026-12-31T21:00:00.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -353,28 +441,6 @@
       "imageSlot": null
     },
     {
-      "id": "f0494105a2792e",
-      "title": "Air Canada Launches This New 13-Hour Nonstop Boeing 787 Route In Only 4 Months - Simple Flying",
-      "summary": "Air Canada Launches This New 13-Hour Nonstop Boeing 787 Route In Only 4 Months &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "Air Canada Launches This New 13-Hour Nonstop Boeing 787 Route In Only 4 Months &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHlaMm1oTFZuVEtaRlk4YkwtMkc2bjF5WEhJcFlHeWdKdGZjQklPQ0E3ajlSRDNNTGczWVJycUI5bFhFaEhlR0pzMzFTU2xnM2w3Y1JBS3E0c2dndFNJVmcyT0RWWXlmMHRQTEFlV2Qwd19nRFRuZXRIUF9CUEtzR0tRUjhYUk5QdXJKZS1namRfTDh2RXB5WkdCeWVtQmV1THpQUl9fOA?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-31T20:06:21.000Z",
-      "category": "industry",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "e40b7c34b993ab",
       "title": "Boeing 787 for Microsoft Flight Simulator 2024 by Vector Enters External Beta Testing Next Week - Simulation Daily",
       "summary": "Boeing 787 for Microsoft Flight Simulator 2024 by Vector Enters External Beta Testing Next Week &nbsp;&nbsp; Simulation Daily",
@@ -382,28 +448,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG9IUy12UG1aQi14cDljaS1MQmRMNjF4YVdBb1Q4dTBnQUVqY1ZGZEZReUpyTGJxcTkxMkdKeEJKRkhkUWJCbzF6WWVGVERoelNWenhTVmlNeFZWVXVrOXE0UHZrT0dTdEhPdVBLd3M1Wmc5MXFIN2YxTUYyYkZfUEFneTU4Y3RJVnVkN2s3d1FGTUU1?oc=5",
       "source": "Simulation Daily",
       "publishedAt": "2026-12-31T19:18:16.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 787"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "a56336828ea30d",
-      "title": "The Boeing 787's Windows Are 30% Larger, But Here's Why Passengers Don't Always Prefer Them - Simple Flying",
-      "summary": "The Boeing 787's Windows Are 30% Larger, But Here's Why Passengers Don't Always Prefer Them &nbsp;&nbsp; Simple Flying",
-      "fullBrief": "The Boeing 787's Windows Are 30% Larger, But Here's Why Passengers Don't Always Prefer Them &nbsp;&nbsp; Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVC1xNUt1WHotUkxmdjB4XzBnQnF2T3hOM1o2RmxzNUFjTmkzd0NCZVBpZlZ6NEMzalRlU2ZMb0FFdnhyaHJKNl9YSUEtbFJBWUxTN0xMNGlVb1hGYU9OeWhfTDRCS1E3N1BIN3d3Umw0enZyRU56WTVhQWlxZ3FmTUJDaUJSd3p2ekdtWUE0QzhFeklrNkkxbUlKbXREb1pMV2Nn?oc=5",
-      "source": "Simple Flying",
-      "publishedAt": "2026-12-31T19:00:21.000Z",
       "category": "fleet",
       "severity": "routine",
       "aircraftModels": [
@@ -477,28 +521,6 @@
       ],
       "airline": null,
       "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "9a3f93c2b15e9c",
-      "title": "Uzbekistan Airways, the first airline in Central Asia to take delivery of an Airbus A350-900, which was delivered to Tashkent - Air Journal",
-      "summary": "Uzbekistan Airways, the first airline in Central Asia to take delivery of an Airbus A350-900, which was delivered to Tashkent &nbsp;&nbsp; Air Journal",
-      "fullBrief": "Uzbekistan Airways, the first airline in Central Asia to take delivery of an Airbus A350-900, which was delivered to Tashkent &nbsp;&nbsp; Air Journal",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNM05xX3Q5aU1PU2JtQlhwdFJ5eDFkeHFTRDJ3dFdqdXFZM0lzeXROaWxSQkExaHM3ZkV6ekRON3pHdkxqblM4d0o2bGJGUE0yUFhDOVZXUlVmdXlPRVZpelZfaDBBbk5Cc3hhQkZBTjRYNFRaWGtyUlA1Smx4azFGNUdwc285bEdKNW43RjN6VGpWNnNmbW52SzhzRTBKN0doUzYtRWx3NFdjVW5qMjNjZC01RWlkbDBEU3ByTHFhekhNNWxQVFNqN3dzNzN6a2xsbk9wdG9WMFRtS3RhSnNUZEw4NDY4Vk5rYVF4MnJJTWprdEl3R1EwX0I0Mjg5Wmp5YjYyc1hLeUY?oc=5",
-      "source": "Air Journal",
-      "publishedAt": "2026-12-31T15:00:10.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Airbus A350"
-      ],
-      "airline": null,
-      "region": "Europe",
       "icaoCode": null,
       "flightNumber": null,
       "isBreaking": false,
@@ -595,28 +617,6 @@
       "imageSlot": null
     },
     {
-      "id": "d9d52719d08e20",
-      "title": "HAVELSAN Completes Factory Acceptance Testing of Another Boeing 737 MAX Full Flight Simulator in 2026 - afm.aero",
-      "summary": "HAVELSAN Completes Factory Acceptance Testing of Another Boeing 737 MAX Full Flight Simulator in 2026 &nbsp;&nbsp; afm.aero",
-      "fullBrief": "HAVELSAN Completes Factory Acceptance Testing of Another Boeing 737 MAX Full Flight Simulator in 2026 &nbsp;&nbsp; afm.aero",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEl1M0FJaTJ1bm81dG5fS3pIQkVaTEhFZ0pzZFhEWXlBcFhGSUhsWllsb2RyMHZKZy1KY3ZCYkZrRXBQMURaQWpHV1hBVXlDYUJhaDFSMklnOWdIS2VFMUpyRHNrS2tVSUFXMmFfMmtTUHp1ZWJTcXZVVVpHWVVTT0xZN19qUWJ3eW54U01MTGQwdTR0Y3FKa3hwRlFNVzVBeHNHbjNMR3VHOWdKbllTb2tkdmloNW9ycHc?oc=5",
-      "source": "afm.aero",
-      "publishedAt": "2026-12-31T08:53:52.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Boeing 737 MAX"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "9e7d57709d76eb",
       "title": "NTSB opens investigation after passenger burned by charger on United flight from O'Hare - Chicago Sun-Times",
       "summary": "NTSB opens investigation after passenger burned by charger on United flight from O'Hare &nbsp;&nbsp; Chicago Sun-Times",
@@ -634,50 +634,6 @@
       "icaoCode": "KJFK",
       "flightNumber": null,
       "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "07586dcbb70de9",
-      "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured - ABC News - Breaking News, Latest News and Videos",
-      "summary": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0l3THFWXzJhcHI1ZkZaeGV4bmxoTXJ4MXhxMUpyWk9NeFZrYlpzQWliVkJxWWNPT3YySjRJZ19pMFM2eDFGdWVGMlZaQm81RWZYaVgzcXYyeG5rZEs1V1dmSWdNaE9TOF80U0UtcERSSFlsU1FtNlBSSjBzUkxPeXJmTC1pVXZ1TDNuWGstR0dFOFN4ZHd1dEFOWVBzMjhsZTgw0gGoAUFVX3lxTE13WG1Ya21iZUJjU0M4LUdZbVVmVDdsY3UzWml4Nk1iRXUxUU9UTFl1VHRmM0xFc3FZMXZiVWN3MjJrN0JpRjdyd2dZM3lEdmFUTlc2dTIxM0dnVGtMM2hoZGh3RDF2TG5ycllybkRTN1Ezc2pha0MzWWk5clZURXc0ZE5JY1oyNDczRHNocloxaW9pUXZUMmRwT2F3LUtUMEdXRlRKQktlWA?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-31T00:42:19.000Z",
-      "category": "incidents",
-      "severity": "accident",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": "KJFK",
-      "flightNumber": null,
-      "isBreaking": true,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
-      "id": "b270e206b5c598",
-      "title": "Tel Aviv flight drops thousands of feet after pilot stabbed in alleged terror attack - ABC News - Breaking News, Latest News and Videos",
-      "summary": "Tel Aviv flight drops thousands of feet after pilot stabbed in alleged terror attack &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "fullBrief": "Tel Aviv flight drops thousands of feet after pilot stabbed in alleged terror attack &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkdKU25NUFppS1h1OVBib2FDRTRrbmRGUk90MU9TM01zVzZUeEFrOTZ2RGFleGxJd2JQakhYTExYRGZYSUpTUXlVWkJlTExBVUJVSjlycVpGWThMaWNBYWFGajg5QlgyRVFRWjRKMmQ3RVJvTTJ1Y3lVeVByMjlTZzMtR0RSN1RiclpVTDR0d2hzajFPOVlEOEd6SjI2U3BSa3EwcWJlMnHSAa4BQVVfeXFMUF9sbEVqZ2c0MW9lMkRJaTBOa0UtdVFMR3pyNWJoNVE1SDJVWDlYM0xDbTFNMWFHdlNldXJVVHV5OUxWU1lRcXd1RFdpVmVkUjl4dFJ6WHQ2Ynl2SjRDSVhfNG5WSks0am5XMUZFNlJWUGJnbUFDNlRlYWQteG5xLWpEdWt5MWpNS0VTX3JHc3hlOFAtQkZaS2VtX2NnRjVnZlJjNDRWOXlOamR6a2RB?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-31T00:28:49.000Z",
-      "category": "incidents",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "Global",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
@@ -859,28 +815,6 @@
       "imageSlot": null
     },
     {
-      "id": "139e65304b0b44",
-      "title": "LOT Polish Airlines Will Fly Ex-Thai Airways & Virgin Atlantic Boeing 787s - One Mile at a Time",
-      "summary": "LOT Polish Airlines Will Fly Ex-Thai Airways & Virgin Atlantic Boeing 787s &nbsp;&nbsp; One Mile at a Time",
-      "fullBrief": "LOT Polish Airlines Will Fly Ex-Thai Airways & Virgin Atlantic Boeing 787s &nbsp;&nbsp; One Mile at a Time",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUw4d041ZDRaQzRjdmFlMTIxSVJSUzdpWE4xbWpldHktVDlGLXllM3pLUkJxSTltZVlYZlh3c0NQd2RFREE2bjN1eV9GQzVFYWVtWGUxdVJWbFlBVHlsdjZXUXpBbXhKUVVSSGlvemNXYWZMQWdUVjNfai02VW5JZTI4LXFDSlBpU01aSkg1T3NCZlJLZ2JjcXEtbw?oc=5",
-      "source": "One Mile at a Time",
-      "publishedAt": "2026-12-30T11:45:59.000Z",
-      "category": "fleet",
-      "severity": "routine",
-      "aircraftModels": [
-        "Regional & Cargo"
-      ],
-      "airline": null,
-      "region": "North America",
-      "icaoCode": null,
-      "flightNumber": null,
-      "isBreaking": false,
-      "isLiveSource": true,
-      "readTimeMinutes": 2,
-      "imageSlot": null
-    },
-    {
       "id": "e9e3fcf1313abb",
       "title": "flydubai hijacking suspect ‘prepared video material promoting Al-Qaeda’",
       "summary": "United Arab Emirates (UAE) authorities claim that the flydubai first officer at the center of an alleged commercial… The post flydubai hijacking suspect ‘prepared video material promoting Al-Qaeda’ appeared first on AeroTime .",
@@ -991,6 +925,28 @@
       "imageSlot": null
     },
     {
+      "id": "5e10a920f1e10c",
+      "title": "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route - Simple Flying",
+      "summary": "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route &nbsp;&nbsp; Simple Flying",
+      "fullBrief": "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route &nbsp;&nbsp; Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSE4wTEVTNGxFQ2M1WE5kVkpmbFVRTzRWUmNnSExXZnJBVkt2X05fUTMxdUp6VEJnTjNnNTU4bC1mZXpiVk5oWktBZmxaMXVZUkVXODJFSFd6RUxyUnRqLU9zMzE0MXRNZnljaG5RdEx4RFFDRHlJNzJ1MmtZTWxCZlF1ODFUX2dwQXBZeURBVDdJN2t0cmNXY01venpDZw?oc=5",
+      "source": "Simple Flying",
+      "publishedAt": "2026-12-29T21:05:21.000Z",
+      "category": "industry",
+      "severity": "routine",
+      "aircraftModels": [
+        "Boeing 737 MAX"
+      ],
+      "airline": "Alaska Airlines",
+      "region": "North America",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": false,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
       "id": "a77836a4d35b20",
       "title": "Lorain man arrested in Florida after mid-flight incident - Chronicle Telegram",
       "summary": "Lorain man arrested in Florida after mid-flight incident &nbsp;&nbsp; Chronicle Telegram",
@@ -1055,9 +1011,53 @@
       "isLiveSource": true,
       "readTimeMinutes": 2,
       "imageSlot": null
+    },
+    {
+      "id": "5596dfa60385fd",
+      "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet - CNN",
+      "summary": "Delta flight lands safely after midair collision alert triggered in incident involving private jet &nbsp;&nbsp; CNN",
+      "fullBrief": "Delta flight lands safely after midair collision alert triggered in incident involving private jet &nbsp;&nbsp; CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
+      "source": "CNN",
+      "publishedAt": "2026-12-28T12:52:36.000Z",
+      "category": "incidents",
+      "severity": "incident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": "Delta Air Lines",
+      "region": "Global",
+      "icaoCode": null,
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
+    },
+    {
+      "id": "4170ce831519c6",
+      "title": "New NTSB Report Reveals Critical Details in Fatal Florida Learjet Crash - Podhurst Orseck",
+      "summary": "New NTSB Report Reveals Critical Details in Fatal Florida Learjet Crash &nbsp;&nbsp; Podhurst Orseck",
+      "fullBrief": "New NTSB Report Reveals Critical Details in Fatal Florida Learjet Crash &nbsp;&nbsp; Podhurst Orseck",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1FfVkR3TDNXNVVWY0MxQUNjb1pxcG9NOU5zRFBaSWYxbEJrUXYyamRJWFAzS1BpYjVkNmg3WFM4TEFmdjY3dFozRjYxejFXc0JjamVrMXg4TGJRRFNYUGstMVV1NlBvVU41d2xnZEdFa0Izem1qVm1xTFBSSUdWdm9uX0tqcEFXRXFUX0FJTmpSZ1JZZU12XzRZOEg1NndnY292aw?oc=5",
+      "source": "Podhurst Orseck",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "category": "incidents",
+      "severity": "accident",
+      "aircraftModels": [
+        "Regional & Cargo"
+      ],
+      "airline": null,
+      "region": "North America",
+      "icaoCode": "KJFK",
+      "flightNumber": null,
+      "isBreaking": true,
+      "isLiveSource": true,
+      "readTimeMinutes": 2,
+      "imageSlot": null
     }
   ],
-  "lastUpdated": "2027-01-01T04:20:51.452Z",
+  "lastUpdated": "2027-01-01T19:10:10.748Z",
   "liveSourceCount": 4,
   "sources": [
     {
@@ -1089,16 +1089,14 @@
   "stats": {
     "total": 48,
     "incidents": 12,
-    "breaking": 10,
+    "breaking": 11,
     "byAircraft": {
       "Regional & Cargo": 31,
-      "Airbus A380": 1,
-      "Airbus A350": 6,
       "Airbus A320neo": 2,
-      "Airbus A220": 1,
-      "Boeing 787": 4,
-      "Embraer E2": 1,
-      "Boeing 737 MAX": 2
+      "Boeing 737 MAX": 4,
+      "Boeing 787": 3,
+      "Airbus A350": 7,
+      "Embraer E2": 1
     },
     "byCategory": {
       "industry": 13,
